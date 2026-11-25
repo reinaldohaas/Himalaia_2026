@@ -69,7 +69,13 @@ Ressalvas:
    - **Avaliação:** o hx compara cada sub-ensemble com o Himawari a cada 20 min, em três frentes:
      - **bandas do filter** (8, 9 e 13);
      - **fase no topo à noite**, pelas bandas 11 (8,6 µm) e 15 (12,4 µm) nas superobservações com nuvem. As diferenças B11−B13 e B13−B15 separam gelo de água e indicam o tamanho das partículas (Strabala et al. 1994; Inoue 1987). As observações saem de `obs_fisica_himawari.py`, em arquivos separados que o filter não lê. Ressalva: o RTTOV usa o próprio tamanho de partícula, então o que vem do modelo é a divisão entre água e gelo;
-     - **temperatura de glaciação dos topos** sobre a fonte, de 01:30 a 02:50, comparada com os ~−40 °C do T-re do amanhecer.
+     - **temperatura de glaciação dos topos** sobre a fonte, de 01:30 a 02:50, comparada com os ~−40 °C do T-re do amanhecer;
+     - **pistão de gelo** sobre a encosta, a cada 20 min:
+       - a massa de gelo nos 2 km acima do terreno;
+       - a descendente mais forte nos 3 km de baixo;
+       - o fluxo de gelo carregado pelas descendentes entre 1 e 2 km acima do terreno. É só a parte advectiva, porque o recorte não guarda a velocidade de queda das partículas.
+
+       Para cada experimento sai a hora em que o reservatório mais se esvazia e a hora em que o gelo chega embaixo, além de quantos membros têm esse máximo entre 02:00 e 03:00, para comparar com o sinal precursor (~02:35) e o colapso (02:52:16).
 3. **Diagnóstico.** Comparar as inovações a priori nas bandas 8, 9 e 13 de cada sub-ensemble: viés por classe de temperatura de brilho, razão do RMS para a raiz de (espalhamento² + R), histograma de posto e log-verossimilhança com bootstrap nos ciclos. Comparar também a água super-resfriada e o graupel sobre a fonte, de 22 a 03 UTC.
 4. **Etapa B, só se a etapa A mostrar sensibilidade.** Estimar um parâmetro, como o multiplicador da nucleação de contato, pelo próprio filtro, como estado aumentado com inflação própria. Exige recompilar. Custo de cerca de 3 ensembles.
 5. **Etapa C, especulativa.** Aplicar um fator k(Jz) na nucleação de contato só nas bordas das nuvens (`ccia`, l.18550), com F = 1, 3, 10 e 100. Exige código novo e uma série de Jz. Custo de 2 a 3 ensembles.

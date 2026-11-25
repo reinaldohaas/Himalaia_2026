@@ -158,7 +158,70 @@ def sitio(z):
             tg = t1 - 2.5
             break
     r["Tglac"] = tg
+    r.update(pistao(z, gelo_p + gr, dm, area, anfi, dist <= 15.0))
     return r
+
+
+def pistao(z, gelo, dm, area, anfi, d15):
+    """Sinais do pistao de gelo descendo a encosta, a partir do vento vertical e do gelo (QICE + QSNOW + QGRAUP + QHAIL):
+      gelo_baixo: massa de gelo (kg) nos primeiros 2 km acima do terreno, na janela anfi e no disco de 15 km;
+      w_min: a descendente mais forte (m/s) nos primeiros 3 km acima do terreno, no disco de 15 km;
+      F_desc: fluxo de gelo carregado pelas descendentes (kg/s, negativo = para baixo) entre 1 e 2 km acima do terreno,
+              no disco de 15 km, so a parte advectiva (q rho w com w < 0); a queda propria das particulas nao entra,
+              porque o recorte nao guarda a velocidade terminal.
+    Sem W, PH ou HGT no recorte, devolve NaN."""
+    nan = {"anfi_gelo_baixo": np.nan, "15km_gelo_baixo": np.nan, "w_min": np.nan, "F_desc": np.nan}
+    if not all(k in z for k in ("W", "PH", "PHB", "HGT")):
+        return nan
+    zw = (z["PH"] + z["PHB"]) / G                            # niveis W (nz + 1)
+    dz = np.diff(zw, axis=0)
+    agl = 0.5 * (zw[:-1] + zw[1:]) - z["HGT"][None]
+    wm = 0.5 * (z["W"][:-1] + z["W"][1:])
+    m = gelo * dm * area                                     # kg por celula
+    r = {"anfi_gelo_baixo": m[:, anfi][agl[:, anfi] < 2000].sum(),
+         "15km_gelo_baixo": m[:, d15][agl[:, d15] < 2000].sum()}
+    k3 = (agl < 3000)[:, d15]
+    r["w_min"] = float(wm[:, d15][k3].min()) if k3.any() else np.nan
+    camada = ((agl >= 1000) & (agl < 2000))[:, d15]
+    if camada.any():
+        fl = (m / dz * np.minimum(wm, 0.0))[:, d15]           # kg/s por celula e nivel: massa / espessura * w
+        nniv = max(int(round(camada.sum() / d15.sum())), 1)   # niveis por coluna na camada, em media
+        r["F_desc"] = float(fl[camada].sum() / nniv)
+    else:
+        r["F_desc"] = np.nan
+    return r
+
+
+def secao_pistao(series):
+    """Quando cada experimento esvazia o reservatorio e solta o gelo: na media dos membros, o tempo da maior queda de SLW
+    entre duas saidas (janela anfi), o do maximo de gelo nos 2 km de baixo (15 km), o da descendente mais forte e o do
+    fluxo descendente mais forte; e quantos membros tem o maximo de gelo baixo entre 02:00 e 03:00 (colapso 02:52)."""
+    L = ["5) Pistao de gelo (media dos membros): maior queda de SLW anfi entre saidas, maximo de gelo nos 2 km de baixo "
+         "(15 km), descendente mais forte e fluxo descendente mais forte; sinal sismico precursor ~02:35, colapso 02:52:16",
+         "%-22s %-24s %-24s %-20s %-22s %s" % ("experimento", "queda SLW (kg, hora)", "max gelo<2km (kg, hora)",
+                                             "w_min (m/s, hora)", "F_desc (kg/s, hora)", "membros c/ max 02-03")]
+    for n, s in series.items():
+        if len(s) < 2:
+            L.append("   %-22s menos de 2 saidas" % n)
+            continue
+        datas = [x[0] for x in s]
+        slw = np.array([x[1]["anfi_SLW"] for x in s]); gb = np.array([x[1]["15km_gelo_baixo"] for x in s])
+        wmn = np.array([x[1]["w_min"] for x in s]); fd = np.array([x[1]["F_desc"] for x in s])
+        dq = np.diff(slw); iq = int(np.argmin(dq))
+        hora = lambda i: datas[i][-4:-2] + ":" + datas[i][-2:]
+        ig = int(np.nanargmax(gb)) if np.isfinite(gb).any() else None
+        iw = int(np.nanargmin(wmn)) if np.isfinite(wmn).any() else None
+        idf = int(np.nanargmin(fd)) if np.isfinite(fd).any() else None
+        # por membro: hora do maximo de gelo baixo
+        nm = len(s[0][2]); c = 0
+        for m in range(nm):
+            g = np.array([x[2][m]["15km_gelo_baixo"] if m < len(x[2]) else np.nan for x in s])
+            if np.isfinite(g).any() and "0200" <= datas[int(np.nanargmax(g))][-4:] <= "0300":
+                c += 1
+        f = lambda v, i, fmt: (fmt % v[i] + " " + hora(i)) if i is not None else "-"
+        L.append("%-22s %-24s %-24s %-20s %-22s %d/%d" % (
+            n, "%9.2e %s" % (dq[iq], hora(iq + 1)), f(gb, ig, "%9.2e"), f(wmn, iw, "%6.2f"), f(fd, idf, "%9.2e"), c, nm))
+    return L
 
 
 def main():
@@ -247,16 +310,24 @@ def main():
     L.append("")
     L.append("3) Sobre o sitio, por tempo (media dos membros [min - max]): SLW e GR na janela anfi (kg) e Tglac (C) = "
              "temperatura de glaciacao no disco de 15 km; o T-re do amanhecer (01:30-02:50) deu ~ -40 C")
+    series = {}
     for n in sorted(exps):
         L.append("   %s" % n)
         arqs = sorted(glob.glob(os.path.join(ens_fis, n, "recortes", "m*", "*.npz")))
         datas = sorted(set(os.path.basename(a)[:-4] for a in arqs))
+        series[n] = []
         for dt in datas:
             rs = [sitio(dict(np.load(a))) for a in sorted(glob.glob(os.path.join(ens_fis, n, "recortes", "m*", dt + ".npz")))]
             q = lambda k: "%8.2e [%8.2e-%8.2e]" % (np.mean([r[k] for r in rs]), min(r[k] for r in rs), max(r[k] for r in rs))
             tg = np.array([r["Tglac"] for r in rs])
             tgs = "%6.1f (%d/%d membros com glaciacao)" % (np.nanmedian(tg), np.isfinite(tg).sum(), len(tg)) if np.isfinite(tg).any() else "     - (nenhum membro glacia)"
             L.append("     %s  SLW %s  GR %s  Tglac %s" % (dt, q("anfi_SLW"), q("anfi_GR"), tgs))
+            med = {k: float(np.nanmean([r[k] for r in rs])) for k in rs[0]}
+            L.append("     %s  pistao: gelo<2km anfi %8.2e  15km %8.2e kg | w_min %6.2f m/s | F_desc %9.2e kg/s" % (
+                " " * len(dt), med["anfi_gelo_baixo"], med["15km_gelo_baixo"], med["w_min"], med["F_desc"]))
+            series[n].append((dt, med, rs))
+    L.append("")
+    L += secao_pistao(series)
     txt = "\n".join(L) + "\n"
     os.makedirs(os.path.dirname(os.path.abspath(saida)), exist_ok=True)
     open(saida, "w").write(txt)
