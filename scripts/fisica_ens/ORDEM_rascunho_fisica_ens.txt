@@ -1,0 +1,30 @@
+RASCUNHO, AINDA NAO ENTREGUE. So vai para entrada/ordens com pedido explicito do pesquisador, e so depois que a previsao por ensemble de 00:40 a 03:00 terminar.
+
+Ordem: etapa A do teste da microfisica do gelo (sub-ensembles de fisica do NSSL), descrita em MICROFISICA_GELO_ENSDA.md no repositorio Himalaia_2026.
+Motivo: os 20 membros do ens_da rodam todos a mesma fisica. Cada sub-ensemble parte da mesma analise das 22:00, com as mesmas sementes do SKEBS e a mesma fronteira, e muda so a microfisica pelo grupo &nssl_mp_params, sem recompilar. A comparacao com o Himawari (hx) e com o T-re do amanhecer diz qual fisica cola melhor.
+
+Em /home/jovyan/privado/Himalaia_2026/wrf_lhende/:
+0) Confirme que a fila dos ciclos e a previsao de 00:40 terminaram e que nao ha wrf, real ou filter rodando. Se houver, pare e relate.
+1) Baixe de gdrive:vlab_cache/Himalaia_2026/entrada/da/ os arquivos fisica_ens.sh, recorta_sitio.py, compara_fisica.py e obs_fisica.tar.gz, com os .sha256, e confira. Ponha os tres scripts em wrf_lhende/ e extraia o tar em wrf_lhende/da/obs_fisica/. O tar traz obs_fisica_himawari_<T>.npz de 22:00 a 03:00, com as bandas 8, 9, 11, 13 e 15; o filter nao usa esses arquivos. Esperado:
+   fisica_ens.sh <sha256 na entrega>
+   recorta_sitio.py <sha256 na entrega>
+   compara_fisica.py <sha256 na entrega>
+   obs_fisica.tar.gz <sha256 na entrega>
+   O hx_himawari.py e o fo_himawari nao mudam: o canal do RTTOV e a banda do AHI, e o coeficiente tem as 16 bandas. Antes do teste do passo 3, confirme que o fo_himawari aceita as bandas 11 e 15: rode o hx de um so tempo com a lista de 1 membro e veja no inovacoes.txt as linhas B11 e B15.
+2) Conferencias, sem rodar o WRF; relate cada uma:
+   a) ls ens_da/analises/202608252200/m01/ : precisa ter wrfinput_d01 E wrfinput_d02. Se so tiver o d02, pare e relate. Nesse caso a analise de partida tera de ser outra, ou o d01 tera de vir de outra fonte; nao improvise.
+   b) ncdump -h ens_da/analises/202608252200/m01/wrfinput_d02 | grep -E "QNCCN|QHAIL|QVGRAUPEL" (variaveis do NSSL presentes).
+   c) ls da/obs_fisica/*.npz | wc -l : devem ser 30 arquivos (22:00 a 03:00 a cada 10 min; o quadro das 02:40 nao existe no bucket da NOAA, e o hx pula esse tempo e registra no log).
+   d) bash fisica_ens.sh lista
+   e) df -h do datastore. Cada membro grava uns 12-18 GB no pico (os wrfinput_d02 de saida viram recortes de poucos MB no fim do experimento).
+3) Teste curto, so para ver se o NSSL le o grupo: PY=/home/jovyan/privado/conda_envs/voz/bin/python3 INICIO=202608252200 FIM=202608252220 MEMBROS=1 PARALELO=1 NP=112 bash fisica_ens.sh roda A7_gatilho_inc_sip
+   Relate o fim do rsl.error.0000 de ens_fis/A7_gatilho_inc_sip/m01 e grep -i -A12 nssl_mp_params ens_fis/A7_gatilho_inc_sip/m01/namelist.output.
+   Se o namelist.output nao mostrar icenucopt = 4, nsplinter = 1001 e itype1 = 1, pare e relate; nao mexa no codigo do WRF. Depois do teste: mv ens_fis/A7_gatilho_inc_sip ens_fis/teste_A7_2220 (nao apague).
+4) Se o teste passar: PY=/home/jovyan/privado/conda_envs/voz/bin/python3 NP=56 PARALELO=4 bash fisica_ens.sh fila
+   A ordem padrao dos experimentos e A0_controle, A8_ccn_alto_gatilho, A6b_ccn_alto, A7_gatilho_inc_sip, A3_estilhaco_gotas, A1_sem_hm, A5_sem_contato, A2_hm_tipo1, A4a_demott_limpo, A4b_demott_sujo, A6a_ccn_baixo. O A9_glaciacao_tardia so entra se o pesquisador pedir.
+   Com a maquina livre, cada experimento leva ~10-15 h; com carga ~450, varios dias. Relate a estimativa depois do primeiro grupo de 4 membros do A0.
+5) Quando cada experimento terminar (bash fisica_ens.sh estado mostra COMPLETO):
+   PY=... $PY -I compara_fisica.py ens_fis relatorios/toro_wrf/fisica_ens/compara.txt
+   rclone copy (sem sync nem delete) para gdrive:vlab_cache/Himalaia_2026/saida/wrf_lhende/fisica_ens/: compara.txt, logs/fisica_ens.log, e de cada ens_fis/<EXP>/: JANELA, hx_*/hx/inovacoes.txt, hx_*/hx/hx.npz e recortes/. Nao copie wrfinput.
+6) Se falhar: pare e relate o fim do log. Nao corrija os scripts por conta propria.
+Nao apague nada fora de ens_fis/; nao altere ens_da/, privado/WRF-Chem, wrf_run/, toro_*, d04/ nem as rodadas do ens_d03.
