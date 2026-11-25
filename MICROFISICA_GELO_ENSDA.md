@@ -42,8 +42,12 @@ O mecanismo tem duas partes, com efeitos opostos sobre o gelo. A versão anterio
 
 Experimentos que cobrem as duas partes: A6b (só o reservatório), A7 (só o gatilho) e A8 (reservatório e gatilho juntos).
 
+**O regime é o de nuvem pouco eletrificada, não o de tempestade.**
+- O WWLLN não registra raios a menos de 145 km da fonte durante a noite, e nenhuma testemunha viu clarões.
+- Nesse regime, a carga nas gotas vem do Jz, e não da separação de cargas da convecção. Tinsley diz que, em tempestades, a carga da convecção é ordens de grandeza maior que a do Jz, mas essa ressalva não se aplica aqui: aqui não houve tempestade elétrica.
+- O que a hipótese propõe é um reservatório grande de água super-resfriada, mantido pelo mecanismo da parte 1. Quando o reservatório é "desligado", pelo gatilho da parte 2, a glaciação é rápida e solta um **pistão de gelo** que desce pela encosta: graupel e gelo caindo juntos, com descendente reforçada pelo peso e pelo resfriamento.
+
 Ressalvas:
-- O próprio Tinsley diz que, em tempestades, a carga gerada pela convecção é ordens de grandeza maior que a induzida por Jz.
 - Não existe parametrização pronta para WRF ou CM1.
 - Não temos série de Jz para 25–26/08/2026.
 
