@@ -15,6 +15,114 @@ Os textos `levantamento_relatos_som_descargas_eletricas.md` e `relatorio_avalanc
 
 ---
 
+## 0. Resumo por lugar (revisão de 01/12/2026)
+
+**Por que esta seção:** a tabela da § 1 mistura, em ordem de tempo, coisas que aconteceram em lugares diferentes. Houve **três movimentos de massa em três lugares** (A, B e C abaixo). O ponto que os modelos chamam de "sítio" é um quarto ponto, que nenhum deles ocupa.
+
+Figura: `data/processed/linha_do_tempo/linha_do_tempo_por_lugar.png` (`scripts/himawari/linha_do_tempo_por_lugar.py`): à esquerda o mapa, à direita uma faixa de tempo por lugar.
+
+**Os lugares** (distâncias a partir de A, calculadas no script):
+
+| | Lugar | Lat / lon | Distância e rumo a partir de A |
+| :--- | :--- | :--- | :--- |
+| **A** | **Ruptura principal**: flanco norte do Tsangbu Ri, cicatriz em rocha de ~4.000 a ~5.140 m (Petley; linha de campo de Adhikari et al.) | 28,292 / 85,527 | — |
+| **B** | **Precursor ML 2,5**: do outro lado da crista, no vale ao sul, a ~9 km de profundidade (mal resolvida) | ~28,21 / 85,58 (lido na Fig. 2) | 10,5 km a SSE |
+| **C** | **2º deslizamento**: na ponta do depósito de A, onde ele encontra o Lhende Khola (posto por imagem pelo USGS) | 28,328 / 85,480 | 6,1 km a NO |
+| sítio | Ponto do USGS posto à mão, dentro do anfiteatro do Langtang Lirung. É o centro das caixas dos modelos (WRF, CM1, assimilação) | 28,271 / 85,515 | 2,6 km a SSO |
+| rio | Timure / porto de Kyirong | 28,253 / 85,366 | 16,4 km a OSO |
+
+**O que aconteceu em cada lugar:**
+
+1. **Na região (30–75 km a O, SO e S; e o planalto a leste):**
+   * Das 17:30 às 21:40 UTC, células nas encostas do sul, com núcleos abaixo de 213 K. Uma delas, quase parada, ficou a 50–75 km a O.
+   * A partir de 21:30, o sistema do planalto chega pelo leste. Às 23:20 a fonte já está sob a bigorna dele.
+   * **Raios (WWLLN, recebidos em 18/11):** 17 na noite, até o colapso, todos a mais de 145 km da fonte. O mais próximo caiu às 20:49 UTC, a NE. **Nenhum caiu nas células a 30–70 km.** A rede detecta só 10–30 % dos raios, os mais fortes; a ausência é indício, não prova.
+   * **Chuva (DHM, Thamachit, 25 km a OSO, 1.770 m):** cerca de 7 mm de 16 a 23 UTC, com máximo de 3,2 mm às 21 UTC. Seco a partir de 00 UTC; umidade perto de 100 % até 02 UTC. Dhunche: 29,8 mm nas 24 h até 03 UTC.
+   * O DHM confirmou que o radar e a rede de raios dele **não estavam operando**.
+2. **Sobre a fonte (A e o sítio, que estão a 2,6 km um do outro):**
+   * Das 18:00 às 00:30, topo de 215–235 K, nunca abaixo de 213 K. Das 00:30 às 01:30 o topo desce ao terreno.
+   * **No ensemble assimilado** (`ens_da`, 27 ciclos), a água super-resfriada sobre o sítio tem picos de 4–5 × 10⁷ kg às 17:40–18:00, 21:00, 22:00–22:20 e 23:40. O graupel cai a quase zero às 00:40.
+   * De 01:30 até o colapso há nevoeiro e névoa no maciço, segundo as testemunhas do lado tibetano. No Nepal não chovia.
+   * **Altura geométrica dos topos, por estereoscopia FY-2H × Himawari-9 (04/12/2026).**
+     * Fontes: `scripts/fengyun/estereo_fy2h_himawari.py` e `estereo_figura.py`, com saídas em `data/processed/estereo_fy2h_himawari/`. Não usa a temperatura de brilho para a altura.
+     * **Método.** As duas visadas diferem ~2,45 km no chão por km de altura, quase todo leste–oeste. Para cada altura de 0 a 18 km, as duas imagens de 10,8 µm são projetadas naquela altura. Fica a altura em que elas coincidem, pela correlação local. O Himawari entra pelos dois quadros que cercam a varredura do FY-2H, com interpolação no tempo para cancelar a advecção.
+     * **Navegação do FY-2H.** Medida imagem a imagem sobre o planalto limpo, projetado no DEM: +1,5 a +2,0 linhas e +1,0 a +2,5 colunas, quase sempre +1,6 a +2,2.
+       * De dia, conferida no visível pelos contornos dos lagos do planalto (FY-2H 1 km × Himawari B03 0,5 km). O Paiku Tso, a 60 km de A, dá +1,5 a +1,75 coluna.
+       * Incerteza de ~±0,4 coluna, o que dá ~±1 km na altura.
+       * As distâncias do `fy2h_a_c.py` (§ 0, item 3) usaram a grade nominal. A correção, ~10 km para leste, não muda nenhuma conclusão dali, porque o frio mais próximo de A estava a 55 km.
+     * **Validação no chão do planalto limpo:** altura estereo − DEM com mediana de −0,1 a +0,7 km e p16–p84 de cerca de ±1 km nas imagens de 00:00 a 06:00. À noite, sob nuvem, sobra pouco chão para conferir.
+     * **Nuvem opaca:** a altura estereo e a altura de Tb (perfil ERA5 EDA) coincidem dentro de ±0,5 km na maior parte dos horários. São duas medidas independentes.
+     * **Topos sobre o maciço** (caixa 27,9–28,8 N, 84,8–86,2 E, pixels com Tb < 253 K e altura determinada). Níveis do ERA5: 0 °C a 5,8 km, −38 °C a 11,7 km, ponto frio a 16,9 km.
+       * 16:00–17:00: mediana de 9,4–11,1 km.
+       * 20:00–21:00, sob a bigorna que chega: mediana de 10,1–11,5 km e p90 de 11,1–12,7 km.
+       * **21:30–22:00 é o máximo:** mediana de 12,5–12,9 km, p90 de 13,8–14,1 km e máximo de 15,5 km. Nesses dois horários, 81 % dos topos medidos estão acima do nível de −38 °C. Sobre A (raio de 30 km): mediana de 12,6–12,7 km e p90 de 14,0 km.
+       * 22:30–01:30: mediana de 10,9–12,0 km e p90 de 12,7–13,2 km.
+       * 00:00–02:00: a estereo fica 1,3–1,6 km acima da altura de Tb. É o sinal de bigorna que afina e fica semitransparente: o topo continua alto e a Tb esquenta. Sobre A às 00:00: estereo de 11,7 km contra 10,4 km pela Tb.
+       * 02:30–03:00: o que resta na caixa, longe de A, tem 9,5–9,6 km. Depois disso não há nuvem abaixo de 253 K no maciço.
+       * Às 20:00 a estereo dá 1–2 km **abaixo** da altura de Tb, com Tb mínima de 213 K. Ou o perfil exagera a altura dos núcleos mais frios, ou a correlação pegou camadas mais baixas. Esse horário fica com a ressalva.
+     * **O que isso diz sobre o gelo:** a nuvem que cobriu A das 20:00 às 00:30 tinha topo entre 10 e 14 km, até ~8 km acima do nível de 0 °C. O topo passou do nível de −38 °C, onde a água vira gelo sem precisar de núcleo, sobretudo às 21:30–22:00. Os topos nunca chegaram à tropopausa (16,9 km).
+       * A estereoscopia mede o topo. **Não diz quanta água super-resfriada havia entre 5,8 e 11,7 km.** Para isso continuam valendo o ensemble assimilado e a r39.
+     * **A nuvem fina sobre C (05:10–05:40)** não passa do limiar de 253 K no FY-2H, por isso a estatística acima não a pega.
+       * Sem esse filtro, a 12 km de C às 05:37 há 21 pontos com altura de 8,4–9,0 km, ~5 km acima do relevo. Às 05:07, antes dela, a camada de cúmulos sobre A e C fica em 6,4–7,7 km.
+       * Uma nuvem de gelo a ~9 km fica perto de −20 °C, o que é coerente com a r39. A amostra é pequena; vale como indício.
+3. **Em A:**
+   * Antes do evento, a geleira suspensa vinha acelerando havia meses (7 → 55 m/ano), e houve mais de 60 microssismos em duas semanas.
+   * Ruptura às **02:52:16 UTC**. O vídeo do drone de 黑沐 é das 10:53 BJT (02:53 UTC), já com a ruptura em curso.
+   * Os estrondos que 黑沐 ouviu "por volta de 10:30 BJT" (~02:30 UTC) têm horário duvidoso, porque 10:30 foi também o primeiro horário oficial.
+   * **Não verificados:** sinais anômalos do estudo da CAS/ITP (*Science Bulletin*, via Onlinekhabar) às 00:19, 01:05 e 02:30–02:34 UTC. Não se sabe em que estação nem em que lugar.
+   * **Céu sobre A nos 20 min antes da ruptura: três olhares de dois satélites, todos limpos.**
+     * Himawari-9 às **02:32:33** e **02:52:34**, hora real de varredura da linha de A (bloco 9 do HSD), Tb 274,9 K na segunda. A segunda varredura vem 18 s depois da ruptura. Não há imagem das 02:40.
+     * FY-2H às **02:36:49**, varredura da linha de A no arquivo das 02:30, baixado do NSMC em 04/12 (`scripts/fengyun/fy2h_a_c.py`, saídas em `data/processed/fy2h_a_c/`).
+       * O FY-2H vê de 79 E, com zênite de 33° em A, contra 58° do Himawari. Isso dá paralaxe muito menor.
+       * Tb 10,8 µm de 278,7 K em A. De 01:36:43 a 03:36:54 fica entre 275,0 e 278,7 K nas cinco varreduras.
+       * Pixel abaixo de 250 K mais próximo: a 55–58 km.
+     * O maior intervalo sem olhar ficou em 15 min 45 s, de 02:36:49 a 02:52:34. Um cumulonimbo não nasce e some nesse tempo.
+     * As células de 241–246 K que o Himawari vê a 22–27 km a leste, com 2 km de pixel, não aparecem abaixo de 250 K no FY-2H, que tem 5 km de pixel.
+     * Uma imagem sem correção de paralaxe do Himawari as põe ~22 km a oeste, quase em cima de A.
+     * Navegação do FY-2H: grade nominal, conferida contra o Himawari só na escala de 10–20 km. A órbita está inclinada: o satélite estava em ~0,4 N 79,2 E, posição tirada do zênite do próprio arquivo.
+4. **Em B:**
+   * O ML 2,5 às **02:35:12 UTC**, 17 min 4 s antes de A.
+   * Adhikari et al. acham origem tectônica "menos provável" do que um tremor raso de deslizamento, mas avisam que a coincidência não prova causa.
+   * Foi a 10 km de A e do outro lado da crista. Por isso não é "o começo de A" no mesmo lugar.
+5. **Em C:**
+   * Deslizamento às **05:59–06:00:35 UTC**, 3 h depois de A, com Ms 4,2 e ~10⁷ m³.
+   * Nenhuma testemunha. O Sentinel-1 e o Sentinel-2 não mostram lago acima de ~1 ha.
+   * **Himawari de 03:30 a 06:10** (baixado em 01/12; `scripts/himawari/trajetoria_reversa_eventos.py`, saídas em `data/processed/trajetoria_eventos/`):
+     * Das 01:10 às 04:30, o céu sobre A e C fica limpo (Tb 270–281 K) e a bigorna mais próxima, abaixo de 235 K, se afasta de 30 para 70 km.
+     * **Às 05:10–05:40 (10:55–11:25 NPT) uma nuvem local se forma bem em cima de C e de A**, com topo de 237–240 K e 87–174 km² abaixo de 250 K. Ela não existia às 05:00 e não chegou de fora: nasceu ali.
+     * Às 05:50 ela se desfaz (Tb 267–268 K). Às 06:00 há outra, menor, ~10 km a SO.
+     * É **20 a 50 min antes do 2º deslizamento**.
+     * **Que nuvem é** (visível 0,64 µm e vapor 6,2/6,9/7,3 µm baixados em 01/12, 3,9 µm em 02/12; `scripts/himawari/nuvem_antes_c_multibanda.py`, saídas em `data/processed/nuvem_antes_c/`):
+       * **Não é um cumulonimbo.** A diferença 6,2 − 10,4 µm dentro dela é de −13 a −20 K. No céu claro em volta é de −38 a −42 K, e num topo opaco a ~10 km seria perto de 0.
+       * **No visível ela não é mais clara que o entorno:** refletância de 0,37–0,44 contra 0,34–0,40. Uma nuvem espessa estaria em 0,6–0,9.
+       * **No 3,9 µm o topo é de gelo.** A refletância em 3,9 µm (r39, Rosenfeld & Lensky 1998) dentro dela é de 0,048–0,056 (máximo 0,083). No chão limpo em volta é de 0,082–0,098, e nos mesmos pixels às 05:00, antes da nuvem, de 0,087–0,101.
+         * A nuvem baixa a r39 em relação ao chão. Gotas de água a subiriam, para 0,1–0,3.
+         * A semitransparência puxa a r39 para cima, não para baixo. Por isso a queda é um sinal robusto de gelo.
+       * O mais provável é **nuvem fina de gelo, semitransparente**. Ela surge no meio de um campo de cúmulos de fim de manhã (10:45–11:45 NPT) que cobre toda a região.
+         * Há outras células frias de gelo a 45–55 km ao sul (posição corrigida da paralaxe), com r39 de 0,04–0,06.
+         * Entre 05:40 e 06:00, cúmulos com topo de água crescem a ~45 km a leste (28,1 N 85,9 E): r39 de 0,11–0,13 e área de 35 para 397 px. Às 06:00 há um elemento desse tipo também a ~21 km a SE de A.
+       * **O FY-2H confirma que é fina.** Visto quase de cima (zênite de 33°), o ponto C está a 275,6 K às 05:37:03 e a 269,3 K às 06:07:04. Nos quadros vizinhos o Himawari, com zênite de 58° e caminho 1,6 vez mais longo dentro da nuvem, dá 240–245 K.
+         * Uma nuvem opaca teria a mesma Tb nas duas visadas. Uma semitransparente parece bem mais fria na visada oblíqua.
+         * A diferença 10,8 − 12 µm do FY-2H em C sobe de 3,1 K às 05:07 (antes da nuvem) para 3,6 K às 05:37 e 5,2 K às 06:07. Em A, sob céu limpo, fica em 2,1–2,7 K. É a assinatura de cirro fino que se adensa.
+         * O FY-2H não tem nada abaixo de 250 K a menos de 85 km de C.
+       * Não é uma nuvem capaz de entregar massa ao chão em C. O centro dela, com a paralaxe corrigida, deriva para SO: fica a 5–7 km de A e C às 05:40 e a 12–13 km às 06:00.
+   * A trajetória reversa da nuvem que esteve sobre C antes, abaixo de 235 K e pela última vez às 23:50, é a mesma bigorna do planalto que cobriu A.
+6. **Rio abaixo:**
+   * Syabrubesi: última leitura às 02:55.
+   * Porto de Kyirong: o fluxo aparece na câmera às 02:59:52.
+   * Timure: tremor e cheia por volta de 03:00.
+   * Syabrubesi: o limnímetro para às 03:05.
+   * SMS de alerta às 03:30.
+   * A cheia chega a Galchhi às 04:43 e a Devghat às 10:15.
+
+**Consequências para a leitura:**
+* **"Dois terremotos" são dois deslizamentos (A e C), em lugares a 6 km um do outro e com 3 h de intervalo.** O único sinal que poderia ser tectônico é B, que foi num terceiro lugar.
+* **A hipótese atmosférica toca A e o sítio, e agora também C.** Antes de C há uma nuvem local, das 05:10 às 05:40, sobre o mesmo maciço. B está do outro lado da crista.
+* **Modelos e satélite falam do sítio, não de A.** Os 2,6 km entre os dois cabem num pixel de 3 km do d02, mas a cicatriz fica do outro lado da saída do anfiteatro. A bacia de 1,2 km² acima dela, apontada pelo vídeo do drone, é a que importa para a hipótese.
+* **O desprendimento "perto de Deding" em 25/08 à tarde (IRDR, § 1)** não tem lugar nem registro sísmico. Fica fora da figura.
+
+---
+
 ## 1. Linha do tempo
 
 | UTC | Como escrito (fuso) | Onde | O quê | Fonte | Conf. |

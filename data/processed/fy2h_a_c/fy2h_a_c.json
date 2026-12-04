@@ -1,0 +1,338 @@
+{
+ "A": [
+  {
+   "arquivo": "FY2H_FDI_ALL_NOM_20260826_0130.hdf",
+   "inicio": "2026-08-26 01:30:01",
+   "fim": "2026-08-26 01:43:58",
+   "satelite_lat_lon": [
+    0.014,
+    79.241
+   ],
+   "varredura_no_ponto": "01:36:43",
+   "tb_10_8_no_ponto_K": 275.0,
+   "btd_10_8_menos_12_K": 2.6,
+   "tb_3_75_no_ponto_K": 288.5,
+   "tb_min_raio_10km_aparente_K": 272.5,
+   "tb_min_raio_25km_verdadeiro_K": 263.5,
+   "frio_mais_proximo_km_aparente": 56.1,
+   "frio_mais_proximo_km_verdadeiro": 56.4,
+   "objetos_frios_80km": [
+    {
+     "dist_min_km_verdadeira": 56.4,
+     "centro_verdadeiro": [
+      27.907,
+      86.438
+     ],
+     "rumo_do_centro": "SE",
+     "dist_centro_km": 98.9,
+     "area_km2": 12098,
+     "tb_min_K": 220.5
+    }
+   ],
+   "himawari_quadros_vizinhos": [
+    {
+     "quadro": "202608260130",
+     "tb_no_ponto_K": 275.5,
+     "tb_min_raio_25km_K": 250.8,
+     "frio_mais_proximo_km": 26.8
+    },
+    {
+     "quadro": "202608260140",
+     "tb_no_ponto_K": 272.9,
+     "tb_min_raio_25km_K": 250.0,
+     "frio_mais_proximo_km": 21.5
+    }
+   ]
+  },
+  {
+   "arquivo": "FY2H_FDI_ALL_NOM_20260826_0200.hdf",
+   "inicio": "2026-08-26 02:00:02",
+   "fim": "2026-08-26 02:25:07",
+   "satelite_lat_lon": [
+    0.43,
+    79.225
+   ],
+   "varredura_no_ponto": "02:06:46",
+   "tb_10_8_no_ponto_K": 278.0,
+   "btd_10_8_menos_12_K": 2.1,
+   "tb_3_75_no_ponto_K": 291.5,
+   "tb_min_raio_10km_aparente_K": 274.9,
+   "tb_min_raio_25km_verdadeiro_K": 270.1,
+   "frio_mais_proximo_km_aparente": 52.5,
+   "frio_mais_proximo_km_verdadeiro": 54.3,
+   "objetos_frios_80km": [
+    {
+     "dist_min_km_verdadeira": 54.3,
+     "centro_verdadeiro": [
+      27.749,
+      86.441
+     ],
+     "rumo_do_centro": "SE",
+     "dist_centro_km": 107.9,
+     "area_km2": 9633,
+     "tb_min_K": 223.4
+    }
+   ],
+   "himawari_quadros_vizinhos": [
+    {
+     "quadro": "202608260200",
+     "tb_no_ponto_K": 269.7,
+     "tb_min_raio_25km_K": 243.4,
+     "frio_mais_proximo_km": 23.9
+    },
+    {
+     "quadro": "202608260210",
+     "tb_no_ponto_K": 271.7,
+     "tb_min_raio_25km_K": 246.0,
+     "frio_mais_proximo_km": 24.3
+    }
+   ]
+  },
+  {
+   "arquivo": "FY2H_FDI_ALL_NOM_20260826_0230.hdf",
+   "inicio": "2026-08-26 02:30:02",
+   "fim": "2026-08-26 02:43:58",
+   "satelite_lat_lon": [
+    0.842,
+    79.214
+   ],
+   "varredura_no_ponto": "02:36:49",
+   "tb_10_8_no_ponto_K": 278.7,
+   "btd_10_8_menos_12_K": 2.4,
+   "tb_3_75_no_ponto_K": 293.6,
+   "tb_min_raio_10km_aparente_K": 276.0,
+   "tb_min_raio_25km_verdadeiro_K": 271.0,
+   "frio_mais_proximo_km_aparente": 55.2,
+   "frio_mais_proximo_km_verdadeiro": 58.2,
+   "objetos_frios_80km": [
+    {
+     "dist_min_km_verdadeira": 58.2,
+     "centro_verdadeiro": [
+      27.814,
+      85.915
+     ],
+     "rumo_do_centro": "SE",
+     "dist_centro_km": 65.3,
+     "area_km2": 130,
+     "tb_min_K": 247.8
+    },
+    {
+     "dist_min_km_verdadeira": 74.9,
+     "centro_verdadeiro": [
+      28.281,
+      86.471
+     ],
+     "rumo_do_centro": "E",
+     "dist_centro_km": 92.5,
+     "area_km2": 841,
+     "tb_min_K": 236.9
+    }
+   ],
+   "himawari_quadros_vizinhos": [
+    {
+     "quadro": "202608260230",
+     "tb_no_ponto_K": 280.2,
+     "tb_min_raio_25km_K": 251.0,
+     "frio_mais_proximo_km": 26.0
+    }
+   ]
+  },
+  {
+   "arquivo": "FY2H_FDI_ALL_NOM_20260826_0300.hdf",
+   "inicio": "2026-08-26 03:00:01",
+   "fim": "2026-08-26 03:25:07",
+   "satelite_lat_lon": [
+    1.235,
+    79.203
+   ],
+   "varredura_no_ponto": "03:06:51",
+   "tb_10_8_no_ponto_K": 278.4,
+   "btd_10_8_menos_12_K": 2.6,
+   "tb_3_75_no_ponto_K": 295.1,
+   "tb_min_raio_10km_aparente_K": 276.8,
+   "tb_min_raio_25km_verdadeiro_K": 269.2,
+   "frio_mais_proximo_km_aparente": 51.6,
+   "frio_mais_proximo_km_verdadeiro": 55.8,
+   "objetos_frios_80km": [
+    {
+     "dist_min_km_verdadeira": 55.8,
+     "centro_verdadeiro": [
+      27.25,
+      86.341
+     ],
+     "rumo_do_centro": "SE",
+     "dist_centro_km": 140.7,
+     "area_km2": 5237,
+     "tb_min_K": 225.0
+    },
+    {
+     "dist_min_km_verdadeira": 70.4,
+     "centro_verdadeiro": [
+      28.275,
+      86.27
+     ],
+     "rumo_do_centro": "E",
+     "dist_centro_km": 72.7,
+     "area_km2": 47,
+     "tb_min_K": 249.2
+    }
+   ],
+   "himawari_quadros_vizinhos": [
+    {
+     "quadro": "202608260300",
+     "tb_no_ponto_K": 274.5,
+     "tb_min_raio_25km_K": 251.7,
+     "frio_mais_proximo_km": 26.8
+    },
+    {
+     "quadro": "202608260310",
+     "tb_no_ponto_K": 275.8,
+     "tb_min_raio_25km_K": 244.2,
+     "frio_mais_proximo_km": 22.9
+    }
+   ]
+  },
+  {
+   "arquivo": "FY2H_FDI_ALL_NOM_20260826_0330.hdf",
+   "inicio": "2026-08-26 03:30:01",
+   "fim": "2026-08-26 03:43:58",
+   "satelite_lat_lon": [
+    1.609,
+    79.194
+   ],
+   "varredura_no_ponto": "03:36:54",
+   "tb_10_8_no_ponto_K": 278.2,
+   "btd_10_8_menos_12_K": 2.7,
+   "tb_3_75_no_ponto_K": 297.2,
+   "tb_min_raio_10km_aparente_K": 276.6,
+   "tb_min_raio_25km_verdadeiro_K": 270.4,
+   "frio_mais_proximo_km_aparente": 55.2,
+   "frio_mais_proximo_km_verdadeiro": 59.8,
+   "objetos_frios_80km": [
+    {
+     "dist_min_km_verdadeira": 59.8,
+     "centro_verdadeiro": [
+      27.658,
+      85.636
+     ],
+     "rumo_do_centro": "S",
+     "dist_centro_km": 71.3,
+     "area_km2": 399,
+     "tb_min_K": 238.5
+    }
+   ],
+   "himawari_quadros_vizinhos": [
+    {
+     "quadro": "202608260330",
+     "tb_no_ponto_K": 274.3,
+     "tb_min_raio_25km_K": 251.2,
+     "frio_mais_proximo_km": 38.5
+    },
+    {
+     "quadro": "202608260340",
+     "tb_no_ponto_K": 274.7,
+     "tb_min_raio_25km_K": 254.6,
+     "frio_mais_proximo_km": 42.4
+    }
+   ]
+  }
+ ],
+ "C": [
+  {
+   "arquivo": "FY2H_FDI_ALL_NOM_20260826_0500.hdf",
+   "inicio": "2026-08-26 05:00:01",
+   "fim": "2026-08-26 05:25:07",
+   "satelite_lat_lon": [
+    2.541,
+    79.191
+   ],
+   "varredura_no_ponto": "05:07:00",
+   "tb_10_8_no_ponto_K": 277.3,
+   "btd_10_8_menos_12_K": 3.1,
+   "tb_3_75_no_ponto_K": 304.8,
+   "tb_min_raio_10km_aparente_K": 270.6,
+   "tb_min_raio_25km_verdadeiro_K": 266.9,
+   "frio_mais_proximo_km_aparente": 78.5,
+   "frio_mais_proximo_km_verdadeiro": 83.2,
+   "objetos_frios_80km": [],
+   "himawari_quadros_vizinhos": [
+    {
+     "quadro": "202608260500",
+     "tb_no_ponto_K": 269.4,
+     "tb_min_raio_25km_K": 249.3,
+     "frio_mais_proximo_km": 8.6
+    },
+    {
+     "quadro": "202608260510",
+     "tb_no_ponto_K": 254.8,
+     "tb_min_raio_25km_K": 246.7,
+     "frio_mais_proximo_km": 4.0
+    }
+   ]
+  },
+  {
+   "arquivo": "FY2H_FDI_ALL_NOM_20260826_0530.hdf",
+   "inicio": "2026-08-26 05:30:01",
+   "fim": "2026-08-26 05:55:07",
+   "satelite_lat_lon": [
+    2.768,
+    79.196
+   ],
+   "varredura_no_ponto": "05:37:03",
+   "tb_10_8_no_ponto_K": 275.6,
+   "btd_10_8_menos_12_K": 3.6,
+   "tb_3_75_no_ponto_K": 304.7,
+   "tb_min_raio_10km_aparente_K": 266.9,
+   "tb_min_raio_25km_verdadeiro_K": 264.2,
+   "frio_mais_proximo_km_aparente": 84.7,
+   "frio_mais_proximo_km_verdadeiro": 89.3,
+   "objetos_frios_80km": [],
+   "himawari_quadros_vizinhos": [
+    {
+     "quadro": "202608260530",
+     "tb_no_ponto_K": 240.4,
+     "tb_min_raio_25km_K": 240.4,
+     "frio_mais_proximo_km": 0.9
+    },
+    {
+     "quadro": "202608260540",
+     "tb_no_ponto_K": 244.9,
+     "tb_min_raio_25km_K": 237.2,
+     "frio_mais_proximo_km": 0.9
+    }
+   ]
+  },
+  {
+   "arquivo": "FY2H_FDI_ALL_NOM_20260826_0600.hdf",
+   "inicio": "2026-08-26 06:00:02",
+   "fim": "2026-08-26 06:25:07",
+   "satelite_lat_lon": [
+    2.948,
+    79.205
+   ],
+   "varredura_no_ponto": "06:07:04",
+   "tb_10_8_no_ponto_K": 269.3,
+   "btd_10_8_menos_12_K": 5.2,
+   "tb_3_75_no_ponto_K": 309.8,
+   "tb_min_raio_10km_aparente_K": 265.2,
+   "tb_min_raio_25km_verdadeiro_K": 259.1,
+   "frio_mais_proximo_km_aparente": 93.6,
+   "frio_mais_proximo_km_verdadeiro": 98.1,
+   "objetos_frios_80km": [],
+   "himawari_quadros_vizinhos": [
+    {
+     "quadro": "202608260600",
+     "tb_no_ponto_K": 262.2,
+     "tb_min_raio_25km_K": 236.4,
+     "frio_mais_proximo_km": 10.5
+    },
+    {
+     "quadro": "202608260610",
+     "tb_no_ponto_K": 262.8,
+     "tb_min_raio_25km_K": 237.4,
+     "frio_mais_proximo_km": 12.5
+    }
+   ]
+  }
+ ]
+}

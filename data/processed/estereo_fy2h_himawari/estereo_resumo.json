@@ -1,0 +1,2119 @@
+{
+ "20260825_1600": {
+  "arquivo": "20260825_1600",
+  "fy_varredura_em_A": "2026-08-25 16:06:43",
+  "sat_fy": [
+   -1.99,
+   79.24
+  ],
+  "navegacao": {
+   "dl": 1.56,
+   "dc": 1.11,
+   "r": 0.79,
+   "n": 1093,
+   "borda": false
+  },
+  "himawari": [
+   "16:02:33",
+   "16:32:33"
+  ],
+  "peso_interp": 0.14,
+  "era5": "2026-08-25T15:00",
+  "z0C_km": 5.8135968308929,
+  "z_m38C_km": 11.66385813297585,
+  "tropopausa_wmo_km": 16.886462247556505,
+  "ponto_frio_km": 16.886462247556505,
+  "chao_planalto": {
+   "n": 213,
+   "mediana_z_menos_dem_km": 0.75,
+   "p16_p84_km": [
+    -0.52,
+    5.1
+   ]
+  },
+  "eventos": {
+   "A": {
+    "15 km": {
+     "pontos": 162,
+     "nuvem_tb253": 10,
+     "tb_min_K": 250.6,
+     "nuvem_com_altura": 10,
+     "z_mediana_km": 11.4,
+     "z_p90_km": 11.7,
+     "z_max_km": 11.7,
+     "z_tb_mediana_km": 9.5,
+     "estereo_menos_ztb_mediana_km": 1.8,
+     "btd_mediana_K": 3.7,
+     "tb_mediana_K": 251.8,
+     "frac_acima_0C": 1.0,
+     "frac_acima_m38C": 0.2
+    },
+    "30 km": {
+     "pontos": 650,
+     "nuvem_tb253": 112,
+     "tb_min_K": 247.7,
+     "nuvem_com_altura": 112,
+     "z_mediana_km": 11.1,
+     "z_p90_km": 11.5,
+     "z_max_km": 11.7,
+     "z_tb_mediana_km": 9.7,
+     "estereo_menos_ztb_mediana_km": 1.4,
+     "btd_mediana_K": 4.1,
+     "tb_mediana_K": 250.3,
+     "frac_acima_0C": 1.0,
+     "frac_acima_m38C": 0.03
+    }
+   },
+   "C": {
+    "15 km": {
+     "pontos": 164,
+     "nuvem_tb253": 0,
+     "tb_min_K": 253.2
+    },
+    "30 km": {
+     "pontos": 647,
+     "nuvem_tb253": 89,
+     "tb_min_K": 247.7,
+     "nuvem_com_altura": 89,
+     "z_mediana_km": 11.2,
+     "z_p90_km": 11.5,
+     "z_max_km": 11.7,
+     "z_tb_mediana_km": 9.7,
+     "estereo_menos_ztb_mediana_km": 1.4,
+     "btd_mediana_K": 3.9,
+     "tb_mediana_K": 250.3,
+     "frac_acima_0C": 1.0,
+     "frac_acima_m38C": 0.03
+    }
+   }
+  },
+  "macico_27.9-28.8N_84.8-86.2E": {
+   "frac_nuvem_tb253": 0.16,
+   "frac_nuvem_com_altura": 0.69,
+   "nuvem_com_altura": 348,
+   "z_mediana_km": 9.4,
+   "z_p90_km": 11.3,
+   "z_max_km": 12.6,
+   "z_tb_mediana_km": 9.8,
+   "estereo_menos_ztb_mediana_km": -0.5,
+   "btd_mediana_K": 3.7,
+   "tb_mediana_K": 249.5,
+   "frac_acima_0C": 0.94,
+   "frac_acima_m38C": 0.03
+  }
+ },
+ "20260825_1630": {
+  "arquivo": "20260825_1630",
+  "fy_varredura_em_A": "2026-08-25 16:36:40",
+  "sat_fy": [
+   -2.3,
+   79.24
+  ],
+  "navegacao": {
+   "dl": 1.67,
+   "dc": 1.04,
+   "r": 0.81,
+   "n": 1433,
+   "borda": false
+  },
+  "himawari": [
+   "16:32:33",
+   "17:02:33"
+  ],
+  "peso_interp": 0.14,
+  "era5": "2026-08-25T18:00",
+  "z0C_km": 5.7239234048847525,
+  "z_m38C_km": 11.650940212812634,
+  "tropopausa_wmo_km": 16.87274547118537,
+  "ponto_frio_km": 16.87274547118537,
+  "chao_planalto": {
+   "n": 259,
+   "mediana_z_menos_dem_km": 3.27,
+   "p16_p84_km": [
+    -1.7,
+    9.82
+   ]
+  },
+  "eventos": {
+   "A": {
+    "15 km": {
+     "pontos": 162,
+     "nuvem_tb253": 41,
+     "tb_min_K": 250.8,
+     "nuvem_com_altura": 33,
+     "z_mediana_km": 13.2,
+     "z_p90_km": 13.3,
+     "z_max_km": 13.3,
+     "z_tb_mediana_km": 9.5,
+     "estereo_menos_ztb_mediana_km": 3.7,
+     "btd_mediana_K": 4.8,
+     "tb_mediana_K": 251.7,
+     "frac_acima_0C": 1.0,
+     "frac_acima_m38C": 1.0
+    },
+    "30 km": {
+     "pontos": 650,
+     "nuvem_tb253": 101,
+     "tb_min_K": 245.5,
+     "nuvem_com_altura": 64,
+     "z_mediana_km": 13.2,
+     "z_p90_km": 13.3,
+     "z_max_km": 13.5,
+     "z_tb_mediana_km": 9.5,
+     "estereo_menos_ztb_mediana_km": 3.7,
+     "btd_mediana_K": 4.7,
+     "tb_mediana_K": 251.9,
+     "frac_acima_0C": 1.0,
+     "frac_acima_m38C": 0.83
+    }
+   },
+   "C": {
+    "15 km": {
+     "pontos": 164,
+     "nuvem_tb253": 56,
+     "tb_min_K": 250.8,
+     "nuvem_com_altura": 48,
+     "z_mediana_km": 13.2,
+     "z_p90_km": 13.3,
+     "z_max_km": 13.5,
+     "z_tb_mediana_km": 9.5,
+     "estereo_menos_ztb_mediana_km": 3.7,
+     "btd_mediana_K": 4.7,
+     "tb_mediana_K": 251.7,
+     "frac_acima_0C": 1.0,
+     "frac_acima_m38C": 1.0
+    },
+    "30 km": {
+     "pontos": 647,
+     "nuvem_tb253": 84,
+     "tb_min_K": 249.3,
+     "nuvem_com_altura": 53,
+     "z_mediana_km": 13.2,
+     "z_p90_km": 13.3,
+     "z_max_km": 13.5,
+     "z_tb_mediana_km": 9.5,
+     "estereo_menos_ztb_mediana_km": 3.7,
+     "btd_mediana_K": 4.7,
+     "tb_mediana_K": 251.8,
+     "frac_acima_0C": 1.0,
+     "frac_acima_m38C": 1.0
+    }
+   }
+  },
+  "macico_27.9-28.8N_84.8-86.2E": {
+   "frac_nuvem_tb253": 0.14,
+   "frac_nuvem_com_altura": 0.59,
+   "nuvem_com_altura": 260,
+   "z_mediana_km": 11.1,
+   "z_p90_km": 13.3,
+   "z_max_km": 17.7,
+   "z_tb_mediana_km": 9.8,
+   "estereo_menos_ztb_mediana_km": 1.2,
+   "btd_mediana_K": 3.7,
+   "tb_mediana_K": 249.4,
+   "frac_acima_0C": 0.88,
+   "frac_acima_m38C": 0.37
+  }
+ },
+ "20260825_1700": {
+  "arquivo": "20260825_1700",
+  "fy_varredura_em_A": "2026-08-25 17:06:38",
+  "sat_fy": [
+   -2.57,
+   79.24
+  ],
+  "navegacao": {
+   "dl": 1.71,
+   "dc": 1.76,
+   "r": 0.79,
+   "n": 1540,
+   "borda": false
+  },
+  "himawari": [
+   "17:02:33",
+   "17:12:33"
+  ],
+  "peso_interp": 0.41,
+  "era5": "2026-08-25T18:00",
+  "z0C_km": 5.7239234048847525,
+  "z_m38C_km": 11.650940212812634,
+  "tropopausa_wmo_km": 16.87274547118537,
+  "ponto_frio_km": 16.87274547118537,
+  "chao_planalto": {
+   "n": 115,
+   "mediana_z_menos_dem_km": -0.22,
+   "p16_p84_km": [
+    -1.21,
+    1.35
+   ]
+  },
+  "eventos": {
+   "A": {
+    "15 km": {
+     "pontos": 162,
+     "nuvem_tb253": 0,
+     "tb_min_K": 257.5
+    },
+    "30 km": {
+     "pontos": 650,
+     "nuvem_tb253": 20,
+     "tb_min_K": 250.6,
+     "nuvem_com_altura": 10,
+     "z_mediana_km": 9.9,
+     "z_p90_km": 10.2,
+     "z_max_km": 10.3,
+     "z_tb_mediana_km": 9.4,
+     "estereo_menos_ztb_mediana_km": 0.4,
+     "btd_mediana_K": 4.1,
+     "tb_mediana_K": 252.3,
+     "frac_acima_0C": 1.0,
+     "frac_acima_m38C": 0.0
+    }
+   },
+   "C": {
+    "15 km": {
+     "pontos": 164,
+     "nuvem_tb253": 0,
+     "tb_min_K": 257.0
+    },
+    "30 km": {
+     "pontos": 647,
+     "nuvem_tb253": 8,
+     "tb_min_K": 251.1,
+     "nuvem_com_altura": 3,
+     "z_mediana_km": 9.1,
+     "z_p90_km": 9.4,
+     "z_max_km": 9.5,
+     "z_tb_mediana_km": 9.3,
+     "estereo_menos_ztb_mediana_km": -0.2,
+     "btd_mediana_K": 5.2,
+     "tb_mediana_K": 252.8,
+     "frac_acima_0C": 1.0,
+     "frac_acima_m38C": 0.0
+    }
+   }
+  },
+  "macico_27.9-28.8N_84.8-86.2E": {
+   "frac_nuvem_tb253": 0.2,
+   "frac_nuvem_com_altura": 0.63,
+   "nuvem_com_altura": 399,
+   "z_mediana_km": 10.7,
+   "z_p90_km": 13.2,
+   "z_max_km": 17.7,
+   "z_tb_mediana_km": 9.9,
+   "estereo_menos_ztb_mediana_km": 0.3,
+   "btd_mediana_K": 3.9,
+   "tb_mediana_K": 249.0,
+   "frac_acima_0C": 0.93,
+   "frac_acima_m38C": 0.22
+  }
+ },
+ "20260825_2000": {
+  "arquivo": "20260825_2000",
+  "fy_varredura_em_A": "2026-08-25 20:06:30",
+  "sat_fy": [
+   -3.19,
+   79.29
+  ],
+  "navegacao": {
+   "dl": 2.01,
+   "dc": 2.48,
+   "r": 0.71,
+   "n": 1195,
+   "borda": false
+  },
+  "himawari": [
+   "20:02:33",
+   "20:12:33"
+  ],
+  "peso_interp": 0.4,
+  "era5": "2026-08-25T21:00",
+  "z0C_km": 5.74579667454895,
+  "z_m38C_km": 11.629741205600286,
+  "tropopausa_wmo_km": 16.85385204172679,
+  "ponto_frio_km": 16.85385204172679,
+  "chao_planalto": {
+   "n": 2,
+   "mediana_z_menos_dem_km": null,
+   "p16_p84_km": null
+  },
+  "eventos": {
+   "A": {
+    "15 km": {
+     "pontos": 162,
+     "nuvem_tb253": 153,
+     "tb_min_K": 221.6,
+     "nuvem_com_altura": 153,
+     "z_mediana_km": 8.5,
+     "z_p90_km": 9.7,
+     "z_max_km": 10.4,
+     "z_tb_mediana_km": 11.1,
+     "estereo_menos_ztb_mediana_km": -2.9,
+     "btd_mediana_K": 3.9,
+     "tb_mediana_K": 239.4,
+     "frac_acima_0C": 1.0,
+     "frac_acima_m38C": 0.0
+    },
+    "30 km": {
+     "pontos": 650,
+     "nuvem_tb253": 570,
+     "tb_min_K": 212.7,
+     "nuvem_com_altura": 536,
+     "z_mediana_km": 9.3,
+     "z_p90_km": 10.8,
+     "z_max_km": 11.1,
+     "z_tb_mediana_km": 11.3,
+     "estereo_menos_ztb_mediana_km": -2.8,
+     "btd_mediana_K": 3.2,
+     "tb_mediana_K": 238.0,
+     "frac_acima_0C": 1.0,
+     "frac_acima_m38C": 0.0
+    }
+   },
+   "C": {
+    "15 km": {
+     "pontos": 164,
+     "nuvem_tb253": 164,
+     "tb_min_K": 222.8,
+     "nuvem_com_altura": 164,
+     "z_mediana_km": 8.8,
+     "z_p90_km": 10.0,
+     "z_max_km": 10.7,
+     "z_tb_mediana_km": 11.1,
+     "estereo_menos_ztb_mediana_km": -2.7,
+     "btd_mediana_K": 3.9,
+     "tb_mediana_K": 239.3,
+     "frac_acima_0C": 1.0,
+     "frac_acima_m38C": 0.0
+    },
+    "30 km": {
+     "pontos": 647,
+     "nuvem_tb253": 593,
+     "tb_min_K": 212.7,
+     "nuvem_com_altura": 511,
+     "z_mediana_km": 9.4,
+     "z_p90_km": 10.7,
+     "z_max_km": 11.1,
+     "z_tb_mediana_km": 11.2,
+     "estereo_menos_ztb_mediana_km": -2.8,
+     "btd_mediana_K": 3.2,
+     "tb_mediana_K": 238.6,
+     "frac_acima_0C": 1.0,
+     "frac_acima_m38C": 0.0
+    }
+   }
+  },
+  "macico_27.9-28.8N_84.8-86.2E": {
+   "frac_nuvem_tb253": 0.95,
+   "frac_nuvem_com_altura": 0.82,
+   "nuvem_com_altura": 2466,
+   "z_mediana_km": 10.1,
+   "z_p90_km": 11.1,
+   "z_max_km": 13.0,
+   "z_tb_mediana_km": 11.2,
+   "estereo_menos_ztb_mediana_km": -1.2,
+   "btd_mediana_K": 3.1,
+   "tb_mediana_K": 238.4,
+   "frac_acima_0C": 1.0,
+   "frac_acima_m38C": 0.04
+  }
+ },
+ "20260825_2030": {
+  "arquivo": "20260825_2030",
+  "fy_varredura_em_A": "2026-08-25 20:36:30",
+  "sat_fy": [
+   -3.1,
+   79.3
+  ],
+  "navegacao": {
+   "dl": 1.75,
+   "dc": 1.45,
+   "r": 0.72,
+   "n": 1217,
+   "borda": false
+  },
+  "himawari": [
+   "20:32:33",
+   "20:42:33"
+  ],
+  "peso_interp": 0.4,
+  "era5": "2026-08-25T21:00",
+  "z0C_km": 5.74579667454895,
+  "z_m38C_km": 11.629741205600286,
+  "tropopausa_wmo_km": 16.85385204172679,
+  "ponto_frio_km": 16.85385204172679,
+  "chao_planalto": {
+   "n": 0,
+   "mediana_z_menos_dem_km": null,
+   "p16_p84_km": null
+  },
+  "eventos": {
+   "A": {
+    "15 km": {
+     "pontos": 162,
+     "nuvem_tb253": 162,
+     "tb_min_K": 225.1,
+     "nuvem_com_altura": 162,
+     "z_mediana_km": 10.0,
+     "z_p90_km": 10.8,
+     "z_max_km": 11.2,
+     "z_tb_mediana_km": 10.7,
+     "estereo_menos_ztb_mediana_km": -0.9,
+     "btd_mediana_K": 3.3,
+     "tb_mediana_K": 242.1,
+     "frac_acima_0C": 1.0,
+     "frac_acima_m38C": 0.0
+    },
+    "30 km": {
+     "pontos": 650,
+     "nuvem_tb253": 650,
+     "tb_min_K": 213.2,
+     "nuvem_com_altura": 642,
+     "z_mediana_km": 10.3,
+     "z_p90_km": 11.5,
+     "z_max_km": 13.1,
+     "z_tb_mediana_km": 10.8,
+     "estereo_menos_ztb_mediana_km": -0.2,
+     "btd_mediana_K": 2.8,
+     "tb_mediana_K": 241.8,
+     "frac_acima_0C": 1.0,
+     "frac_acima_m38C": 0.09
+    }
+   },
+   "C": {
+    "15 km": {
+     "pontos": 164,
+     "nuvem_tb253": 164,
+     "tb_min_K": 226.1,
+     "nuvem_com_altura": 164,
+     "z_mediana_km": 9.7,
+     "z_p90_km": 10.5,
+     "z_max_km": 10.7,
+     "z_tb_mediana_km": 10.8,
+     "estereo_menos_ztb_mediana_km": -1.3,
+     "btd_mediana_K": 3.3,
+     "tb_mediana_K": 241.9,
+     "frac_acima_0C": 1.0,
+     "frac_acima_m38C": 0.0
+    },
+    "30 km": {
+     "pontos": 647,
+     "nuvem_tb253": 647,
+     "tb_min_K": 213.2,
+     "nuvem_com_altura": 627,
+     "z_mediana_km": 10.1,
+     "z_p90_km": 11.2,
+     "z_max_km": 12.7,
+     "z_tb_mediana_km": 10.8,
+     "estereo_menos_ztb_mediana_km": -0.5,
+     "btd_mediana_K": 2.9,
+     "tb_mediana_K": 241.6,
+     "frac_acima_0C": 1.0,
+     "frac_acima_m38C": 0.04
+    }
+   }
+  },
+  "macico_27.9-28.8N_84.8-86.2E": {
+   "frac_nuvem_tb253": 0.97,
+   "frac_nuvem_com_altura": 0.85,
+   "nuvem_com_altura": 2611,
+   "z_mediana_km": 11.2,
+   "z_p90_km": 12.7,
+   "z_max_km": 14.8,
+   "z_tb_mediana_km": 11.3,
+   "estereo_menos_ztb_mediana_km": -0.1,
+   "btd_mediana_K": 3.2,
+   "tb_mediana_K": 237.7,
+   "frac_acima_0C": 0.99,
+   "frac_acima_m38C": 0.38
+  }
+ },
+ "20260825_2100": {
+  "arquivo": "20260825_2100",
+  "fy_varredura_em_A": "2026-08-25 21:06:30",
+  "sat_fy": [
+   -2.97,
+   79.3
+  ],
+  "navegacao": {
+   "dl": 1.74,
+   "dc": 1.59,
+   "r": 0.71,
+   "n": 1323,
+   "borda": false
+  },
+  "himawari": [
+   "21:02:33",
+   "21:12:33"
+  ],
+  "peso_interp": 0.4,
+  "era5": "2026-08-25T21:00",
+  "z0C_km": 5.74579667454895,
+  "z_m38C_km": 11.629741205600286,
+  "tropopausa_wmo_km": 16.85385204172679,
+  "ponto_frio_km": 16.85385204172679,
+  "chao_planalto": {
+   "n": 3,
+   "mediana_z_menos_dem_km": null,
+   "p16_p84_km": null
+  },
+  "eventos": {
+   "A": {
+    "15 km": {
+     "pontos": 162,
+     "nuvem_tb253": 162,
+     "tb_min_K": 223.5,
+     "nuvem_com_altura": 102,
+     "z_mediana_km": 11.4,
+     "z_p90_km": 11.5,
+     "z_max_km": 11.7,
+     "z_tb_mediana_km": 10.3,
+     "estereo_menos_ztb_mediana_km": 0.9,
+     "btd_mediana_K": 2.7,
+     "tb_mediana_K": 245.6,
+     "frac_acima_0C": 1.0,
+     "frac_acima_m38C": 0.02
+    },
+    "30 km": {
+     "pontos": 650,
+     "nuvem_tb253": 650,
+     "tb_min_K": 218.3,
+     "nuvem_com_altura": 535,
+     "z_mediana_km": 11.4,
+     "z_p90_km": 11.9,
+     "z_max_km": 12.8,
+     "z_tb_mediana_km": 11.5,
+     "estereo_menos_ztb_mediana_km": 0.1,
+     "btd_mediana_K": 2.8,
+     "tb_mediana_K": 236.5,
+     "frac_acima_0C": 1.0,
+     "frac_acima_m38C": 0.24
+    }
+   },
+   "C": {
+    "15 km": {
+     "pontos": 164,
+     "nuvem_tb253": 164,
+     "tb_min_K": 224.3,
+     "nuvem_com_altura": 112,
+     "z_mediana_km": 11.1,
+     "z_p90_km": 11.5,
+     "z_max_km": 11.6,
+     "z_tb_mediana_km": 10.1,
+     "estereo_menos_ztb_mediana_km": 0.9,
+     "btd_mediana_K": 2.7,
+     "tb_mediana_K": 247.1,
+     "frac_acima_0C": 1.0,
+     "frac_acima_m38C": 0.0
+    },
+    "30 km": {
+     "pontos": 647,
+     "nuvem_tb253": 643,
+     "tb_min_K": 218.0,
+     "nuvem_com_altura": 539,
+     "z_mediana_km": 11.4,
+     "z_p90_km": 11.8,
+     "z_max_km": 12.8,
+     "z_tb_mediana_km": 11.2,
+     "estereo_menos_ztb_mediana_km": 0.2,
+     "btd_mediana_K": 2.8,
+     "tb_mediana_K": 238.8,
+     "frac_acima_0C": 1.0,
+     "frac_acima_m38C": 0.2
+    }
+   }
+  },
+  "macico_27.9-28.8N_84.8-86.2E": {
+   "frac_nuvem_tb253": 0.87,
+   "frac_nuvem_com_altura": 0.91,
+   "nuvem_com_altura": 2510,
+   "z_mediana_km": 11.5,
+   "z_p90_km": 12.4,
+   "z_max_km": 13.4,
+   "z_tb_mediana_km": 11.5,
+   "estereo_menos_ztb_mediana_km": -0.2,
+   "btd_mediana_K": 3.2,
+   "tb_mediana_K": 236.1,
+   "frac_acima_0C": 1.0,
+   "frac_acima_m38C": 0.44
+  }
+ },
+ "20260825_2130": {
+  "arquivo": "20260825_2130",
+  "fy_varredura_em_A": "2026-08-25 21:36:30",
+  "sat_fy": [
+   -2.78,
+   79.31
+  ],
+  "navegacao": {
+   "dl": 1.76,
+   "dc": 1.37,
+   "r": 0.73,
+   "n": 1680,
+   "borda": false
+  },
+  "himawari": [
+   "21:32:33",
+   "21:42:33"
+  ],
+  "peso_interp": 0.4,
+  "era5": "2026-08-25T21:00",
+  "z0C_km": 5.74579667454895,
+  "z_m38C_km": 11.629741205600286,
+  "tropopausa_wmo_km": 16.85385204172679,
+  "ponto_frio_km": 16.85385204172679,
+  "chao_planalto": {
+   "n": 56,
+   "mediana_z_menos_dem_km": 6.35,
+   "p16_p84_km": [
+    4.06,
+    7.2
+   ]
+  },
+  "eventos": {
+   "A": {
+    "15 km": {
+     "pontos": 162,
+     "nuvem_tb253": 162,
+     "tb_min_K": 226.0,
+     "nuvem_com_altura": 162,
+     "z_mediana_km": 13.6,
+     "z_p90_km": 14.6,
+     "z_max_km": 14.8,
+     "z_tb_mediana_km": 12.0,
+     "estereo_menos_ztb_mediana_km": 1.8,
+     "btd_mediana_K": 2.8,
+     "tb_mediana_K": 232.2,
+     "frac_acima_0C": 1.0,
+     "frac_acima_m38C": 0.98
+    },
+    "30 km": {
+     "pontos": 650,
+     "nuvem_tb253": 643,
+     "tb_min_K": 223.4,
+     "nuvem_com_altura": 643,
+     "z_mediana_km": 12.6,
+     "z_p90_km": 14.0,
+     "z_max_km": 14.8,
+     "z_tb_mediana_km": 12.0,
+     "estereo_menos_ztb_mediana_km": 0.6,
+     "btd_mediana_K": 3.1,
+     "tb_mediana_K": 232.0,
+     "frac_acima_0C": 1.0,
+     "frac_acima_m38C": 0.89
+    }
+   },
+   "C": {
+    "15 km": {
+     "pontos": 164,
+     "nuvem_tb253": 164,
+     "tb_min_K": 226.0,
+     "nuvem_com_altura": 164,
+     "z_mediana_km": 13.8,
+     "z_p90_km": 14.6,
+     "z_max_km": 14.8,
+     "z_tb_mediana_km": 11.6,
+     "estereo_menos_ztb_mediana_km": 2.5,
+     "btd_mediana_K": 2.7,
+     "tb_mediana_K": 235.5,
+     "frac_acima_0C": 1.0,
+     "frac_acima_m38C": 1.0
+    },
+    "30 km": {
+     "pontos": 647,
+     "nuvem_tb253": 624,
+     "tb_min_K": 223.4,
+     "nuvem_com_altura": 624,
+     "z_mediana_km": 12.8,
+     "z_p90_km": 14.0,
+     "z_max_km": 14.8,
+     "z_tb_mediana_km": 12.0,
+     "estereo_menos_ztb_mediana_km": 0.7,
+     "btd_mediana_K": 3.1,
+     "tb_mediana_K": 232.0,
+     "frac_acima_0C": 1.0,
+     "frac_acima_m38C": 0.9
+    }
+   }
+  },
+  "macico_27.9-28.8N_84.8-86.2E": {
+   "frac_nuvem_tb253": 0.72,
+   "frac_nuvem_com_altura": 0.99,
+   "nuvem_com_altura": 2249,
+   "z_mediana_km": 12.5,
+   "z_p90_km": 13.8,
+   "z_max_km": 14.9,
+   "z_tb_mediana_km": 11.8,
+   "estereo_menos_ztb_mediana_km": 0.7,
+   "btd_mediana_K": 3.0,
+   "tb_mediana_K": 233.7,
+   "frac_acima_0C": 1.0,
+   "frac_acima_m38C": 0.81
+  }
+ },
+ "20260825_2200": {
+  "arquivo": "20260825_2200",
+  "fy_varredura_em_A": "2026-08-25 22:06:31",
+  "sat_fy": [
+   -2.54,
+   79.31
+  ],
+  "navegacao": {
+   "dl": 1.82,
+   "dc": 1.33,
+   "r": 0.79,
+   "n": 1880,
+   "borda": false
+  },
+  "himawari": [
+   "22:02:33",
+   "22:12:33"
+  ],
+  "peso_interp": 0.4,
+  "era5": "2026-08-25T21:00",
+  "z0C_km": 5.74579667454895,
+  "z_m38C_km": 11.629741205600286,
+  "tropopausa_wmo_km": 16.85385204172679,
+  "ponto_frio_km": 16.85385204172679,
+  "chao_planalto": {
+   "n": 42,
+   "mediana_z_menos_dem_km": null,
+   "p16_p84_km": null
+  },
+  "eventos": {
+   "A": {
+    "15 km": {
+     "pontos": 162,
+     "nuvem_tb253": 162,
+     "tb_min_K": 225.3,
+     "nuvem_com_altura": 162,
+     "z_mediana_km": 12.0,
+     "z_p90_km": 12.8,
+     "z_max_km": 13.9,
+     "z_tb_mediana_km": 12.3,
+     "estereo_menos_ztb_mediana_km": -0.2,
+     "btd_mediana_K": 4.0,
+     "tb_mediana_K": 229.6,
+     "frac_acima_0C": 1.0,
+     "frac_acima_m38C": 0.71
+    },
+    "30 km": {
+     "pontos": 650,
+     "nuvem_tb253": 561,
+     "tb_min_K": 225.3,
+     "nuvem_com_altura": 561,
+     "z_mediana_km": 12.7,
+     "z_p90_km": 13.9,
+     "z_max_km": 14.3,
+     "z_tb_mediana_km": 12.0,
+     "estereo_menos_ztb_mediana_km": 1.1,
+     "btd_mediana_K": 3.6,
+     "tb_mediana_K": 232.4,
+     "frac_acima_0C": 1.0,
+     "frac_acima_m38C": 0.8
+    }
+   },
+   "C": {
+    "15 km": {
+     "pontos": 164,
+     "nuvem_tb253": 164,
+     "tb_min_K": 225.4,
+     "nuvem_com_altura": 164,
+     "z_mediana_km": 12.3,
+     "z_p90_km": 13.8,
+     "z_max_km": 14.3,
+     "z_tb_mediana_km": 12.3,
+     "estereo_menos_ztb_mediana_km": 0.1,
+     "btd_mediana_K": 3.6,
+     "tb_mediana_K": 229.9,
+     "frac_acima_0C": 1.0,
+     "frac_acima_m38C": 0.83
+    },
+    "30 km": {
+     "pontos": 647,
+     "nuvem_tb253": 606,
+     "tb_min_K": 225.3,
+     "nuvem_com_altura": 606,
+     "z_mediana_km": 12.9,
+     "z_p90_km": 13.9,
+     "z_max_km": 14.3,
+     "z_tb_mediana_km": 11.9,
+     "estereo_menos_ztb_mediana_km": 1.3,
+     "btd_mediana_K": 3.5,
+     "tb_mediana_K": 233.1,
+     "frac_acima_0C": 1.0,
+     "frac_acima_m38C": 0.85
+    }
+   }
+  },
+  "macico_27.9-28.8N_84.8-86.2E": {
+   "frac_nuvem_tb253": 0.63,
+   "frac_nuvem_com_altura": 0.92,
+   "nuvem_com_altura": 1822,
+   "z_mediana_km": 12.9,
+   "z_p90_km": 14.1,
+   "z_max_km": 15.5,
+   "z_tb_mediana_km": 11.5,
+   "estereo_menos_ztb_mediana_km": 1.5,
+   "btd_mediana_K": 2.9,
+   "tb_mediana_K": 236.6,
+   "frac_acima_0C": 1.0,
+   "frac_acima_m38C": 0.81
+  }
+ },
+ "20260825_2230": {
+  "arquivo": "20260825_2230",
+  "fy_varredura_em_A": "2026-08-25 22:36:32",
+  "sat_fy": [
+   -2.26,
+   79.31
+  ],
+  "navegacao": {
+   "dl": 1.85,
+   "dc": 1.62,
+   "r": 0.76,
+   "n": 1781,
+   "borda": false
+  },
+  "himawari": [
+   "22:32:33",
+   "22:42:33"
+  ],
+  "peso_interp": 0.4,
+  "era5": "2026-08-26T00:00",
+  "z0C_km": 5.804883514552166,
+  "z_m38C_km": 11.673171548127538,
+  "tropopausa_wmo_km": 18.917834135510088,
+  "ponto_frio_km": 16.864912776024433,
+  "chao_planalto": {
+   "n": 117,
+   "mediana_z_menos_dem_km": 5.4,
+   "p16_p84_km": [
+    -0.51,
+    7.64
+   ]
+  },
+  "eventos": {
+   "A": {
+    "15 km": {
+     "pontos": 162,
+     "nuvem_tb253": 158,
+     "tb_min_K": 229.2,
+     "nuvem_com_altura": 158,
+     "z_mediana_km": 11.0,
+     "z_p90_km": 11.9,
+     "z_max_km": 12.4,
+     "z_tb_mediana_km": 10.9,
+     "estereo_menos_ztb_mediana_km": -0.3,
+     "btd_mediana_K": 3.9,
+     "tb_mediana_K": 241.8,
+     "frac_acima_0C": 1.0,
+     "frac_acima_m38C": 0.18
+    },
+    "30 km": {
+     "pontos": 650,
+     "nuvem_tb253": 475,
+     "tb_min_K": 228.7,
+     "nuvem_com_altura": 474,
+     "z_mediana_km": 11.0,
+     "z_p90_km": 12.1,
+     "z_max_km": 13.1,
+     "z_tb_mediana_km": 11.2,
+     "estereo_menos_ztb_mediana_km": -0.2,
+     "btd_mediana_K": 3.6,
+     "tb_mediana_K": 239.2,
+     "frac_acima_0C": 1.0,
+     "frac_acima_m38C": 0.33
+    }
+   },
+   "C": {
+    "15 km": {
+     "pontos": 164,
+     "nuvem_tb253": 160,
+     "tb_min_K": 228.7,
+     "nuvem_com_altura": 160,
+     "z_mediana_km": 11.0,
+     "z_p90_km": 12.0,
+     "z_max_km": 12.2,
+     "z_tb_mediana_km": 11.3,
+     "estereo_menos_ztb_mediana_km": -0.3,
+     "btd_mediana_K": 4.0,
+     "tb_mediana_K": 238.7,
+     "frac_acima_0C": 1.0,
+     "frac_acima_m38C": 0.23
+    },
+    "30 km": {
+     "pontos": 647,
+     "nuvem_tb253": 506,
+     "tb_min_K": 228.7,
+     "nuvem_com_altura": 505,
+     "z_mediana_km": 11.1,
+     "z_p90_km": 12.1,
+     "z_max_km": 13.1,
+     "z_tb_mediana_km": 11.3,
+     "estereo_menos_ztb_mediana_km": -0.1,
+     "btd_mediana_K": 3.6,
+     "tb_mediana_K": 238.6,
+     "frac_acima_0C": 1.0,
+     "frac_acima_m38C": 0.35
+    }
+   }
+  },
+  "macico_27.9-28.8N_84.8-86.2E": {
+   "frac_nuvem_tb253": 0.69,
+   "frac_nuvem_com_altura": 0.85,
+   "nuvem_com_altura": 1829,
+   "z_mediana_km": 10.9,
+   "z_p90_km": 12.7,
+   "z_max_km": 15.0,
+   "z_tb_mediana_km": 10.7,
+   "estereo_menos_ztb_mediana_km": 0.1,
+   "btd_mediana_K": 3.0,
+   "tb_mediana_K": 243.1,
+   "frac_acima_0C": 1.0,
+   "frac_acima_m38C": 0.33
+  }
+ },
+ "20260825_2300": {
+  "arquivo": "20260825_2300",
+  "fy_varredura_em_A": "2026-08-25 23:06:33",
+  "sat_fy": [
+   -1.94,
+   79.3
+  ],
+  "navegacao": {
+   "dl": 1.94,
+   "dc": 1.65,
+   "r": 0.71,
+   "n": 1700,
+   "borda": false
+  },
+  "himawari": [
+   "23:02:33",
+   "23:12:33"
+  ],
+  "peso_interp": 0.4,
+  "era5": "2026-08-26T00:00",
+  "z0C_km": 5.804883514552166,
+  "z_m38C_km": 11.673171548127538,
+  "tropopausa_wmo_km": 18.917834135510088,
+  "ponto_frio_km": 16.864912776024433,
+  "chao_planalto": {
+   "n": 176,
+   "mediana_z_menos_dem_km": 3.57,
+   "p16_p84_km": [
+    -0.76,
+    8.58
+   ]
+  },
+  "eventos": {
+   "A": {
+    "15 km": {
+     "pontos": 162,
+     "nuvem_tb253": 152,
+     "tb_min_K": 240.9,
+     "nuvem_com_altura": 104,
+     "z_mediana_km": 10.8,
+     "z_p90_km": 12.0,
+     "z_max_km": 12.4,
+     "z_tb_mediana_km": 10.0,
+     "estereo_menos_ztb_mediana_km": 0.8,
+     "btd_mediana_K": 3.4,
+     "tb_mediana_K": 247.9,
+     "frac_acima_0C": 1.0,
+     "frac_acima_m38C": 0.2
+    },
+    "30 km": {
+     "pontos": 650,
+     "nuvem_tb253": 538,
+     "tb_min_K": 240.9,
+     "nuvem_com_altura": 370,
+     "z_mediana_km": 10.6,
+     "z_p90_km": 12.7,
+     "z_max_km": 13.9,
+     "z_tb_mediana_km": 10.1,
+     "estereo_menos_ztb_mediana_km": 0.5,
+     "btd_mediana_K": 3.2,
+     "tb_mediana_K": 246.8,
+     "frac_acima_0C": 1.0,
+     "frac_acima_m38C": 0.25
+    }
+   },
+   "C": {
+    "15 km": {
+     "pontos": 164,
+     "nuvem_tb253": 144,
+     "tb_min_K": 241.2,
+     "nuvem_com_altura": 121,
+     "z_mediana_km": 10.4,
+     "z_p90_km": 11.8,
+     "z_max_km": 12.3,
+     "z_tb_mediana_km": 10.1,
+     "estereo_menos_ztb_mediana_km": 0.3,
+     "btd_mediana_K": 3.4,
+     "tb_mediana_K": 246.9,
+     "frac_acima_0C": 1.0,
+     "frac_acima_m38C": 0.13
+    },
+    "30 km": {
+     "pontos": 647,
+     "nuvem_tb253": 504,
+     "tb_min_K": 240.9,
+     "nuvem_com_altura": 376,
+     "z_mediana_km": 10.7,
+     "z_p90_km": 12.3,
+     "z_max_km": 13.9,
+     "z_tb_mediana_km": 10.0,
+     "estereo_menos_ztb_mediana_km": 0.8,
+     "btd_mediana_K": 3.1,
+     "tb_mediana_K": 247.5,
+     "frac_acima_0C": 1.0,
+     "frac_acima_m38C": 0.23
+    }
+   }
+  },
+  "macico_27.9-28.8N_84.8-86.2E": {
+   "frac_nuvem_tb253": 0.62,
+   "frac_nuvem_com_altura": 0.7,
+   "nuvem_com_altura": 1377,
+   "z_mediana_km": 11.0,
+   "z_p90_km": 13.2,
+   "z_max_km": 15.9,
+   "z_tb_mediana_km": 10.0,
+   "estereo_menos_ztb_mediana_km": 0.9,
+   "btd_mediana_K": 3.0,
+   "tb_mediana_K": 247.5,
+   "frac_acima_0C": 0.99,
+   "frac_acima_m38C": 0.33
+  }
+ },
+ "20260825_2330": {
+  "arquivo": "20260825_2330",
+  "fy_varredura_em_A": "2026-08-25 23:36:35",
+  "sat_fy": [
+   -1.59,
+   79.29
+  ],
+  "navegacao": {
+   "dl": 1.75,
+   "dc": 2.18,
+   "r": 0.68,
+   "n": 2040,
+   "borda": false
+  },
+  "himawari": [
+   "23:32:33",
+   "23:42:33"
+  ],
+  "peso_interp": 0.4,
+  "era5": "2026-08-26T00:00",
+  "z0C_km": 5.804883514552166,
+  "z_m38C_km": 11.673171548127538,
+  "tropopausa_wmo_km": 18.917834135510088,
+  "ponto_frio_km": 16.864912776024433,
+  "chao_planalto": {
+   "n": 338,
+   "mediana_z_menos_dem_km": -1.19,
+   "p16_p84_km": [
+    -2.43,
+    2.08
+   ]
+  },
+  "eventos": {
+   "A": {
+    "15 km": {
+     "pontos": 162,
+     "nuvem_tb253": 151,
+     "tb_min_K": 239.2,
+     "nuvem_com_altura": 72,
+     "z_mediana_km": 11.1,
+     "z_p90_km": 12.4,
+     "z_max_km": 12.7,
+     "z_tb_mediana_km": 10.0,
+     "estereo_menos_ztb_mediana_km": 1.2,
+     "btd_mediana_K": 3.1,
+     "tb_mediana_K": 247.9,
+     "frac_acima_0C": 1.0,
+     "frac_acima_m38C": 0.31
+    },
+    "30 km": {
+     "pontos": 650,
+     "nuvem_tb253": 426,
+     "tb_min_K": 236.7,
+     "nuvem_com_altura": 242,
+     "z_mediana_km": 10.9,
+     "z_p90_km": 12.4,
+     "z_max_km": 16.7,
+     "z_tb_mediana_km": 10.1,
+     "estereo_menos_ztb_mediana_km": 1.1,
+     "btd_mediana_K": 3.2,
+     "tb_mediana_K": 246.7,
+     "frac_acima_0C": 1.0,
+     "frac_acima_m38C": 0.26
+    }
+   },
+   "C": {
+    "15 km": {
+     "pontos": 164,
+     "nuvem_tb253": 119,
+     "tb_min_K": 240.9,
+     "nuvem_com_altura": 70,
+     "z_mediana_km": 11.0,
+     "z_p90_km": 12.0,
+     "z_max_km": 12.6,
+     "z_tb_mediana_km": 9.9,
+     "estereo_menos_ztb_mediana_km": 1.1,
+     "btd_mediana_K": 3.1,
+     "tb_mediana_K": 248.7,
+     "frac_acima_0C": 1.0,
+     "frac_acima_m38C": 0.23
+    },
+    "30 km": {
+     "pontos": 647,
+     "nuvem_tb253": 344,
+     "tb_min_K": 237.8,
+     "nuvem_com_altura": 193,
+     "z_mediana_km": 11.0,
+     "z_p90_km": 12.4,
+     "z_max_km": 16.7,
+     "z_tb_mediana_km": 10.1,
+     "estereo_menos_ztb_mediana_km": 1.2,
+     "btd_mediana_K": 3.1,
+     "tb_mediana_K": 247.3,
+     "frac_acima_0C": 1.0,
+     "frac_acima_m38C": 0.27
+    }
+   }
+  },
+  "macico_27.9-28.8N_84.8-86.2E": {
+   "frac_nuvem_tb253": 0.43,
+   "frac_nuvem_com_altura": 0.46,
+   "nuvem_com_altura": 617,
+   "z_mediana_km": 10.9,
+   "z_p90_km": 12.7,
+   "z_max_km": 16.7,
+   "z_tb_mediana_km": 10.2,
+   "estereo_menos_ztb_mediana_km": 0.7,
+   "btd_mediana_K": 3.2,
+   "tb_mediana_K": 246.2,
+   "frac_acima_0C": 0.99,
+   "frac_acima_m38C": 0.28
+  }
+ },
+ "20260826_0000": {
+  "arquivo": "20260826_0000",
+  "fy_varredura_em_A": "2026-08-26 00:06:37",
+  "sat_fy": [
+   -1.22,
+   79.28
+  ],
+  "navegacao": {
+   "dl": 1.62,
+   "dc": 2.06,
+   "r": 0.73,
+   "n": 2720,
+   "borda": false
+  },
+  "himawari": [
+   "00:02:33",
+   "00:12:33"
+  ],
+  "peso_interp": 0.41,
+  "era5": "2026-08-26T00:00",
+  "z0C_km": 5.804883514552166,
+  "z_m38C_km": 11.673171548127538,
+  "tropopausa_wmo_km": 18.917834135510088,
+  "ponto_frio_km": 16.864912776024433,
+  "chao_planalto": {
+   "n": 590,
+   "mediana_z_menos_dem_km": -0.02,
+   "p16_p84_km": [
+    -0.97,
+    3.1
+   ]
+  },
+  "eventos": {
+   "A": {
+    "15 km": {
+     "pontos": 162,
+     "nuvem_tb253": 112,
+     "tb_min_K": 238.5,
+     "nuvem_com_altura": 112,
+     "z_mediana_km": 13.0,
+     "z_p90_km": 13.5,
+     "z_max_km": 13.7,
+     "z_tb_mediana_km": 10.3,
+     "estereo_menos_ztb_mediana_km": 2.7,
+     "btd_mediana_K": 3.3,
+     "tb_mediana_K": 245.8,
+     "frac_acima_0C": 1.0,
+     "frac_acima_m38C": 0.96
+    },
+    "30 km": {
+     "pontos": 650,
+     "nuvem_tb253": 336,
+     "tb_min_K": 235.3,
+     "nuvem_com_altura": 321,
+     "z_mediana_km": 11.7,
+     "z_p90_km": 13.4,
+     "z_max_km": 13.7,
+     "z_tb_mediana_km": 10.4,
+     "estereo_menos_ztb_mediana_km": 1.3,
+     "btd_mediana_K": 3.4,
+     "tb_mediana_K": 245.0,
+     "frac_acima_0C": 1.0,
+     "frac_acima_m38C": 0.51
+    }
+   },
+   "C": {
+    "15 km": {
+     "pontos": 164,
+     "nuvem_tb253": 77,
+     "tb_min_K": 240.8,
+     "nuvem_com_altura": 77,
+     "z_mediana_km": 13.0,
+     "z_p90_km": 13.5,
+     "z_max_km": 13.6,
+     "z_tb_mediana_km": 10.0,
+     "estereo_menos_ztb_mediana_km": 3.0,
+     "btd_mediana_K": 3.3,
+     "tb_mediana_K": 247.6,
+     "frac_acima_0C": 1.0,
+     "frac_acima_m38C": 1.0
+    },
+    "30 km": {
+     "pontos": 647,
+     "nuvem_tb253": 265,
+     "tb_min_K": 237.2,
+     "nuvem_com_altura": 254,
+     "z_mediana_km": 12.6,
+     "z_p90_km": 13.4,
+     "z_max_km": 13.7,
+     "z_tb_mediana_km": 10.3,
+     "estereo_menos_ztb_mediana_km": 2.1,
+     "btd_mediana_K": 3.3,
+     "tb_mediana_K": 245.8,
+     "frac_acima_0C": 1.0,
+     "frac_acima_m38C": 0.64
+    }
+   }
+  },
+  "macico_27.9-28.8N_84.8-86.2E": {
+   "frac_nuvem_tb253": 0.32,
+   "frac_nuvem_com_altura": 0.69,
+   "nuvem_com_altura": 700,
+   "z_mediana_km": 11.4,
+   "z_p90_km": 13.0,
+   "z_max_km": 13.7,
+   "z_tb_mediana_km": 10.6,
+   "estereo_menos_ztb_mediana_km": 0.7,
+   "btd_mediana_K": 3.3,
+   "tb_mediana_K": 243.5,
+   "frac_acima_0C": 0.99,
+   "frac_acima_m38C": 0.32
+  }
+ },
+ "20260826_0030": {
+  "arquivo": "20260826_0030",
+  "fy_varredura_em_A": "2026-08-26 00:36:39",
+  "sat_fy": [
+   -0.82,
+   79.27
+  ],
+  "navegacao": {
+   "dl": 1.71,
+   "dc": 2.03,
+   "r": 0.68,
+   "n": 4224,
+   "borda": false
+  },
+  "himawari": [
+   "00:32:33",
+   "00:42:33"
+  ],
+  "peso_interp": 0.41,
+  "era5": "2026-08-26T00:00",
+  "z0C_km": 5.804883514552166,
+  "z_m38C_km": 11.673171548127538,
+  "tropopausa_wmo_km": 18.917834135510088,
+  "ponto_frio_km": 16.864912776024433,
+  "chao_planalto": {
+   "n": 984,
+   "mediana_z_menos_dem_km": 0.48,
+   "p16_p84_km": [
+    -0.79,
+    6.08
+   ]
+  },
+  "eventos": {
+   "A": {
+    "15 km": {
+     "pontos": 162,
+     "nuvem_tb253": 41,
+     "tb_min_K": 245.0,
+     "nuvem_com_altura": 22,
+     "z_mediana_km": 12.8,
+     "z_p90_km": 13.0,
+     "z_max_km": 13.0,
+     "z_tb_mediana_km": 9.5,
+     "estereo_menos_ztb_mediana_km": 3.2,
+     "btd_mediana_K": 3.4,
+     "tb_mediana_K": 251.2,
+     "frac_acima_0C": 1.0,
+     "frac_acima_m38C": 1.0
+    },
+    "30 km": {
+     "pontos": 650,
+     "nuvem_tb253": 186,
+     "tb_min_K": 236.8,
+     "nuvem_com_altura": 24,
+     "z_mediana_km": 12.8,
+     "z_p90_km": 13.0,
+     "z_max_km": 13.0,
+     "z_tb_mediana_km": 9.5,
+     "estereo_menos_ztb_mediana_km": 3.2,
+     "btd_mediana_K": 3.4,
+     "tb_mediana_K": 251.2,
+     "frac_acima_0C": 1.0,
+     "frac_acima_m38C": 0.96
+    }
+   },
+   "C": {
+    "15 km": {
+     "pontos": 164,
+     "nuvem_tb253": 17,
+     "tb_min_K": 249.3,
+     "nuvem_com_altura": 5,
+     "z_mediana_km": 12.7,
+     "z_p90_km": 12.9,
+     "z_max_km": 12.9,
+     "z_tb_mediana_km": 9.4,
+     "estereo_menos_ztb_mediana_km": 3.5,
+     "btd_mediana_K": 3.3,
+     "tb_mediana_K": 251.9,
+     "frac_acima_0C": 1.0,
+     "frac_acima_m38C": 1.0
+    },
+    "30 km": {
+     "pontos": 647,
+     "nuvem_tb253": 130,
+     "tb_min_K": 239.7,
+     "nuvem_com_altura": 23,
+     "z_mediana_km": 12.8,
+     "z_p90_km": 13.0,
+     "z_max_km": 13.0,
+     "z_tb_mediana_km": 9.5,
+     "estereo_menos_ztb_mediana_km": 3.2,
+     "btd_mediana_K": 3.4,
+     "tb_mediana_K": 251.3,
+     "frac_acima_0C": 1.0,
+     "frac_acima_m38C": 1.0
+    }
+   }
+  },
+  "macico_27.9-28.8N_84.8-86.2E": {
+   "frac_nuvem_tb253": 0.24,
+   "frac_nuvem_com_altura": 0.27,
+   "nuvem_com_altura": 200,
+   "z_mediana_km": 11.4,
+   "z_p90_km": 12.7,
+   "z_max_km": 13.2,
+   "z_tb_mediana_km": 9.9,
+   "estereo_menos_ztb_mediana_km": 1.4,
+   "btd_mediana_K": 3.3,
+   "tb_mediana_K": 248.3,
+   "frac_acima_0C": 1.0,
+   "frac_acima_m38C": 0.36
+  }
+ },
+ "20260826_0100": {
+  "arquivo": "20260826_0100",
+  "fy_varredura_em_A": "2026-08-26 01:06:41",
+  "sat_fy": [
+   -0.41,
+   79.25
+  ],
+  "navegacao": {
+   "dl": 1.66,
+   "dc": 2.29,
+   "r": 0.66,
+   "n": 6527,
+   "borda": false
+  },
+  "himawari": [
+   "01:02:33",
+   "01:12:33"
+  ],
+  "peso_interp": 0.41,
+  "era5": "2026-08-26T00:00",
+  "z0C_km": 5.804883514552166,
+  "z_m38C_km": 11.673171548127538,
+  "tropopausa_wmo_km": 18.917834135510088,
+  "ponto_frio_km": 16.864912776024433,
+  "chao_planalto": {
+   "n": 1591,
+   "mediana_z_menos_dem_km": 0.57,
+   "p16_p84_km": [
+    -1.29,
+    6.29
+   ]
+  },
+  "eventos": {
+   "A": {
+    "15 km": {
+     "pontos": 162,
+     "nuvem_tb253": 0,
+     "tb_min_K": 257.9
+    },
+    "30 km": {
+     "pontos": 650,
+     "nuvem_tb253": 25,
+     "tb_min_K": 249.6,
+     "nuvem_com_altura": 11,
+     "z_mediana_km": 11.6,
+     "z_p90_km": 11.9,
+     "z_max_km": 12.0,
+     "z_tb_mediana_km": 9.4,
+     "estereo_menos_ztb_mediana_km": 2.1,
+     "btd_mediana_K": 4.2,
+     "tb_mediana_K": 252.0,
+     "frac_acima_0C": 1.0,
+     "frac_acima_m38C": 0.36
+    }
+   },
+   "C": {
+    "15 km": {
+     "pontos": 164,
+     "nuvem_tb253": 0,
+     "tb_min_K": 259.2
+    },
+    "30 km": {
+     "pontos": 647,
+     "nuvem_tb253": 9,
+     "tb_min_K": 250.3
+    }
+   }
+  },
+  "macico_27.9-28.8N_84.8-86.2E": {
+   "frac_nuvem_tb253": 0.18,
+   "frac_nuvem_com_altura": 0.53,
+   "nuvem_com_altura": 307,
+   "z_mediana_km": 12.0,
+   "z_p90_km": 12.7,
+   "z_max_km": 14.3,
+   "z_tb_mediana_km": 10.2,
+   "estereo_menos_ztb_mediana_km": 1.6,
+   "btd_mediana_K": 2.6,
+   "tb_mediana_K": 246.0,
+   "frac_acima_0C": 1.0,
+   "frac_acima_m38C": 0.68
+  }
+ },
+ "20260826_0130": {
+  "arquivo": "20260826_0130",
+  "fy_varredura_em_A": "2026-08-26 01:36:43",
+  "sat_fy": [
+   0.01,
+   79.24
+  ],
+  "navegacao": {
+   "dl": 1.68,
+   "dc": 2.13,
+   "r": 0.66,
+   "n": 8846,
+   "borda": false
+  },
+  "himawari": [
+   "01:32:33",
+   "01:42:33"
+  ],
+  "peso_interp": 0.42,
+  "era5": "2026-08-26T03:00",
+  "z0C_km": 5.844256232394747,
+  "z_m38C_km": 11.660478453008603,
+  "tropopausa_wmo_km": 18.931257743469992,
+  "ponto_frio_km": 16.876838675796527,
+  "chao_planalto": {
+   "n": 2201,
+   "mediana_z_menos_dem_km": 0.71,
+   "p16_p84_km": [
+    -1.46,
+    4.6
+   ]
+  },
+  "eventos": {
+   "A": {
+    "15 km": {
+     "pontos": 162,
+     "nuvem_tb253": 0,
+     "tb_min_K": 268.8
+    },
+    "30 km": {
+     "pontos": 650,
+     "nuvem_tb253": 0,
+     "tb_min_K": 260.2
+    }
+   },
+   "C": {
+    "15 km": {
+     "pontos": 164,
+     "nuvem_tb253": 0,
+     "tb_min_K": 270.1
+    },
+    "30 km": {
+     "pontos": 647,
+     "nuvem_tb253": 0,
+     "tb_min_K": 260.2
+    }
+   }
+  },
+  "macico_27.9-28.8N_84.8-86.2E": {
+   "frac_nuvem_tb253": 0.15,
+   "frac_nuvem_com_altura": 0.71,
+   "nuvem_com_altura": 331,
+   "z_mediana_km": 12.0,
+   "z_p90_km": 12.8,
+   "z_max_km": 13.7,
+   "z_tb_mediana_km": 10.8,
+   "estereo_menos_ztb_mediana_km": 1.3,
+   "btd_mediana_K": 2.4,
+   "tb_mediana_K": 242.4,
+   "frac_acima_0C": 1.0,
+   "frac_acima_m38C": 0.69
+  }
+ },
+ "20260826_0200": {
+  "arquivo": "20260826_0200",
+  "fy_varredura_em_A": "2026-08-26 02:06:46",
+  "sat_fy": [
+   0.43,
+   79.23
+  ],
+  "navegacao": {
+   "dl": 1.72,
+   "dc": 1.93,
+   "r": 0.69,
+   "n": 10168,
+   "borda": false
+  },
+  "himawari": [
+   "02:02:33",
+   "02:12:33"
+  ],
+  "peso_interp": 0.42,
+  "era5": "2026-08-26T03:00",
+  "z0C_km": 5.844256232394747,
+  "z_m38C_km": 11.660478453008603,
+  "tropopausa_wmo_km": 18.931257743469992,
+  "ponto_frio_km": 16.876838675796527,
+  "chao_planalto": {
+   "n": 2937,
+   "mediana_z_menos_dem_km": 0.45,
+   "p16_p84_km": [
+    -1.25,
+    3.26
+   ]
+  },
+  "eventos": {
+   "A": {
+    "15 km": {
+     "pontos": 162,
+     "nuvem_tb253": 0,
+     "tb_min_K": 270.9
+    },
+    "30 km": {
+     "pontos": 650,
+     "nuvem_tb253": 0,
+     "tb_min_K": 257.2
+    }
+   },
+   "C": {
+    "15 km": {
+     "pontos": 164,
+     "nuvem_tb253": 0,
+     "tb_min_K": 272.3
+    },
+    "30 km": {
+     "pontos": 647,
+     "nuvem_tb253": 0,
+     "tb_min_K": 265.5
+    }
+   }
+  },
+  "macico_27.9-28.8N_84.8-86.2E": {
+   "frac_nuvem_tb253": 0.15,
+   "frac_nuvem_com_altura": 0.55,
+   "nuvem_com_altura": 270,
+   "z_mediana_km": 11.3,
+   "z_p90_km": 12.5,
+   "z_max_km": 12.9,
+   "z_tb_mediana_km": 9.9,
+   "estereo_menos_ztb_mediana_km": 1.6,
+   "btd_mediana_K": 3.1,
+   "tb_mediana_K": 248.5,
+   "frac_acima_0C": 1.0,
+   "frac_acima_m38C": 0.43
+  }
+ },
+ "20260826_0230": {
+  "arquivo": "20260826_0230",
+  "fy_varredura_em_A": "2026-08-26 02:36:49",
+  "sat_fy": [
+   0.84,
+   79.21
+  ],
+  "navegacao": {
+   "dl": 1.58,
+   "dc": 2.09,
+   "r": 0.71,
+   "n": 11605,
+   "borda": false
+  },
+  "himawari": [
+   "02:32:33",
+   "02:52:33"
+  ],
+  "peso_interp": 0.21,
+  "era5": "2026-08-26T03:00",
+  "z0C_km": 5.844256232394747,
+  "z_m38C_km": 11.660478453008603,
+  "tropopausa_wmo_km": 18.931257743469992,
+  "ponto_frio_km": 16.876838675796527,
+  "chao_planalto": {
+   "n": 2455,
+   "mediana_z_menos_dem_km": 0.08,
+   "p16_p84_km": [
+    -1.13,
+    2.73
+   ]
+  },
+  "eventos": {
+   "A": {
+    "15 km": {
+     "pontos": 162,
+     "nuvem_tb253": 0,
+     "tb_min_K": 271.5
+    },
+    "30 km": {
+     "pontos": 650,
+     "nuvem_tb253": 0,
+     "tb_min_K": 258.6
+    }
+   },
+   "C": {
+    "15 km": {
+     "pontos": 164,
+     "nuvem_tb253": 0,
+     "tb_min_K": 272.6
+    },
+    "30 km": {
+     "pontos": 647,
+     "nuvem_tb253": 0,
+     "tb_min_K": 266.9
+    }
+   }
+  },
+  "macico_27.9-28.8N_84.8-86.2E": {
+   "frac_nuvem_tb253": 0.07,
+   "frac_nuvem_com_altura": 0.58,
+   "nuvem_com_altura": 124,
+   "z_mediana_km": 9.5,
+   "z_p90_km": 11.2,
+   "z_max_km": 11.7,
+   "z_tb_mediana_km": 9.4,
+   "estereo_menos_ztb_mediana_km": 0.2,
+   "btd_mediana_K": 3.8,
+   "tb_mediana_K": 252.1,
+   "frac_acima_0C": 0.96,
+   "frac_acima_m38C": 0.01
+  }
+ },
+ "20260826_0300": {
+  "arquivo": "20260826_0300",
+  "fy_varredura_em_A": "2026-08-26 03:06:51",
+  "sat_fy": [
+   1.24,
+   79.2
+  ],
+  "navegacao": {
+   "dl": 1.6,
+   "dc": 1.98,
+   "r": 0.71,
+   "n": 11982,
+   "borda": false
+  },
+  "himawari": [
+   "03:02:33",
+   "03:12:33"
+  ],
+  "peso_interp": 0.43,
+  "era5": "2026-08-26T03:00",
+  "z0C_km": 5.844256232394747,
+  "z_m38C_km": 11.660478453008603,
+  "tropopausa_wmo_km": 18.931257743469992,
+  "ponto_frio_km": 16.876838675796527,
+  "chao_planalto": {
+   "n": 3801,
+   "mediana_z_menos_dem_km": -0.02,
+   "p16_p84_km": [
+    -1.07,
+    1.69
+   ]
+  },
+  "eventos": {
+   "A": {
+    "15 km": {
+     "pontos": 162,
+     "nuvem_tb253": 0,
+     "tb_min_K": 270.3
+    },
+    "30 km": {
+     "pontos": 650,
+     "nuvem_tb253": 0,
+     "tb_min_K": 260.5
+    }
+   },
+   "C": {
+    "15 km": {
+     "pontos": 164,
+     "nuvem_tb253": 0,
+     "tb_min_K": 272.6
+    },
+    "30 km": {
+     "pontos": 647,
+     "nuvem_tb253": 0,
+     "tb_min_K": 261.2
+    }
+   }
+  },
+  "macico_27.9-28.8N_84.8-86.2E": {
+   "frac_nuvem_tb253": 0.02,
+   "frac_nuvem_com_altura": 0.43,
+   "nuvem_com_altura": 21,
+   "z_mediana_km": 9.6,
+   "z_p90_km": 10.7,
+   "z_max_km": 11.1,
+   "z_tb_mediana_km": 9.5,
+   "estereo_menos_ztb_mediana_km": 0.1,
+   "btd_mediana_K": 3.3,
+   "tb_mediana_K": 251.5,
+   "frac_acima_0C": 1.0,
+   "frac_acima_m38C": 0.0
+  }
+ },
+ "20260826_0330": {
+  "arquivo": "20260826_0330",
+  "fy_varredura_em_A": "2026-08-26 03:36:54",
+  "sat_fy": [
+   1.61,
+   79.19
+  ],
+  "navegacao": {
+   "dl": 1.63,
+   "dc": 1.98,
+   "r": 0.73,
+   "n": 11645,
+   "borda": false
+  },
+  "himawari": [
+   "03:32:33",
+   "03:42:33"
+  ],
+  "peso_interp": 0.44,
+  "era5": "2026-08-26T03:00",
+  "z0C_km": 5.844256232394747,
+  "z_m38C_km": 11.660478453008603,
+  "tropopausa_wmo_km": 18.931257743469992,
+  "ponto_frio_km": 16.876838675796527,
+  "chao_planalto": {
+   "n": 4042,
+   "mediana_z_menos_dem_km": -0.05,
+   "p16_p84_km": [
+    -1.12,
+    1.34
+   ]
+  },
+  "eventos": {
+   "A": {
+    "15 km": {
+     "pontos": 162,
+     "nuvem_tb253": 0,
+     "tb_min_K": 271.4
+    },
+    "30 km": {
+     "pontos": 650,
+     "nuvem_tb253": 0,
+     "tb_min_K": 267.9
+    }
+   },
+   "C": {
+    "15 km": {
+     "pontos": 164,
+     "nuvem_tb253": 0,
+     "tb_min_K": 273.7
+    },
+    "30 km": {
+     "pontos": 647,
+     "nuvem_tb253": 0,
+     "tb_min_K": 267.9
+    }
+   }
+  },
+  "macico_27.9-28.8N_84.8-86.2E": {
+   "frac_nuvem_tb253": 0.0,
+   "frac_nuvem_com_altura": 0.0
+  }
+ },
+ "20260826_0430": {
+  "arquivo": "20260826_0430",
+  "fy_varredura_em_A": "2026-08-26 04:36:59",
+  "sat_fy": [
+   2.27,
+   79.19
+  ],
+  "navegacao": {
+   "dl": 1.49,
+   "dc": 1.82,
+   "r": 0.74,
+   "n": 10072,
+   "borda": false
+  },
+  "himawari": [
+   "04:32:33",
+   "04:42:33"
+  ],
+  "peso_interp": 0.44,
+  "era5": "2026-08-26T03:00",
+  "z0C_km": 5.844256232394747,
+  "z_m38C_km": 11.660478453008603,
+  "tropopausa_wmo_km": 18.931257743469992,
+  "ponto_frio_km": 16.876838675796527,
+  "chao_planalto": {
+   "n": 6068,
+   "mediana_z_menos_dem_km": -0.01,
+   "p16_p84_km": [
+    -0.95,
+    0.81
+   ]
+  },
+  "eventos": {
+   "A": {
+    "15 km": {
+     "pontos": 162,
+     "nuvem_tb253": 0,
+     "tb_min_K": 267.4
+    },
+    "30 km": {
+     "pontos": 650,
+     "nuvem_tb253": 0,
+     "tb_min_K": 266.4
+    }
+   },
+   "C": {
+    "15 km": {
+     "pontos": 164,
+     "nuvem_tb253": 0,
+     "tb_min_K": 267.8
+    },
+    "30 km": {
+     "pontos": 647,
+     "nuvem_tb253": 0,
+     "tb_min_K": 266.4
+    }
+   }
+  },
+  "macico_27.9-28.8N_84.8-86.2E": {
+   "frac_nuvem_tb253": 0.0,
+   "frac_nuvem_com_altura": 0.0
+  }
+ },
+ "20260826_0500": {
+  "arquivo": "20260826_0500",
+  "fy_varredura_em_A": "2026-08-26 05:07:01",
+  "sat_fy": [
+   2.54,
+   79.19
+  ],
+  "navegacao": {
+   "dl": 1.57,
+   "dc": 2.14,
+   "r": 0.75,
+   "n": 9118,
+   "borda": false
+  },
+  "himawari": [
+   "05:02:33",
+   "05:12:33"
+  ],
+  "peso_interp": 0.45,
+  "era5": "2026-08-26T03:00",
+  "z0C_km": 5.844256232394747,
+  "z_m38C_km": 11.660478453008603,
+  "tropopausa_wmo_km": 18.931257743469992,
+  "ponto_frio_km": 16.876838675796527,
+  "chao_planalto": {
+   "n": 5822,
+   "mediana_z_menos_dem_km": -0.11,
+   "p16_p84_km": [
+    -1.01,
+    0.79
+   ]
+  },
+  "eventos": {
+   "A": {
+    "15 km": {
+     "pontos": 162,
+     "nuvem_tb253": 0,
+     "tb_min_K": 266.8
+    },
+    "30 km": {
+     "pontos": 650,
+     "nuvem_tb253": 0,
+     "tb_min_K": 266.8
+    }
+   },
+   "C": {
+    "15 km": {
+     "pontos": 164,
+     "nuvem_tb253": 0,
+     "tb_min_K": 266.8
+    },
+    "30 km": {
+     "pontos": 647,
+     "nuvem_tb253": 0,
+     "tb_min_K": 266.8
+    }
+   }
+  },
+  "macico_27.9-28.8N_84.8-86.2E": {
+   "frac_nuvem_tb253": 0.0,
+   "frac_nuvem_com_altura": 0.0
+  }
+ },
+ "20260826_0530": {
+  "arquivo": "20260826_0530",
+  "fy_varredura_em_A": "2026-08-26 05:37:03",
+  "sat_fy": [
+   2.77,
+   79.2
+  ],
+  "navegacao": {
+   "dl": 1.52,
+   "dc": 1.99,
+   "r": 0.76,
+   "n": 8225,
+   "borda": false
+  },
+  "himawari": [
+   "05:32:33",
+   "05:42:33"
+  ],
+  "peso_interp": 0.45,
+  "era5": "2026-08-26T03:00",
+  "z0C_km": 5.844256232394747,
+  "z_m38C_km": 11.660478453008603,
+  "tropopausa_wmo_km": 18.931257743469992,
+  "ponto_frio_km": 16.876838675796527,
+  "chao_planalto": {
+   "n": 5621,
+   "mediana_z_menos_dem_km": 0.01,
+   "p16_p84_km": [
+    -1.08,
+    1.2
+   ]
+  },
+  "eventos": {
+   "A": {
+    "15 km": {
+     "pontos": 162,
+     "nuvem_tb253": 0,
+     "tb_min_K": 263.4
+    },
+    "30 km": {
+     "pontos": 650,
+     "nuvem_tb253": 0,
+     "tb_min_K": 259.5
+    }
+   },
+   "C": {
+    "15 km": {
+     "pontos": 164,
+     "nuvem_tb253": 0,
+     "tb_min_K": 264.6
+    },
+    "30 km": {
+     "pontos": 647,
+     "nuvem_tb253": 0,
+     "tb_min_K": 259.5
+    }
+   }
+  },
+  "macico_27.9-28.8N_84.8-86.2E": {
+   "frac_nuvem_tb253": 0.0,
+   "frac_nuvem_com_altura": 0.0
+  }
+ },
+ "20260826_0600": {
+  "arquivo": "20260826_0600",
+  "fy_varredura_em_A": "2026-08-26 06:07:05",
+  "sat_fy": [
+   2.95,
+   79.2
+  ],
+  "navegacao": {
+   "dl": 1.5,
+   "dc": 1.97,
+   "r": 0.77,
+   "n": 6955,
+   "borda": false
+  },
+  "himawari": [
+   "06:02:33",
+   "06:12:33"
+  ],
+  "peso_interp": 0.45,
+  "era5": "2026-08-26T03:00",
+  "z0C_km": 5.844256232394747,
+  "z_m38C_km": 11.660478453008603,
+  "tropopausa_wmo_km": 18.931257743469992,
+  "ponto_frio_km": 16.876838675796527,
+  "chao_planalto": {
+   "n": 5952,
+   "mediana_z_menos_dem_km": 0.11,
+   "p16_p84_km": [
+    -0.97,
+    1.26
+   ]
+  },
+  "eventos": {
+   "A": {
+    "15 km": {
+     "pontos": 162,
+     "nuvem_tb253": 0,
+     "tb_min_K": 258.5
+    },
+    "30 km": {
+     "pontos": 650,
+     "nuvem_tb253": 0,
+     "tb_min_K": 257.4
+    }
+   },
+   "C": {
+    "15 km": {
+     "pontos": 164,
+     "nuvem_tb253": 0,
+     "tb_min_K": 259.6
+    },
+    "30 km": {
+     "pontos": 647,
+     "nuvem_tb253": 0,
+     "tb_min_K": 257.4
+    }
+   }
+  },
+  "macico_27.9-28.8N_84.8-86.2E": {
+   "frac_nuvem_tb253": 0.0,
+   "frac_nuvem_com_altura": 0.0
+  }
+ }
+}
