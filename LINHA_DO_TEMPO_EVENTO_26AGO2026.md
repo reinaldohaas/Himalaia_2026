@@ -146,7 +146,11 @@ Figura: `data/processed/linha_do_tempo/linha_do_tempo_por_lugar.png` (`scripts/h
          * Também cabem chão mais exposto ou úmido, e névoa misturada no pixel. O satélite não separa essas possibilidades.
        * Dentro de 26/08 não há salto antes da ruptura. A r39 e a Tb ficam estáveis das 01:30 às 02:50.
        * Às 05:20–05:50 a nuvem fina de gelo de C (item 5) cobre a região e a r39 cai para nível de gelo.
-       * **Ressalva sobre o § 3b–3c do `TESTES_PONTO_DRONE_COLAPSO_NUVEM.md`.** Aquela leitura (B03 mais claro e B05 mais alto nas encostas altas = nuvem de gotas sobre a neve) usou só 25/08 como referência, e 25/08 é atípico em 3,9 µm. Vale refazer o B03 e o B05 com as mesmas dez manhãs antes de manter a conclusão.
+       * **O B03 e o B05 refeitos com as onze manhãs** (`TESTES_PONTO_DRONE_COLAPSO_NUVEM.md`, § 3d; `scripts/himawari/b03_b05_dez_manhas.py`). A leitura antiga (B03 mais claro e B05 mais alto nas encostas altas = nuvem de gotas sobre a neve) usou só 25/08 como referência.
+         * **O B05 de 26/08 é normal.** 25/08 teve o B05 mais baixo das 11 manhãs. **A "nuvem de gotas super-resfriadas sobre o maciço" fica sem apoio.**
+         * No B03 sobra uma faixa estreita mais clara na crista do Langtang Lirung, acima de ~6 km: +0,2–0,3, ou 1–2 desvios, sem subir no B05. Se for real, é mais parecida com neve, granizo miúdo ou geada nova que com nuvem. Fica dentro do que outras manhãs mostram (21/08 é mais clara).
+         * Nas encostas de 5–6,5 km definidas só pelo relevo, 26/08 é comum: 3º de 11 no B03 e 6º no B05.
+         * **A bacia do ponto do drone teve o NDSI mais baixo (−0,06) e a Tb mais alta (278 K, +5 K) das 11 manhãs.** Não há depósito de gelo visível; o sinal é de superfície menos parecida com neve e mais quente. Isso é compatível com a noite nublada, que impede a geada das noites limpas. Um depósito pequeno numa ravina continua abaixo da resolução.
        * Limites:
          * O pixel tem 2 km, e a "mancha" é menor que um pixel.
          * A r39 de um pixel com chão quente e frio misturados sai inflada.
@@ -448,11 +452,25 @@ O 2a é o que se vê nas imagens regionais, como a que o pesquisador anotou. O 2
 * Os horários e locais dos pequenos eventos sísmicos das horas anteriores (pedir ao NEMRC). Interessa sobretudo se algum caiu entre 22:00 e 01:20.
 * ~~O Himawari de 03:30 a 06:30: houve nuvem ou convecção sobre a fonte antes do segundo deslizamento?~~ Feito em 01–05/12: houve uma nuvem fina de gelo, sem convecção profunda (§ 0, item 5).
 * ~~O diagrama T–re da tarde de 25/08 (06:00–12:30 UTC)~~ Feito em 05/12, junto com 24/08 e com dez manhãs de referência (§ 0, item 2). De dia houve pouca nuvem fria sobre o maciço, e nada fora do comum. A convecção da véspera é noturna (17:30–21:40) e fica fora do alcance da técnica.
-* Refazer o B03 e o B05 das encostas altas (`TESTES_PONTO_DRONE_COLAPSO_NUVEM.md`, § 3b–3c) com as mesmas dez manhãs de referência, e não só 25/08.
+* ~~Refazer o B03 e o B05 das encostas altas com as dez manhãs~~ Feito em 05/12 (`TESTES_PONTO_DRONE_COLAPSO_NUVEM.md`, § 3d): o B05 é normal; sobra só uma faixa fraca mais clara no B03 da crista.
 * As rodadas WRF C e D: o modelo produz o colapso 2b, e com que massa e fase?
 * Amostragem mais fina do colapso (00:00–01:20), para um evento de menos de 5 min:
   * **FY-2H a cada 15 min.** Na época de chuvas os FY-2 costumam fazer varreduras extras. O pedido ao NSMC só listou :00 e :30. Se existirem `FY2H_FDI_ALL_NOM_20260826_0015`, `_0045` etc., o intervalo cai para no máximo ~6 min. Quem confere é o pesquisador, no portal.
-  * **FY-4B.** O AGRI faz a região da China a cada 5 min, e o GHI faz imagens de 1 min de uma região programável. Falta confirmar a posição do satélite em ago/2026 e se o Tibete estava na área varrida naquela noite. O FY-4A está fora de serviço.
+  * **FY-4B e FY-4C** (situação levantada em 05/12):
+    * **O AGRI do FY-4B parou em 30/07/2026, às 02:15 UTC**, segundo o WMO OSCAR (informação também trazida pelo pesquisador). O satélite segue operacional.
+    * **O GHI do FY-4B** é um imageador rápido de 7 canais. Varre regiões de 2.000 × 2.000 km a cada 1 min, com 250 m no visível e infravermelho em 10,3–12,5 µm. À noite só o infravermelho serve.
+      * Depois do desastre, o NSMC fez "observação intensificada" do FY-4B sobre Gyirong e enviou ao Nepal produtos de varredura rápida de 250 m e 1 min.
+      * As matérias (Xinhua, Global Times e outras, 5–9/09) dizem que isso começou "logo após o desastre", sem hora.
+      * Falta saber se o GHI cobria o Tibete na noite de 25–26/08 antes do evento. Isso só se vê no portal do NSMC, com o login do pesquisador.
+    * **O FY-4C foi lançado em 26/12/2025 e fica a 133° E**, em comissionamento segundo o OSCAR de 12/10/2026.
+      * Carrega um novo detector de raios (LMI; a imprensa fala em 500 quadros por segundo) e um AGRI de 19 canais, com imagem a cada 10 min, reduzível a 5.
+      * O LMI do FY-4C foi usado nos boletins ao Nepal depois do desastre, a pedido do lado nepalês. Isso sugere que a área do evento está no campo dele.
+      * A 133° E, o FY-4C vê a fonte com zênite de ~60°, parecido com o Himawari, mas em outros instantes de varredura.
+    * **Dados a pedir ao NSMC, de 25/08 18:00 a 26/08 03:00 UTC, sobre 27–30 N e 84–87 E:**
+      * os raios do LMI do FY-4C (eventos, grupos e flashes). Para a hipótese Jz, a ausência de raios sobre a fonte durante o colapso é tão informativa quanto a presença;
+      * as imagens do AGRI do FY-4C;
+      * as do GHI do FY-4B, se a região cobria o Tibete.
+    * **A Carta 06** (`docs/solicitacoes_institucionais/CARTA_06_NSMC_CMA_FY4A_LMI.md`), que pedia o LMI do FY-4A, deve ser refeita para o LMI do FY-4C.
 
 ---
 
@@ -512,7 +530,7 @@ O 2a é o que se vê nas imagens regionais, como a que o pesquisador anotou. O 2
    | out/2025 × out/2026 | acima de 5.500 m | nenhuma mudança de neve/gelo acima do ruído (0–1 ha) |
    | 24/08 × 28/09/2026 | abaixo de 6 km | 200–500 ha de "rocha → neve": **nevou muito em setembro** e qualquer rastro ficou coberto |
    | 24/08 × 08/09/2026 (13 dias depois; quase toda nublada) | 6.500–7.300 m (63% visível) | **5,6 ha de neve/gelo → rocha**, contra 0 no ruído (19/08 × 03/09/2025) |
-   | Himawari 3,9 µm (r39), 26/08 01:00–02:30 × dez manhãs (20–25 e 27–30/08), mesmos pixels e horários (05/12) | acima de 5 km e bacia do drone (pixel de 2 km) | r39 de 26/08 **dentro do normal** (7ª–8ª de 11). Gelo novo baixaria a r39, e gotas a subiriam: nada fora do comum. Tb de 26/08 é a mais alta das 11 manhãs (+1 a +5 K sobre a 2ª), provavelmente pela noite nublada. Sem salto antes de 02:52 (§ 0, item 2) |
+   | Himawari 3,9 µm (r39), 26/08 01:00–02:30 × dez manhãs (20–25 e 27–30/08), mesmos pixels e horários (05/12) | acima de 5 km e bacia do drone (pixel de 2 km) | r39 de 26/08 **dentro do normal** (7ª–8ª de 11). B03 e B05 com as mesmas manhãs (`TESTES_PONTO_DRONE`, § 3d): B05 normal; no B03, só uma faixa fraca mais clara na crista acima de ~6 km; bacia do drone com o NDSI mais baixo das 11 manhãs, sem sinal de gelo novo. Gelo novo baixaria a r39, e gotas a subiriam: nada fora do comum. Tb de 26/08 é a mais alta das 11 manhãs (+1 a +5 K sobre a 2ª), provavelmente pela noite nublada. Sem salto antes de 02:52 (§ 0, item 2) |
 
    Os pixels de 08/09 ficam na borda de nuvens e podem ser sombra ou borda que a máscara não pegou. **O resultado é inconclusivo.** Script `scripts/neve_anfiteatro/neve_alta_massico.py`; saídas `data/processed/cicatriz_lago/neve_alta*.json` e `.png`.
 3. **A pergunta aos modelos muda.** Não é mais "quanta água ficou suspensa sobre o anfiteatro", e sim **"quanto granizo, graupel e neve se acumularam no chão das encostas altas (6–7 km) durante a noite"**.

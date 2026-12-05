@@ -56,6 +56,7 @@ A média do ensemble bate com o determinístico, com diferenças de décimos de 
 | Mancha W (5,0–5,5 km) | 7,2 km para ENE | 4,9–7,2 m/s | 8–13 m/s | 15–25 m/s | 49–121 m/s |
 | Cume do Langtang Lirung | 4,1 km para NNE | 3,5–4,7 m/s | 5–8 m/s | 9–15 m/s | 29–69 m/s |
 
+* **Nota de 05/12/2026:** a "mancha de água super-resfriada E" veio da comparação B03/B05 só com 25/08. Contra onze manhãs, o B05 é normal e sobra só uma faixa fraca mais clara no B03 da crista (`TESTES_PONTO_DRONE_COLAPSO_NUVEM.md`, § 3d). A fonte E fica incerta.
 * **O granizo dessas fontes fica excluído.** Ele cai depressa demais para viajar 4–7,2 km.
 * **Neve e graupel pequeno precisariam de 4–9 m/s de SW ou S** na camada de 5–7,6 km. O ERA5 tem ~1 m/s de NE, com desvio de 0,6 m/s, o que dá 6–14 desvios do ensemble.
   * Isso não é erro do ERA5 em escala sinótica. Seria um escoamento da própria convecção ou da montanha (corrente de saída, vento canalizado), que a grade de 0,5° não tem e que o ensemble não amostra.

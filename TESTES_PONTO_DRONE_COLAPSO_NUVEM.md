@@ -94,6 +94,38 @@ Em 1,6 µm a neve e o gelo absorvem, e a nuvem de gotas reflete. As regiões sã
   * a neve antiga do maciço acima de 6 km mostra o mesmo B05 mais alto no dia 26, então essa nuvem cobria o maciço todo.
 * **Bacia do ponto: sem neve nem gelo.** O NDSI fica de −0,18 a +0,18, e de 01:10 às 03:00 o B05 supera o B03. É assinatura de rocha descoberta, igual à do dia 25.
 
+## 3d. Revisão de 3b e 3c com onze manhãs (05/12/2026)
+
+Script: `scripts/himawari/b03_b05_dez_manhas.py`. Saídas: `data/processed/himawari_b03/b03_b05_dez_manhas.{json,txt}`, `_mapas.png` e `_dias.png`.
+
+**Por que refazer.** Os testes 3b e 3c usaram só 25/08 como referência. Na refletância em 3,9 µm (`rosenfeld_encosta_alta.py`), 24 e 25/08 foram as manhãs mais escuras de 20 a 30/08. Comparado só com elas, 26/08 parecia anômalo; com dez manhãs, deixou de parecer.
+
+**Como foi feito.**
+* Dados: B03, B05 e B13 de 20 a 30/08, às 01:00, 01:20, 01:40, 02:00, 02:20 e 02:30 UTC. É a mesma geometria do Sol e do satélite todo dia.
+* Mesma ortorretificação e mesmas regiões de 3b e 3c. Foi acrescentada uma região definida só pelo relevo, "LL_5_65": encostas de 5–6,5 km do Langtang Lirung. Ela não depende da diferença 26 − 25, que escolhe por construção os pixels onde 26/08 é mais claro.
+
+**Resultado** (médias de 01:00–02:30; posição de 26/08 contando do maior valor, entre 11 manhãs):
+
+| Região | B03 | B05 | NDSI | Tb 10,4 µm |
+| :--- | :--- | :--- | :--- | :--- |
+| mancha (26 − 25 > 0,25) | 1,20, 2º (21/08: 1,23) | 0,44, 2º (29/08: 0,54) | 0,37, 8º | **275 K, 1º** |
+| encostas de 5–6,5 km (só relevo) | 0,65, 3º | 0,36, 6º | 0,27, 7º | **273 K, 1º** |
+| neve antiga acima de 6 km | 0,90, 2º (21/08: 1,02) | 0,36, 6º | 0,36, 5º | **273 K, 1º** |
+| bacia do ponto do drone | 0,36, 9º | 0,38, 7º | **−0,06, 11º (o menor)** | **278 K, 1º (+5 K)** |
+
+**O que muda:**
+1. **O B05 de 26/08 é normal.** Contra a mediana das dez manhãs, a diferença fica perto de zero em toda a área. 25/08 teve o B05 mais baixo das 11 manhãs (0,25), e foi isso que fez 26/08 parecer alto.
+   * **A conclusão de 3c ("nuvem de gotas super-resfriadas sobre a neve, cobrindo o maciço") fica sem apoio.**
+2. **No B03 sobra uma faixa estreita mais clara na crista do Langtang Lirung**, acima de ~6 km (28,25–28,28 N, 85,45–85,53 E).
+   * Ela fica 0,2–0,3 acima da mediana, ou 1–2 desvios padrão, e o B05 não sobe junto.
+   * Se for real, é mais parecida com neve, granizo miúdo ou geada nova na crista que com nuvem de água.
+   * Mas fica dentro do que as outras manhãs mostram: 21/08 é mais clara. É fraca.
+3. **A bacia do ponto do drone teve em 26/08 o NDSI mais baixo e a Tb mais alta das 11 manhãs.**
+   * Nenhum depósito de gelo ou granizo visível: o sinal é o contrário, superfície menos parecida com neve e mais quente.
+   * A explicação mais simples é a noite nublada: sem perda de calor para o céu, não se formou a geada das noites limpas.
+   * Um depósito pequeno numa ravina continua abaixo da resolução (a bacia tem ~5 pixels de 500 m).
+4. **A Tb de 26/08 é a mais alta das 11 manhãs em todas as regiões.** Isso concorda com a r39.
+
 ## 4. Balanço de massa na bacia do ponto (1,19 km²)
 
 1 mm de água equivalente sobre a bacia = 1,19 × 10⁶ kg.
@@ -117,7 +149,8 @@ Em 1,6 µm a neve e o gelo absorvem, e a nuvem de gotas reflete. As regiões sã
 | 2. Termodinâmica | Bacia inteira a +0–6 °C; granizo nasce a 6,4–7,6 km | Possível, com fusão parcial e água de fusão |
 | 3. Himawari | Convecção profunda sobre o ponto até 00:30; colapso 00:30–01:20; sem nuvem fria às 02:50 | Compatível no tempo (atraso de 1,5–2,5 h); o IR a 2 km não localiza o núcleo |
 | 3b. Visível B03 | Encostas de 5–6,5 km do Langtang Lirung mais claras no dia 26 (00:50–02:30); bacia do ponto sem mudança quando iluminada (02:10–03:00); nevoeiro nos vales a partir das 02:20 | Contra um acúmulo extenso na bacia do ponto; a favor de neve ou granizo (ou nuvem presa) nas encostas altas do Langtang Lirung, fora da bacia |
-| 3c. B05 | A mancha do Langtang Lirung é nuvem de gotas super-resfriadas (topo a −15–0 °C, 00:50–01:20) sobre a neve, não neve nova; a bacia do ponto segue sem neve | Há água super-resfriada sobre o maciço logo depois do colapso; não há granizo visível na bacia |
+| 3c. B05 | A mancha do Langtang Lirung é nuvem de gotas super-resfriadas (topo a −15–0 °C, 00:50–01:20) sobre a neve, não neve nova; a bacia do ponto segue sem neve | Há água super-resfriada sobre o maciço logo depois do colapso; não há granizo visível na bacia. **Revisto em 3d (05/12):** contra onze manhãs o B05 de 26/08 é normal, e a "nuvem de gotas" fica sem apoio |
+| 3d. B03 e B05 com onze manhãs | B05 normal; no B03, faixa estreita mais clara na crista acima de ~6 km (1–2 desvios, dentro do que outras manhãs mostram); bacia do ponto com o NDSI mais baixo e a Tb mais alta das 11 manhãs | Nenhum sinal de nuvem de gotas nem de depósito de gelo na bacia; superfície mais quente, compatível com a noite nublada |
 | 4. Massa | ~10⁸ kg é alcançável; 10⁹ exige concentração de 10–50×; 10¹⁰ fica excluído | Possível só como carga mais água; não como fonte da maior parte do volume |
 
 ## 6. Próximos testes antes de simular

@@ -53,6 +53,8 @@ Nos mapas, às 22:30 e às 00:00 UTC o núcleo mais frio da convecção (~210–
 2. **00:00–01:00 (colapso da nuvem):** a fase é indeterminada pelos limiares absolutos. A diferença entre os dias contorna o sol baixo, porque a geometria se repete no mesmo horário.
    * Por ela, a mancha sobre o Langtang Lirung tem o B05 0,08–0,25 mais alto que em 25/08 das 00:50 às 03:00. É uma camada de gotas por cima da neve (TESTES § 3c).
    * O T13 dela (258–273 K) é o mesmo da neve no dia 25 (261–269 K): é nuvem baixa colada ao maciço, à temperatura da superfície, abaixo de 0 °C. É água super-resfriada, mas em camada fina.
+   * **Revisto em 05/12/2026** (`TESTES_PONTO_DRONE_COLAPSO_NUVEM.md`, § 3d). Contra onze manhãs (20–30/08), o B05 de 26/08 nas encostas altas é normal. 25/08 teve o B05 mais baixo do período. **A camada de gotas sobre a neve fica sem apoio.**
+   * O mesmo vale, com cautela, para o item 3: o controle "difere de 25/08" usa um dia atípico. As áreas e massas da tabela abaixo são um teto, não uma medida, até serem refeitas contra várias manhãs.
 3. **De 01:10 em diante, topos de água super-resfriada (só pixels que diferem de 25/08):**
 
 | UTC | até 5 km | até 10 km | até 30 km | topo médio (30 km) | massa pelo visível, 10 km | massa pelo visível, 30 km | nuvem sintética, 30 km (f = 1) |
