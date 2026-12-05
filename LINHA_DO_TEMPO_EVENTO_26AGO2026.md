@@ -43,6 +43,35 @@ Figura: `data/processed/linha_do_tempo/linha_do_tempo_por_lugar.png` (`scripts/h
    * Das 18:00 às 00:30, topo de 215–235 K, nunca abaixo de 213 K. Das 00:30 às 01:30 o topo desce ao terreno.
    * **No ensemble assimilado** (`ens_da`, 27 ciclos), a água super-resfriada sobre o sítio tem picos de 4–5 × 10⁷ kg às 17:40–18:00, 21:00, 22:00–22:20 e 23:40. O graupel cai a quase zero às 00:40.
    * De 01:30 até o colapso há nevoeiro e névoa no maciço, segundo as testemunhas do lado tibetano. No Nepal não chovia.
+   * **O colapso da bigorna sobre a fonte, com os dois satélites juntos (05/12/2026).**
+     * Fontes: `scripts/fengyun/colapso_fy_him.py`, com saídas em `data/processed/colapso_fy_him/` (`.json`, `.txt`, série `.png` e `_mapas.png`).
+     * **Por que juntar os dois.** A hipótese do pesquisador é que a nucleação secundária congela a água super-resfriada, libera calor latente e produz aquecimento e turbulência. Seria um colapso rápido, de menos de 5 min, talvez menor que um pixel.
+       * O Himawari-9 varre a fonte às :02:33, :12:33 etc. (2 km, zênite de 58°). O FY-2H varre às :06:3x e :36:4x, pela tabela de tempo do próprio arquivo (5 km, zênite de 33°).
+       * Juntos dão **39 olhares de 21:32 a 02:07**, um a cada 4–10 min. Um evento de menos de 5 min pode cair entre dois olhares e só aparecer pelos efeitos.
+     * **Método.**
+       * A posição verdadeira de cada célula (grade de 0,01°) vem da altura de Tb do perfil ERA5 EDA, iterada. A sensibilidade com o topo 1,5 km mais alto, como na bigorna fina medida pela estereoscopia, está no JSON.
+       * A navegação do FY-2H vem da estereoscopia, imagem a imagem.
+       * "Fonte" é o raio de 5 km em torno de 28,28 N 85,52 E, que cobre A, a bacia do drone, o anfiteatro e o cume do Langtang Lirung (~1 pixel do FY-2H). "Entorno" é o anel de 15–40 km.
+     * **Sequência sobre a fonte:**
+
+       | Hora (UTC) | O que acontece |
+       | :--- | :--- |
+       | 21:40–22:20 | O núcleo mais forte da noite, em cima da fonte: Tb de 220–223 K, topo a ~13 km, fonte 14–16 K mais fria que o entorno. |
+       | **22:22–22:42** | **Primeiro episódio de afinamento.** O topo esquenta 13 K em 40 min (220 → 234 K). A textura (desvio padrão em 10 km) sobe para 4,6–4,8 K no Himawari e 5,5 K no FY-2H às 22:36, o maior do FY-2H na noite. O FY-2H vê a fonte 3,7 K mais fina que o entorno, além da diferença geral entre os satélites. |
+       | 23:12–23:52 | Novo pulso frio sobre a fonte: média de 228 K e mínimo de 224 K às 23:42. A textura sobe de 2 para 5 K. |
+       | **00:32–00:52** | **Fase mais rápida do colapso.** A fonte esquenta 19 K em 20 min (243 → 262 K), sendo 11 K entre 00:42:33 e 00:52:33. A textura chega ao máximo da noite, 7,0 K às 00:42. A fonte passa de 6 K mais fria que o entorno para 8 K mais quente. Nos mapas, a abertura avança de NO sobre a fonte. O FY-2H às 00:36:40 concorda com o Himawari interpolado. |
+       | 01:10 em diante | Fonte perto da temperatura do terreno, com o topo descendo ao chão (2b). |
+
+     * **Os dois satélites discordam durante toda a bigorna.** O FY-2H mede a fonte 8–16 K mais quente que o Himawari interpolado no mesmo instante, e o entorno 7–11 K mais quente.
+       * Isso é assinatura de **nuvem semitransparente desde pelo menos 21:30**: o Himawari vê de lado, por um caminho 1,6 vez mais longo dentro da nuvem.
+       * Sobre a fonte a diferença é 3–6 K maior que no entorno de 22:36 a 00:06, com o máximo às 23:36. **A bigorna estava mais fina sobre o maciço que em volta.**
+       * A diferença 3,9 − 10,8 µm noturna cresce de 6 para 22 K no Himawari entre 23:00 e 00:32, e chega a 25 K no FY-2H às 00:06. É o afinamento da nuvem. Cristais de gelo pequenos, como os de uma nucleação secundária, empurram no mesmo sentido, e os dois efeitos não se separam.
+     * **Nenhum topo fura a camada seca.** O vapor menos a janela (6,7 ou 6,9 µm − 10,8 µm) fica sempre em −3 K ou menos nos dois satélites. Não há sinal de subida forte, como daria um pulso grande de calor latente. O que se vê é o topo descendo e afinando, isto é, colapso.
+     * **Leitura:** os sinais compatíveis com aquecimento e turbulência da hipótese são a textura máxima com o aquecimento mais rápido (00:32–00:52) e o episódio parecido às 22:22–22:42. O satélite vê só o topo: calor liberado dentro da nuvem não aparece diretamente.
+     * **Limites:**
+       * O pixel do FY-2H tem 5 km.
+       * Depois de 01:00, a diferença entre os satélites é dominada pela iluminação do relevo: o FY-2H vê as encostas voltadas para O, e o Himawari as voltadas para L.
+       * O intervalo mínimo é de 4 min, e o máximo de 10 min.
    * **Altura geométrica dos topos, por estereoscopia FY-2H × Himawari-9 (04/12/2026).**
      * Fontes: `scripts/fengyun/estereo_fy2h_himawari.py` e `estereo_figura.py`, com saídas em `data/processed/estereo_fy2h_himawari/`. Não usa a temperatura de brilho para a altura.
      * **Método.** As duas visadas diferem ~2,45 km no chão por km de altura, quase todo leste–oeste. Para cada altura de 0 a 18 km, as duas imagens de 10,8 µm são projetadas naquela altura. Fica a altura em que elas coincidem, pela correlação local. O Himawari entra pelos dois quadros que cercam a varredura do FY-2H, com interpolação no tempo para cancelar a advecção.
@@ -395,6 +424,11 @@ Figura: `data/processed/linha_do_tempo/linha_do_tempo.png` (`scripts/himawari/li
 
 O 2a é o que se vê nas imagens regionais, como a que o pesquisador anotou. O 2b é o que acontece exatamente sobre a fonte e vem logo depois do 2a.
 
+**Com o FY-2H e o Himawari juntos** (§ 0, item 2, 05/12), a fase mais rápida do 2b sobre a fonte é **00:32–00:52**: +19 K em 20 min, com a textura do topo no máximo da noite às 00:42.
+* Houve um episódio menor e parecido às 22:22–22:42.
+* A bigorna já era semitransparente desde 21:30 e mais fina sobre o maciço que em volta.
+* Nenhum topo furou a camada seca.
+
 **Fases da hipótese contra a observação:**
 
 | Fase da hipótese | O que se observa | Encaixe |
@@ -416,6 +450,9 @@ O 2a é o que se vê nas imagens regionais, como a que o pesquisador anotou. O 2
 * ~~O diagrama T–re da tarde de 25/08 (06:00–12:30 UTC)~~ Feito em 05/12, junto com 24/08 e com dez manhãs de referência (§ 0, item 2). De dia houve pouca nuvem fria sobre o maciço, e nada fora do comum. A convecção da véspera é noturna (17:30–21:40) e fica fora do alcance da técnica.
 * Refazer o B03 e o B05 das encostas altas (`TESTES_PONTO_DRONE_COLAPSO_NUVEM.md`, § 3b–3c) com as mesmas dez manhãs de referência, e não só 25/08.
 * As rodadas WRF C e D: o modelo produz o colapso 2b, e com que massa e fase?
+* Amostragem mais fina do colapso (00:00–01:20), para um evento de menos de 5 min:
+  * **FY-2H a cada 15 min.** Na época de chuvas os FY-2 costumam fazer varreduras extras. O pedido ao NSMC só listou :00 e :30. Se existirem `FY2H_FDI_ALL_NOM_20260826_0015`, `_0045` etc., o intervalo cai para no máximo ~6 min. Quem confere é o pesquisador, no portal.
+  * **FY-4B.** O AGRI faz a região da China a cada 5 min, e o GHI faz imagens de 1 min de uma região programável. Falta confirmar a posição do satélite em ago/2026 e se o Tibete estava na área varrida naquela noite. O FY-4A está fora de serviço.
 
 ---
 
