@@ -65,6 +65,63 @@ Figura: `data/processed/linha_do_tempo/linha_do_tempo_por_lugar.png` (`scripts/h
      * **A nuvem fina sobre C (05:10–05:40)** não passa do limiar de 253 K no FY-2H, por isso a estatística acima não a pega.
        * Sem esse filtro, a 12 km de C às 05:37 há 21 pontos com altura de 8,4–9,0 km, ~5 km acima do relevo. Às 05:07, antes dela, a camada de cúmulos sobre A e C fica em 6,4–7,7 km.
        * Uma nuvem de gelo a ~9 km fica perto de −20 °C, o que é coerente com a r39. A amostra é pequena; vale como indício.
+   * **Água super-resfriada e gelo nos topos, pela técnica T–re de Rosenfeld & Lensky (1998) (05/12/2026).**
+     * Fontes: `scripts/himawari/rosenfeld_t_re.py`, com saídas em `data/processed/rosenfeld_t_re/` (JSON e figura por dia).
+     * **Método.** Em cada quadro do Himawari-9, junta os topos de nuvem num raio de 30 km em torno de A e de C. Para cada faixa de 3 K de Tb (10,4 µm), toma a mediana da r39 (refletância em 3,9 µm). Gotas pequenas dão r39 ≥ 0,10, e gelo dá menos de 0,05.
+       * Nuvem é o pixel ao menos 8 K mais frio que a Tb máxima dele na manhã. A curva "opaca" usa só pixels com refletância visível ≥ 0,45, porque a nuvem semitransparente deixa o chão somar sinal em 3,9 µm e finge gota.
+       * As faixas de r39 são aproximadas. Não foi feita a conversão para raio efetivo com tabela de transferência radiativa.
+       * **Limites.** Só funciona de dia, e o Sol nasce no maciço por volta de 00:00 UTC. A primeira leitura útil é às 01:20, com o Sol ainda baixo (zênite de 72°). A bigorna da noite, das 20:00 às 00:30, que é a fase que a hipótese mais precisa, fica fora do alcance da técnica.
+       * Os círculos de A e de C se sobrepõem quase todo, porque os centros estão a 6 km. Na prática, é uma amostra só.
+       * Das 03:10 às 03:30 falta o visível, e por isso não há curva opaca.
+     * **26/08, de 01:20 a 02:30, antes de A:**
+       * Nas nuvens opacas há gotas de água até 257–270 K (−16 a −4 °C). Contando toda a nuvem, até 245–260 K (−28 a −13 °C).
+       * Nenhum quadro mostra glaciação, nem nos topos mais frios, de 237–246 K (−37 a −28 °C). Os quadros de Sol mais baixo, até 02:00, são os menos confiáveis.
+     * **26/08, de 02:50 a 03:10, logo depois de A:** aparecem os primeiros sinais de gelo, com glaciação em 246 K (−28 °C) às 02:50 e em 252 K (−22 °C) às 03:10. São poucos pixels: 35 opacos às 02:50.
+     * **26/08, de 05:00 a 06:00, antes de C:**
+       * Os cúmulos opacos têm gotas de água até 249–264 K (−25 a −10 °C), sem glaciação.
+       * Contando toda a nuvem, a r39 cai para gelo em 237–246 K (−37 a −28 °C) às 05:20, 05:30, 05:40 e 06:00. É a nuvem fina de gelo sobre C (item 5), que não é opaca.
+     * **Controle: 25/08, mesma região e mesmos horários.**
+       * Das 01:20 às 02:10, as nuvens opacas têm gotas até 257–261 K (−16 a −13 °C), e toda a nuvem até 243–261 K (−31 a −13 °C).
+       * Não há glaciação, embora os topos cheguem a 231–237 K (−43 a −37 °C).
+       * Depois das 02:20 sobram poucos pixels opacos, e não há leitura.
+     * **O que isso diz:**
+       * De manhã há água super-resfriada até −15/−20 °C nos topos dos cúmulos sobre A e C. Mas a manhã anterior mostra o mesmo, ou até mais. **Isso é o comportamento normal da região, não uma marca do dia do evento.**
+       * A técnica não alcança a noite, quando a hipótese põe o reservatório de água super-resfriada. Para essa fase continuam valendo o ensemble assimilado e a estereoscopia.
+   * **Parte alta do maciço antes da ruptura, contra outros dias (05/12/2026).** Pergunta do pesquisador: aconteceu algo antes das 02:52 no alto da área onde o drone viu o movimento (§ 9)?
+     * Fontes: `scripts/himawari/rosenfeld_comparacao.py` e `scripts/himawari/rosenfeld_encosta_alta.py`, com saídas em `data/processed/rosenfeld_t_re/` (`rosenfeld_comparacao.*`, `rosenfeld_encosta_alta*.{json,txt,png}`).
+     * Dados: Himawari-9 B07, B13 e B15 de 24 e 25/08, de 00:40 a 11:40 a cada 20 min. Também B07 e B13 de 20–23 e 27–30/08, de 00:40 a 03:20. Tudo baixado em 05/12 do arquivo público da NOAA para `data/raw/himawari_rosenfeld/`.
+     * **Diagramas T–re em 24, 25 e 26/08, nos mesmos horários.**
+       * A máscara de nuvem passou a ser a mesma nos três dias: Tb ao menos 8 K abaixo da maior Tb dos três dias naquele horário.
+       * Nuvem opaca passou a ser Tb(10,4) − Tb(12,4) < 2,5 K, porque o visível não existe para o dia todo. O limiar foi calibrado contra o visível de 26/08: nuvem fria clara dá 1,9–2,1 K, e nuvem fria escura e fina dá 4,9–5,5 K.
+       * **Sobre a parte alta (12 km em torno do anfiteatro) quase não houve nuvem fria de dia em nenhum dos três dias.** Em 26/08, o último resto é o fim da bigorna às 00:40, com 60 pixels abaixo de 255 K. Às 01:00 sobram 3. Das 01:20 às 02:30, a parte alta não tem topo frio (mínimo de 264–275 K). Em 25/08, das 01:20 às 02:20, havia mais nuvem fria sobre ela que em 26/08, com topos de 234–249 K.
+       * O fim da bigorna, das 00:10 às 00:40, tem r39 igual à da bigorna da região no mesmo instante (razão de 0,97–1,11). Isso sugere gelo, como o resto. Mas o Sol está a 80–87° do zênite e a r39 nessa geometria não é confiável: o chão limpo de 25/08 dá 0,17–1,4.
+       * Nos três dias há poucas nuvens opacas frias de dia. Os cúmulos opacos têm gotas até −10/−13 °C em 24 e 25/08, inclusive à tarde, como em 26/08. Nenhum dia mostra glaciação em nuvem opaca, porque não houve topo opaco abaixo de −20 °C de dia.
+     * **Mesmos pixels do maciço, mesmo horário, em 11 manhãs** (`rosenfeld_encosta_alta.py`).
+       * Os pixels são projetados na cota do chão, com o GLO-30, na grade do `b03_orto.npz`. As regiões são as do `b05_neve_nuvem.py`:
+         * "mancha", nas encostas do Langtang Lirung acima de 5 km;
+         * neve antiga acima de 6 km;
+         * a bacia do ponto do drone.
+       * Comparar o mesmo pixel no mesmo horário cancela relevo, sombra e geometria.
+       * **Contra só 24 e 25/08, 26/08 parecia anômalo.** Das 01:00 às 03:30, a r39 ficava em 0,15–0,20 contra 0,08–0,14, sobretudo acima de 6 km, com Tb até 10–15 K mais alta. No planalto e no vale do Langtang não havia diferença.
+       * **Com dez manhãs (20–25 e 27–30/08), a anomalia some.** Na média das 01:00–02:30:
+
+         | | r39 de 26/08 | r39 das outras 10 manhãs | posição de 26/08 | Tb de 26/08 | Tb das outras (média; máx.) |
+         | :--- | :--- | :--- | :--- | :--- | :--- |
+         | encostas acima de 5 km | 0,175 | 0,191 ± 0,065 (0,105–0,278) | 7ª de 11 | **275,3 K** | 267,1; 274,6 K |
+         | neve antiga acima de 6 km | 0,164 | 0,184 ± 0,070 (0,100–0,293) | 7ª de 11 | **273,1 K** | 265,8; 270,2 K |
+         | bacia do ponto do drone | 0,161 | 0,199 ± 0,060 (0,121–0,297) | 8ª de 11 | **277,6 K** | 267,0; 272,4 K |
+
+       * **24 e 25/08 foram as duas manhãs mais escuras em 3,9 µm de todo o período.** Foi isso que fez 26/08 parecer diferente. Pela r39, a manhã de 26/08 é comum: não há sinal de gotas nem de gelo novo fora do normal no alto do maciço antes das 02:52.
+       * **A Tb de 26/08 é a mais alta das 11 manhãs nas três regiões.** Na bacia do drone, ela fica 5 K acima da segunda maior.
+         * A explicação mais simples é a noite nublada: sob a bigorna até ~00:40, o chão do maciço não perdeu calor para o céu como nas noites limpas.
+         * Também cabem chão mais exposto ou úmido, e névoa misturada no pixel. O satélite não separa essas possibilidades.
+       * Dentro de 26/08 não há salto antes da ruptura. A r39 e a Tb ficam estáveis das 01:30 às 02:50.
+       * Às 05:20–05:50 a nuvem fina de gelo de C (item 5) cobre a região e a r39 cai para nível de gelo.
+       * **Ressalva sobre o § 3b–3c do `TESTES_PONTO_DRONE_COLAPSO_NUVEM.md`.** Aquela leitura (B03 mais claro e B05 mais alto nas encostas altas = nuvem de gotas sobre a neve) usou só 25/08 como referência, e 25/08 é atípico em 3,9 µm. Vale refazer o B03 e o B05 com as mesmas dez manhãs antes de manter a conclusão.
+       * Limites:
+         * O pixel tem 2 km, e a "mancha" é menor que um pixel.
+         * A r39 de um pixel com chão quente e frio misturados sai inflada.
+         * Os dias depois do evento (27–30/08) podem ter nuvem baixa de gotas sobre o maciço. Por isso têm as r39 mais altas, e 30/08 tem nuvem fria na caixa.
 3. **Em A:**
    * Antes do evento, a geleira suspensa vinha acelerando havia meses (7 → 55 m/ano), e houve mais de 60 microssismos em duas semanas.
    * Ruptura às **02:52:16 UTC**. O vídeo do drone de 黑沐 é das 10:53 BJT (02:53 UTC), já com a ruptura em curso.
@@ -106,6 +163,7 @@ Figura: `data/processed/linha_do_tempo/linha_do_tempo_por_lugar.png` (`scripts/h
          * A diferença 10,8 − 12 µm do FY-2H em C sobe de 3,1 K às 05:07 (antes da nuvem) para 3,6 K às 05:37 e 5,2 K às 06:07. Em A, sob céu limpo, fica em 2,1–2,7 K. É a assinatura de cirro fino que se adensa.
          * O FY-2H não tem nada abaixo de 250 K a menos de 85 km de C.
        * Não é uma nuvem capaz de entregar massa ao chão em C. O centro dela, com a paralaxe corrigida, deriva para SO: fica a 5–7 km de A e C às 05:40 e a 12–13 km às 06:00.
+       * **O diagrama T–re (item 2, 05/12) confirma a fase.** Às 05:20–06:00 a r39 de toda a nuvem cai para gelo em 237–246 K. Os cúmulos opacos em volta continuam com gotas até −10/−25 °C, como na manhã de 25/08.
    * A trajetória reversa da nuvem que esteve sobre C antes, abaixo de 235 K e pela última vez às 23:50, é a mesma bigorna do planalto que cobriu A.
 6. **Rio abaixo:**
    * Syabrubesi: última leitura às 02:55.
@@ -207,6 +265,14 @@ Adhikari et al. dão nome à fonte: **flanco norte do Tsangbu Ri (6.781 m)**, pe
 * **Há dois grupos de horário de origem que não são de fuso:**
   * 02:52:10–02:52:23, do início do sinal (USGS final, CENC, GFZ, Adhikari);
   * 02:52:44–02:52:47, das chegadas mais fortes e tardias (USGS inicial, EMSC, IDC, MOS).
+* **Os dois deslizamentos em cada fuso** (NPT = UTC+5:45; BJT = UTC+8; BRT = UTC−3):
+
+  | | UTC | Nepal (NPT) | China (BJT) | Brasília (BRT) |
+  | :--- | :--- | :--- | :--- | :--- |
+  | **A**, ruptura principal | 02:52 de 26/08 | 08:37 de 26/08 | 10:52 de 26/08 | 23:52 de **25/08** |
+  | **C**, 2º deslizamento | 06:00 de 26/08 | 11:45 de 26/08 | 14:00 de 26/08 | 03:00 de 26/08 |
+
+  * Um resumo de busca que cita a BBC (c70l4jen7qro) e a CNN Brasil dá "4h37", que não bate com nenhum fuso, nem para A nem para C. O mesmo resumo fala só de A. As matérias em si não foram lidas aqui.
 * **As confusões reais são três:**
   * o "10:30" da Xinhua (22 min antes do sismo);
   * o "10:30 a.m. local" de um fotógrafo na CNN, que é 02:30 UTC se for BJT e 04:45 UTC se for NPT;
@@ -337,16 +403,18 @@ O 2a é o que se vê nas imagens regionais, como a que o pesquisador anotou. O 2
 | 2. Nucleação secundária, calor latente e colapso da nuvem | 2a (22–01 UTC) e 2b (00:00–01:20) | **Compatível no tempo e no lugar.** O 2b é sobre o próprio anfiteatro. Nenhuma observação mede nucleação ou calor latente; é isso que os modelos C e D testam. |
 | 3. Massa densa entregue ao anfiteatro durante o colapso | Depois de 01:20, nada mais frio que o terreno sobre o sítio | **Não excluída.** Uma massa perto de 0 °C dentro do anfiteatro é invisível no infravermelho. **Não confirmada:** a geleira não mostra perda nem ganho acima do ruído (Sentinel-2, out/2025 × out/2026). |
 | 4. Ruptura | Precursor ML 2,5 às 02:35:12 (~10 km SSE); ruptura às 02:52:16 | **Exige uma espera:** ~1,5 h depois do 2b e 3–5 h depois do 2a. A hipótese precisa explicar o que acontece nesse intervalo. Os pequenos eventos sísmicos "nas horas anteriores" (Adhikari et al.) são a única pista instrumental dele, mas os horários não foram publicados. |
-| 5. Segundo deslizamento | 05:59–06:00 UTC, 7 km NNW, ~10 vezes menor, na ponta do depósito junto ao Lhende Khola; nenhum lago acima de ~1 ha | **Sem dado atmosférico.** O Himawari analisado vai só até 03:30. O mais simples é um rearranjo do depósito e das margens já desestabilizadas, sem papel da nuvem, mas isso não foi testado. |
+| 5. Segundo deslizamento | 05:59–06:00 UTC, 7 km NNW, ~10 vezes menor, na ponta do depósito junto ao Lhende Khola; nenhum lago acima de ~1 ha | **Uma nuvem fina de gelo, não um reservatório.** O Himawari e o FY-2H, analisados até 06:10 (§ 0, item 5), mostram uma nuvem local que nasce sobre A e C às 05:10, com topo aparente de 237–240 K, e se desfaz às 05:50. É semitransparente: o FY-2H, quase de cima, vê 269–276 K. A r39 e o diagrama T–re dão gelo, e a estereoscopia dá ~9 km. Não é cumulonimbo e não tem massa para entregar ao chão. Os cúmulos em volta têm água super-resfriada até −10/−25 °C, mas a manhã de 25/08 mostra o mesmo. O mais simples continua sendo um rearranjo do depósito e das margens já desestabilizadas. |
 
 **O que o quadro diz:**
 1. A ordem dos fatos é a que a hipótese pede: reservatório, colapso da nuvem sobre a fonte e, depois, a ruptura.
 2. O ponto fraco é o intervalo: 1,5 h entre o fim do colapso sobre o sítio e a ruptura, e 3–5 h se a referência for o colapso regional. A hipótese precisa dizer o que segura a massa ou a encosta nesse tempo e o que a solta às 02:52.
-3. O segundo deslizamento não tem, por enquanto, nenhum vínculo com a nuvem.
+3. O segundo deslizamento vem 10–50 min depois de uma nuvem fina de gelo que nasceu e se desfez sobre o maciço. A coincidência no tempo e no lugar existe, mas a nuvem não tem massa nem água líquida para pesar no chão. Por enquanto não há vínculo físico entre ela e C.
 
 **Testes que faltam:**
 * Os horários e locais dos pequenos eventos sísmicos das horas anteriores (pedir ao NEMRC). Interessa sobretudo se algum caiu entre 22:00 e 01:20.
-* O Himawari de 03:30 a 06:30: houve nuvem ou convecção sobre a fonte antes do segundo deslizamento?
+* ~~O Himawari de 03:30 a 06:30: houve nuvem ou convecção sobre a fonte antes do segundo deslizamento?~~ Feito em 01–05/12: houve uma nuvem fina de gelo, sem convecção profunda (§ 0, item 5).
+* ~~O diagrama T–re da tarde de 25/08 (06:00–12:30 UTC)~~ Feito em 05/12, junto com 24/08 e com dez manhãs de referência (§ 0, item 2). De dia houve pouca nuvem fria sobre o maciço, e nada fora do comum. A convecção da véspera é noturna (17:30–21:40) e fica fora do alcance da técnica.
+* Refazer o B03 e o B05 das encostas altas (`TESTES_PONTO_DRONE_COLAPSO_NUVEM.md`, § 3b–3c) com as mesmas dez manhãs de referência, e não só 25/08.
 * As rodadas WRF C e D: o modelo produz o colapso 2b, e com que massa e fase?
 
 ---
@@ -407,6 +475,7 @@ O 2a é o que se vê nas imagens regionais, como a que o pesquisador anotou. O 2
    | out/2025 × out/2026 | acima de 5.500 m | nenhuma mudança de neve/gelo acima do ruído (0–1 ha) |
    | 24/08 × 28/09/2026 | abaixo de 6 km | 200–500 ha de "rocha → neve": **nevou muito em setembro** e qualquer rastro ficou coberto |
    | 24/08 × 08/09/2026 (13 dias depois; quase toda nublada) | 6.500–7.300 m (63% visível) | **5,6 ha de neve/gelo → rocha**, contra 0 no ruído (19/08 × 03/09/2025) |
+   | Himawari 3,9 µm (r39), 26/08 01:00–02:30 × dez manhãs (20–25 e 27–30/08), mesmos pixels e horários (05/12) | acima de 5 km e bacia do drone (pixel de 2 km) | r39 de 26/08 **dentro do normal** (7ª–8ª de 11). Gelo novo baixaria a r39, e gotas a subiriam: nada fora do comum. Tb de 26/08 é a mais alta das 11 manhãs (+1 a +5 K sobre a 2ª), provavelmente pela noite nublada. Sem salto antes de 02:52 (§ 0, item 2) |
 
    Os pixels de 08/09 ficam na borda de nuvens e podem ser sombra ou borda que a máscara não pegou. **O resultado é inconclusivo.** Script `scripts/neve_anfiteatro/neve_alta_massico.py`; saídas `data/processed/cicatriz_lago/neve_alta*.json` e `.png`.
 3. **A pergunta aos modelos muda.** Não é mais "quanta água ficou suspensa sobre o anfiteatro", e sim **"quanto granizo, graupel e neve se acumularam no chão das encostas altas (6–7 km) durante a noite"**.
