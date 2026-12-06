@@ -1,0 +1,63 @@
+{
+ "nota": "Passagens noturnas de satelites polares sobre a fonte na noite de 25-26/08/2026, pelas imagens abertas do NASA GIBS",
+ "caixa": [
+  27.6,
+  29.0,
+  84.8,
+  86.2
+ ],
+ "centro": [
+  28.28,
+  85.52
+ ],
+ "passagens": [
+  {
+   "camada": "VIIRS_NOAA21_Brightness_Temp_BandI5_Night",
+   "satelite": "NOAA-21 VIIRS I5",
+   "hora_granulo_utc": "20:12",
+   "fracao_cor_fora_da_paleta": 0.0,
+   "tb_fonte_media": 232.4,
+   "tb_fonte_min": 225.4,
+   "tb_fonte_max": 239.9,
+   "tb_fonte_dp": 3.67,
+   "tb_entorno_media": 237.7,
+   "textura_10km_dp": 5.66
+  },
+  {
+   "camada": "VIIRS_SNPP_Brightness_Temp_BandI5_Night",
+   "satelite": "Suomi NPP VIIRS I5",
+   "hora_granulo_utc": "20:48",
+   "fracao_cor_fora_da_paleta": 0.0,
+   "tb_fonte_media": 231.7,
+   "tb_fonte_min": 229.2,
+   "tb_fonte_max": 235.5,
+   "tb_fonte_dp": 1.22,
+   "tb_entorno_media": 231.7,
+   "textura_10km_dp": 4.02
+  },
+  {
+   "camada": "VIIRS_NOAA20_Brightness_Temp_BandI5_Night",
+   "satelite": "NOAA-20 VIIRS I5",
+   "hora_granulo_utc": "21:06",
+   "fracao_cor_fora_da_paleta": 0.0,
+   "tb_fonte_media": 229.7,
+   "tb_fonte_min": 219.2,
+   "tb_fonte_max": 250.6,
+   "tb_fonte_dp": 6.67,
+   "tb_entorno_media": 232.3,
+   "textura_10km_dp": 10.39
+  },
+  {
+   "camada": "MODIS_Aqua_Brightness_Temp_Band31_Night",
+   "satelite": "Aqua MODIS b31",
+   "hora_granulo_utc": "22:30",
+   "fracao_cor_fora_da_paleta": 0.0,
+   "tb_fonte_media": 225.0,
+   "tb_fonte_min": 221.7,
+   "tb_fonte_max": 233.6,
+   "tb_fonte_dp": 2.4,
+   "tb_entorno_media": 245.5,
+   "textura_10km_dp": 4.13
+  }
+ ]
+}

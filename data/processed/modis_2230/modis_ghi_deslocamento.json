@@ -1,0 +1,145 @@
+{
+ "modis": {
+  "hora": "2026-08-25 22:34:17",
+  "tb_fonte_2km": 230.25,
+  "tb_anel_2km": 246.08
+ },
+ "himawari_22:32:33": {
+  "correlacao": 0.83,
+  "rms_K": 6.7,
+  "vies_caixa_K": -8.65,
+  "menos_modis_fonte_K": -3.0,
+  "menos_modis_anel_K": -8.45,
+  "tb_fonte": 227.25
+ },
+ "ghi_22:33:29": {
+  "melhor_desvio_linhas_colunas": [
+   -2.0,
+   -2.0
+  ],
+  "melhor": {
+   "correlacao": 0.959,
+   "rms_K": 3.59,
+   "vies_caixa_K": 1.16,
+   "menos_modis_fonte_K": 2.36,
+   "menos_modis_anel_K": 1.57,
+   "tb_fonte": 232.61
+  },
+  "nominal": {
+   "correlacao": 0.901,
+   "rms_K": 5.23,
+   "vies_caixa_K": 1.61,
+   "menos_modis_fonte_K": 7.0,
+   "menos_modis_anel_K": 2.03,
+   "tb_fonte": 237.25
+  },
+  "desvio_05dez_contra_himawari": {
+   "correlacao": 0.59,
+   "rms_K": 10.0,
+   "vies_caixa_K": 2.86,
+   "menos_modis_fonte_K": 23.91,
+   "menos_modis_anel_K": 3.11,
+   "tb_fonte": 254.16
+  },
+  "desvio_atual": {
+   "correlacao": 0.908,
+   "rms_K": 5.03,
+   "vies_caixa_K": 0.66,
+   "menos_modis_fonte_K": 1.07,
+   "menos_modis_anel_K": 0.94,
+   "tb_fonte": 231.32
+  },
+  "top5": [
+   [
+    -2.0,
+    -2.0,
+    0.959
+   ],
+   [
+    -2.0,
+    -1.0,
+    0.959
+   ],
+   [
+    -1.0,
+    -2.0,
+    0.957
+   ],
+   [
+    -1.0,
+    -1.0,
+    0.957
+   ],
+   [
+    -2.0,
+    -3.0,
+    0.938
+   ]
+  ]
+ },
+ "ghi_22:34:29": {
+  "melhor_desvio_linhas_colunas": [
+   -2.0,
+   -2.0
+  ],
+  "melhor": {
+   "correlacao": 0.957,
+   "rms_K": 3.7,
+   "vies_caixa_K": 1.37,
+   "menos_modis_fonte_K": 2.94,
+   "menos_modis_anel_K": 1.79,
+   "tb_fonte": 233.19
+  },
+  "nominal": {
+   "correlacao": 0.894,
+   "rms_K": 5.4,
+   "vies_caixa_K": 1.8,
+   "menos_modis_fonte_K": 7.33,
+   "menos_modis_anel_K": 2.21,
+   "tb_fonte": 237.58
+  },
+  "desvio_05dez_contra_himawari": {
+   "correlacao": 0.585,
+   "rms_K": 10.03,
+   "vies_caixa_K": 2.99,
+   "menos_modis_fonte_K": 23.93,
+   "menos_modis_anel_K": 3.22,
+   "tb_fonte": 254.18
+  },
+  "desvio_atual": {
+   "correlacao": 0.91,
+   "rms_K": 5.0,
+   "vies_caixa_K": 0.89,
+   "menos_modis_fonte_K": 1.42,
+   "menos_modis_anel_K": 1.17,
+   "tb_fonte": 231.68
+  },
+  "top5": [
+   [
+    -2.0,
+    -2.0,
+    0.957
+   ],
+   [
+    -2.0,
+    -1.0,
+    0.955
+   ],
+   [
+    -1.0,
+    -2.0,
+    0.953
+   ],
+   [
+    -1.0,
+    -1.0,
+    0.951
+   ],
+   [
+    -2.0,
+    -3.0,
+    0.939
+   ]
+  ]
+ }
+}

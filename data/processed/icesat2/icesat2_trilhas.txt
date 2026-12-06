@@ -1,0 +1,99 @@
+Passagens ATL06 (segmento mais perto de A no granulo inteiro, com ou sem altura valida):
+  2025-06-01 02:09 pre rgt1163 c27 feixes na caixa 2 | mais perto de A: gt1l 12.6 km em (28.301, 85.399)
+  2025-06-30 00:45 pre rgt0218 c28 feixes na caixa 6 | mais perto de A: gt3r 5.2 km em (28.268, 85.573)
+  2025-08-15 10:31 pre rgt0927 c28 feixes na caixa 6 | mais perto de A: gt3l 4.5 km em (28.261, 85.496)
+  2025-08-30 21:48 pre rgt1163 c28 feixes na caixa 0 | mais perto de A: gt2l 25.7 km em (28.478, 85.37)
+  2025-09-13 09:07 pre rgt1369 c28 feixes na caixa 0 | mais perto de A: gt1l 15.7 km em (28.306, 85.686)
+  2025-09-28 20:24 pre rgt0218 c29 feixes na caixa 2 | mais perto de A: gt3l 12.7 km em (28.281, 85.656)
+  2025-11-14 06:11 pre rgt0927 c29 feixes na caixa 2 | mais perto de A: gt3r 11.2 km em (28.282, 85.414)
+  2025-11-29 17:28 pre rgt1163 c29 feixes na caixa 6 | mais perto de A: gt1l 6.3 km em (28.296, 85.463)
+  2025-12-28 16:04 pre rgt0218 c30 feixes na caixa 6 | mais perto de A: gt3r 4.7 km em (28.288, 85.575)
+  2026-02-13 01:51 pre rgt0927 c30 feixes na caixa 6 | mais perto de A: gt3r 3.3 km em (28.289, 85.494)
+  2026-02-28 13:08 pre rgt1163 c30 feixes na caixa 0 | mais perto de A: gt1l 14.8 km em (28.34, 85.386)
+  2026-03-14 00:27 pre rgt1369 c30 feixes na caixa 0 | mais perto de A: gt1l 15.6 km em (28.307, 85.686)
+  2026-03-29 11:44 pre rgt0218 c31 feixes na caixa 0 | mais perto de A: gt3r 15.8 km em (28.277, 85.687)
+  2026-05-14 21:30 pre rgt0927 c31 feixes na caixa 6 | mais perto de A: gt3r 3.2 km em (28.29, 85.494)
+  2026-05-30 08:47 pre rgt1163 c31 feixes na caixa 2 | mais perto de A: gt1l 9.5 km em (28.375, 85.503)
+  2026-06-12 20:07 pre rgt1369 c31 feixes na caixa 0 | mais perto de A: gt1l 15.7 km em (28.306, 85.686)
+  2026-06-28 07:23 pre rgt0218 c32 feixes na caixa 2 | mais perto de A: gt1l 4.0 km em (28.257, 85.516)
+  2026-07-15 18:35 pre rgt0485 c32 feixes na caixa 0 | mais perto de A: gt1r 25.8 km em (28.166, 85.306)
+  2026-08-13 17:11 pre rgt0927 c32 feixes na caixa 0 | mais perto de A: gt1l 40.7 km em (27.928, 85.468)
+  2026-08-29 04:27 POS rgt1163 c32 feixes na caixa 0 | mais perto de A: gt1l 28.5 km em (28.417, 85.274)
+  2026-09-11 15:47 POS rgt1369 c32 feixes na caixa 0 | mais perto de A: gt1l 15.7 km em (28.305, 85.686)
+
+Feixes na caixa (n, mediana de dh, NMAD em m):
+ATL06 2025-06-01 02:09 pre rgt1163 c27 gt1l f n= 478 val=  21 nuv=  0 | A 12624 C  7618 cic 12398 m | estavel [21, 0.47, 5.01] | deposito [0, None, None] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL06 2025-06-01 02:09 pre rgt1163 c27 gt1r F n= 432 val=  31 nuv=  0 | A 12809 C  7708 cic 12659 m | estavel [31, 1.59, 4.27] | deposito [0, None, None] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL08 2025-06-01 02:09 pre rgt1163 c27 gt1l f n=   5 val=   5 nuv=  0 | A 13898 C  7978 cic 13989 m | estavel [5, 9.4, 24.28] | deposito [0, None, None] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL08 2025-06-01 02:09 pre rgt1163 c27 gt1r F n=  44 val=  32 nuv=  0 | A 12811 C  7710 cic 12662 m | estavel [32, 0.43, 4.03] | deposito [0, None, None] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL06 2025-06-30 00:45 pre rgt0218 c28 gt1l f n=   8 val=   0 nuv=  0 | A 11750 C 17675 cic 11261 m | estavel [0, None, None] | deposito [0, None, None] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL06 2025-06-30 00:45 pre rgt0218 c28 gt1r F n=   8 val=   0 nuv=  0 | A 11665 C 17594 cic 11175 m | estavel [0, None, None] | deposito [0, None, None] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL06 2025-06-30 00:45 pre rgt0218 c28 gt2l f n=  42 val=   2 nuv=  1 | A  8187 C 12999 cic  7858 m | estavel [2, -129.82, None] | deposito [0, None, None] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL06 2025-06-30 00:45 pre rgt0218 c28 gt2r F n=  42 val=   0 nuv=  0 | A  8099 C 12910 cic  7769 m | estavel [0, None, None] | deposito [0, None, None] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL06 2025-06-30 00:45 pre rgt0218 c28 gt3l f n=  16 val=   0 nuv=  0 | A  5307 C 10931 cic  4790 m | estavel [0, None, None] | deposito [0, None, None] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL06 2025-06-30 00:45 pre rgt0218 c28 gt3r F n=  16 val=   0 nuv=  0 | A  5225 C 10850 cic  4705 m | estavel [0, None, None] | deposito [0, None, None] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL06 2025-08-15 10:31 pre rgt0927 c28 gt1l f n=  22 val=   2 nuv=  0 | A 10934 C  5488 cic 10965 m | estavel [2, -13.36, None] | deposito [0, None, None] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL06 2025-08-15 10:31 pre rgt0927 c28 gt1r F n=  22 val=   3 nuv=  0 | A 10858 C  5403 cic 10894 m | estavel [3, -36.85, 1.03] | deposito [0, None, None] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL06 2025-08-15 10:31 pre rgt0927 c28 gt2l f n= 216 val=   8 nuv=  0 | A  8269 C  2379 cic  8346 m | estavel [8, -6.15, 7.94] | deposito [0, None, None] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL06 2025-08-15 10:31 pre rgt0927 c28 gt2r F n= 216 val=   8 nuv=  0 | A  8199 C  2293 cic  8273 m | estavel [8, -2.0, 2.38] | deposito [0, None, None] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL06 2025-08-15 10:31 pre rgt0927 c28 gt3l f n=  77 val=   1 nuv=  0 | A  4523 C  4292 cic  3500 m | estavel [1, -60.52, None] | deposito [0, None, None] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL06 2025-08-15 10:31 pre rgt0927 c28 gt3r F n=  76 val=   4 nuv=  3 | A  4458 C  4312 cic  3429 m | estavel [4, -9.15, 3.2] | deposito [0, None, None] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL08 2025-08-15 10:31 pre rgt0927 c28 gt2r F n=   3 val=   0 nuv=  0 | A 13949 C  8282 cic 13834 m | estavel [0, None, None] | deposito [0, None, None] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL06 2025-09-28 20:24 pre rgt0218 c29 gt3l f n= 205 val=   0 nuv=  0 | A 14299 C 20348 cic 13757 m | estavel [0, None, None] | deposito [0, None, None] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL06 2025-09-28 20:24 pre rgt0218 c29 gt3r F n= 249 val=   0 nuv=  0 | A 13833 C 19842 cic 13310 m | estavel [0, None, None] | deposito [0, None, None] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL08 2025-09-28 20:24 pre rgt0218 c29 gt3r F n=   3 val=   0 nuv=  0 | A 13829 C 19837 cic 13306 m | estavel [0, None, None] | deposito [0, None, None] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL06 2025-11-14 06:11 pre rgt0927 c29 gt3l f n=1388 val= 102 nuv=  1 | A 11255 C  7022 cic 10724 m | estavel [102, -3.24, 7.17] | deposito [0, None, None] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL06 2025-11-14 06:11 pre rgt0927 c29 gt3r F n=1388 val= 211 nuv=  0 | A 11165 C  6932 cic 10634 m | estavel [211, -2.88, 6.57] | deposito [0, None, None] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL08 2025-11-14 06:11 pre rgt0927 c29 gt3l f n=  34 val=  31 nuv=  0 | A 11332 C  7042 cic 10959 m | estavel [31, -6.89, 8.74] | deposito [0, None, None] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL08 2025-11-14 06:11 pre rgt0927 c29 gt3r F n= 192 val= 173 nuv=  0 | A 11165 C  6932 cic 10634 m | estavel [173, -7.84, 10.23] | deposito [0, None, None] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL06 2025-11-29 17:28 pre rgt1163 c29 gt1l F n=1389 val= 446 nuv=  0 | A  6270 C  1309 cic  5909 m | estavel [442, -7.22, 11.52] | deposito [4, 0.16, 2.54] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL06 2025-11-29 17:28 pre rgt1163 c29 gt1r f n=1388 val= 267 nuv=  1 | A  6340 C  1379 cic  5991 m | estavel [266, -6.3, 7.9] | deposito [1, -6.87, None] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL06 2025-11-29 17:28 pre rgt1163 c29 gt2l F n=1388 val= 111 nuv=  0 | A  9435 C  4484 cic  9084 m | estavel [111, 1.33, 4.11] | deposito [0, None, None] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL06 2025-11-29 17:28 pre rgt1163 c29 gt2r f n=1388 val= 135 nuv=  0 | A  9500 C  4547 cic  9159 m | estavel [135, 1.13, 3.51] | deposito [0, None, None] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL06 2025-11-29 17:28 pre rgt1163 c29 gt3l F n= 478 val= 154 nuv=  0 | A 12690 C  7675 cic 12494 m | estavel [154, -0.11, 8.33] | deposito [0, None, None] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL06 2025-11-29 17:28 pre rgt1163 c29 gt3r f n= 446 val=  69 nuv=  0 | A 12828 C  7738 cic 12685 m | estavel [69, -2.71, 4.9] | deposito [0, None, None] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL08 2025-11-29 17:28 pre rgt1163 c29 gt1l F n=  71 val=  44 nuv=  0 | A  7717 C  1621 cic  7733 m | estavel [44, -2.78, 6.06] | deposito [0, None, None] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL08 2025-11-29 17:28 pre rgt1163 c29 gt1r f n=  96 val=  93 nuv=  0 | A  6340 C  1395 cic  5995 m | estavel [93, -9.5, 11.59] | deposito [0, None, None] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL08 2025-11-29 17:28 pre rgt1163 c29 gt2l F n= 175 val= 141 nuv=  1 | A 10180 C  4490 cic 10298 m | estavel [141, 0.07, 8.39] | deposito [0, None, None] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL08 2025-11-29 17:28 pre rgt1163 c29 gt2r f n=  69 val=  51 nuv=  0 | A 10307 C  4572 cic 10420 m | estavel [51, -2.17, 5.4] | deposito [0, None, None] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL08 2025-11-29 17:28 pre rgt1163 c29 gt3l F n=  30 val=  12 nuv=  0 | A 14851 C  8775 cic 14889 m | estavel [12, -9.57, 10.22] | deposito [0, None, None] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL08 2025-11-29 17:28 pre rgt1163 c29 gt3r f n=  31 val=  31 nuv=  0 | A 12836 C  7738 cic 12697 m | estavel [31, -2.72, 5.58] | deposito [0, None, None] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL06 2025-12-28 16:04 pre rgt0218 c30 gt1l F n=1248 val=   0 nuv=  0 | A 11119 C 16095 cic 10763 m | estavel [0, None, None] | deposito [0, None, None] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL06 2025-12-28 16:04 pre rgt0218 c30 gt1r f n=1293 val=   0 nuv=  0 | A 11025 C 16020 cic 10665 m | estavel [0, None, None] | deposito [0, None, None] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL06 2025-12-28 16:04 pre rgt0218 c30 gt2l F n=1388 val= 366 nuv=  0 | A  7984 C 12945 cic  7637 m | estavel [366, -0.81, 7.87] | deposito [0, None, None] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL06 2025-12-28 16:04 pre rgt0218 c30 gt2r f n=1388 val= 323 nuv=  0 | A  7879 C 12860 cic  7532 m | estavel [323, -1.34, 7.0] | deposito [0, None, None] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL06 2025-12-28 16:04 pre rgt0218 c30 gt3l F n=1388 val= 900 nuv= 15 | A  4826 C  9790 cic  4478 m | estavel [900, -0.16, 8.48] | deposito [0, None, None] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL06 2025-12-28 16:04 pre rgt0218 c30 gt3r f n=1389 val= 673 nuv=  0 | A  4727 C  9701 cic  4378 m | estavel [673, -0.81, 6.39] | deposito [0, None, None] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL08 2025-12-28 16:04 pre rgt0218 c30 gt1l F n= 113 val=   0 nuv=  0 | A 11295 C 16723 cic 10872 m | estavel [0, None, None] | deposito [0, None, None] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL08 2025-12-28 16:04 pre rgt0218 c30 gt1r f n= 111 val=   0 nuv=  0 | A 11230 C 16971 cic 10799 m | estavel [0, None, None] | deposito [0, None, None] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL08 2025-12-28 16:04 pre rgt0218 c30 gt2l F n= 101 val=  85 nuv=  0 | A  9166 C 15245 cic  8611 m | estavel [85, -4.1, 9.45] | deposito [0, None, None] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL08 2025-12-28 16:04 pre rgt0218 c30 gt2r f n= 105 val=  88 nuv=  0 | A  8075 C 13906 cic  7633 m | estavel [88, -1.67, 8.98] | deposito [0, None, None] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL08 2025-12-28 16:04 pre rgt0218 c30 gt3l F n= 100 val= 100 nuv=  0 | A  5479 C 11555 cic  4933 m | estavel [100, -2.83, 8.01] | deposito [0, None, None] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL08 2025-12-28 16:04 pre rgt0218 c30 gt3r f n= 137 val= 119 nuv=  0 | A  5801 C 10216 cic  5219 m | estavel [119, -1.54, 7.43] | deposito [0, None, None] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL06 2026-02-13 01:51 pre rgt0927 c30 gt1l F n= 799 val=  19 nuv=  0 | A  9739 C  5553 cic  9201 m | estavel [19, -8.49, 2.84] | deposito [0, None, None] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL06 2026-02-13 01:51 pre rgt0927 c30 gt1r f n= 800 val=   5 nuv=  0 | A  9649 C  5464 cic  9111 m | estavel [5, -54.32, 72.16] | deposito [0, None, None] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL06 2026-02-13 01:51 pre rgt0927 c30 gt2l F n= 844 val= 103 nuv=  0 | A  6557 C  2393 cic  6015 m | estavel [103, -5.27, 6.91] | deposito [0, None, None] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL06 2026-02-13 01:51 pre rgt0927 c30 gt2r f n= 843 val=  52 nuv=  1 | A  6467 C  2305 cic  5925 m | estavel [52, -3.68, 4.29] | deposito [0, None, None] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL06 2026-02-13 01:51 pre rgt0927 c30 gt3l F n= 897 val= 267 nuv=  0 | A  3377 C   894 cic  2841 m | estavel [267, -9.02, 7.61] | deposito [0, None, None] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL06 2026-02-13 01:51 pre rgt0927 c30 gt3r f n= 898 val= 132 nuv=  0 | A  3287 C   978 cic  2753 m | estavel [132, -13.76, 8.23] | deposito [0, None, None] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL08 2026-02-13 01:51 pre rgt0927 c30 gt1l F n=  13 val=  11 nuv=  0 | A  9841 C  6317 cic  9498 m | estavel [11, -12.33, 4.91] | deposito [0, None, None] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL08 2026-02-13 01:51 pre rgt0927 c30 gt2l F n=  48 val=  37 nuv=  0 | A  6564 C  3097 cic  6035 m | estavel [37, -6.36, 8.29] | deposito [0, None, None] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL08 2026-02-13 01:51 pre rgt0927 c30 gt2r f n=  20 val=  14 nuv=  0 | A 13325 C 16226 cic 12234 m | estavel [14, -10.84, 6.87] | deposito [0, None, None] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL08 2026-02-13 01:51 pre rgt0927 c30 gt3l F n=  85 val=  71 nuv=  0 | A  3384 C  3396 cic  2842 m | estavel [71, -10.62, 8.45] | deposito [0, None, None] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL08 2026-02-13 01:51 pre rgt0927 c30 gt3r f n=  43 val=  29 nuv=  0 | A  3467 C  5575 cic  2761 m | estavel [29, -12.95, 7.86] | deposito [0, None, None] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL06 2026-05-14 21:30 pre rgt0927 c31 gt1l F n=1389 val= 235 nuv=  0 | A  9658 C  5462 cic  9123 m | estavel [235, -6.05, 12.9] | deposito [0, None, None] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL06 2026-05-14 21:30 pre rgt0927 c31 gt1r f n=1388 val= 126 nuv=  0 | A  9568 C  5372 cic  9033 m | estavel [126, -3.55, 8.59] | deposito [0, None, None] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL06 2026-05-14 21:30 pre rgt0927 c31 gt2l F n=1387 val= 316 nuv=  0 | A  6487 C  2284 cic  5953 m | estavel [316, -2.91, 12.51] | deposito [0, None, None] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL06 2026-05-14 21:30 pre rgt0927 c31 gt2r f n=1387 val= 190 nuv=  1 | A  6396 C  2192 cic  5862 m | estavel [190, -2.87, 10.21] | deposito [0, None, None] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL06 2026-05-14 21:30 pre rgt0927 c31 gt3l F n=1388 val= 647 nuv=  4 | A  3315 C   901 cic  2787 m | estavel [621, -5.28, 15.51] | deposito [22, -5.06, 1.23] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL06 2026-05-14 21:30 pre rgt0927 c31 gt3r f n=1388 val= 387 nuv=  0 | A  3226 C   989 cic  2699 m | estavel [374, -5.34, 13.54] | deposito [13, -11.69, 1.12] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL08 2026-05-14 21:30 pre rgt0927 c31 gt1l F n=  74 val=  63 nuv=  0 | A 11147 C 11382 cic 10223 m | estavel [63, -6.54, 14.94] | deposito [0, None, None] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL08 2026-05-14 21:30 pre rgt0927 c31 gt1r f n=  19 val=  16 nuv=  0 | A 10895 C  5432 cic 10931 m | estavel [16, -2.2, 3.69] | deposito [0, None, None] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL08 2026-05-14 21:30 pre rgt0927 c31 gt2l F n=  75 val=  42 nuv=  0 | A 11242 C  5285 cic 11191 m | estavel [42, -8.72, 7.94] | deposito [0, None, None] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL08 2026-05-14 21:30 pre rgt0927 c31 gt2r f n= 110 val=  87 nuv=  1 | A  6459 C  5447 cic  5861 m | estavel [87, -6.48, 14.96] | deposito [0, None, None] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL08 2026-05-14 21:30 pre rgt0927 c31 gt3l F n=  74 val=  56 nuv=  0 | A  4980 C   901 cic  4989 m | estavel [43, -5.72, 5.73] | deposito [11, -6.93, 2.38] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL08 2026-05-14 21:30 pre rgt0927 c31 gt3r f n=  14 val=  12 nuv=  0 | A  5076 C  1102 cic  5067 m | estavel [11, -6.65, 5.45] | deposito [1, -14.8, None] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL06 2026-05-30 08:47 pre rgt1163 c31 gt1l F n=   7 val=   6 nuv=  0 | A  9518 C  5723 cic  9274 m | estavel [6, 0.57, 0.35] | deposito [0, None, None] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL06 2026-05-30 08:47 pre rgt1163 c31 gt1r f n=   7 val=   0 nuv=  0 | A  9548 C  5696 cic  9308 m | estavel [0, None, None] | deposito [0, None, None] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL06 2026-06-28 07:23 pre rgt0218 c32 gt1l F n=   2 val=   1 nuv=  0 | A  4017 C  8636 cic  2944 m | estavel [1, -29.25, None] | deposito [0, None, None] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]
+ATL06 2026-06-28 07:23 pre rgt0218 c32 gt1r f n=   2 val=   0 nuv=  0 | A  4033 C  8591 cic  2955 m | estavel [0, None, None] | deposito [0, None, None] | cicatriz<=500 [0, None, None] | C<=500 [0, None, None]

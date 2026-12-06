@@ -1,0 +1,129 @@
+{
+ "granulo": "MYD021KM.A2026237.2230.061.2026238211021.hdf",
+ "hora_varredura_fonte": "2026-08-25 22:34:17",
+ "zenite_sensor_fonte_graus": 39.4,
+ "azimute_sensor_fonte_graus": -78.4,
+ "pixel_fonte_linha_coluna": [
+  1733,
+  1107
+ ],
+ "h_fonte_km": 12.24,
+ "deslocamento_paralaxe_fonte_km": 5.9,
+ "tb_fonte_media": 230.1,
+ "tb_fonte_min": 222.8,
+ "tb_entorno_media": 246.08,
+ "textura_10km_K": 6.94,
+ "tb_sem_paralaxe_fonte_media": 224.95,
+ "tb_sem_paralaxe_fonte_min": 221.28,
+ "tb_sem_paralaxe_entorno_media": 245.52,
+ "tb_A": 231.89,
+ "tb_anfiteatro": 228.36,
+ "tb_cume_LL": 229.53,
+ "btd39_fonte_media": 8.83,
+ "btd39_fonte_min": 7.15,
+ "btd39_entorno_media": 7.38,
+ "btd_split_fonte_media": 0.24,
+ "btd_split_fonte_min": 0.02,
+ "btd_split_entorno_media": 0.73,
+ "btd85_11_fonte_media": 1.85,
+ "btd85_11_fonte_min": 1.21,
+ "btd85_11_entorno_media": 0.98,
+ "vapor_menos_janela_fonte_media": -4.93,
+ "vapor_menos_janela_fonte_min": -10.04,
+ "vapor_menos_janela_entorno_media": -15.05,
+ "co2_menos_janela_fonte_media": -2.96,
+ "co2_menos_janela_fonte_min": -4.78,
+ "co2_menos_janela_entorno_media": -6.59,
+ "nucleo_frio_25km": {
+  "tb": 220.91,
+  "lat": 28.32,
+  "lon": 85.46,
+  "dist_fonte_km": 7.4,
+  "rumo_da_fonte_graus": 307.0
+ },
+ "fase_ir_fonte": {
+  "gelo": 1.0
+ },
+ "utls_indicada_frac_fonte": 0.0,
+ "nublado_myd35_frac_fonte": 1.0,
+ "cloud_top_height_1km_fonte": 12946.823,
+ "cloud_top_temperature_1km_fonte": 223.319,
+ "cloud_top_pressure_1km_fonte": 189.649,
+ "cloud_emissivity_1km_fonte": 0.916,
+ "fase_ir_entorno": {
+  "limpo": 0.04,
+  "agua": 0.006,
+  "gelo": 0.617,
+  "indeterminada": 0.337
+ },
+ "utls_indicada_frac_entorno": 0.0,
+ "nublado_myd35_frac_entorno": 0.746,
+ "cloud_top_height_1km_entorno": 12582.922,
+ "cloud_top_temperature_1km_entorno": 226.547,
+ "cloud_top_pressure_1km_entorno": 202.009,
+ "cloud_emissivity_1km_entorno": 0.724,
+ "geoestacionarios_interp": {
+  "Himawari": {
+   "tb_fonte_media": 227.82,
+   "tb_fonte_min": 223.23,
+   "tb_entorno_media": 237.73,
+   "textura_10km_K": 4.64,
+   "h_fonte_km": 12.49,
+   "amostras_vizinhas": [
+    "22:32:33",
+    "22:42:33"
+   ]
+  },
+  "GK-2A": {
+   "tb_fonte_media": 230.26,
+   "tb_fonte_min": 225.41,
+   "tb_entorno_media": 243.2,
+   "textura_10km_K": 5.7,
+   "h_fonte_km": 12.22,
+   "amostras_vizinhas": [
+    "22:22:46",
+    "22:32:46",
+    "22:42:46"
+   ]
+  },
+  "FY-2H": {
+   "tb_fonte_media": 239.94,
+   "tb_fonte_min": 234.33,
+   "tb_entorno_media": 246.19,
+   "textura_10km_K": 5.31,
+   "h_fonte_km": 11.07,
+   "amostras_vizinhas": [
+    "22:36:33"
+   ]
+  },
+  "GHI": {
+   "tb_fonte_media": 254.18,
+   "tb_fonte_min": 250.74,
+   "tb_entorno_media": 249.28,
+   "textura_10km_K": 3.91,
+   "h_fonte_km": 9.03,
+   "amostras_vizinhas": [
+    "22:23:29",
+    "22:24:29",
+    "22:26:29",
+    "22:27:29",
+    "22:31:29",
+    "22:32:29",
+    "22:33:29",
+    "22:34:29",
+    "22:36:29",
+    "22:37:29",
+    "22:38:29",
+    "22:39:29",
+    "22:41:29",
+    "22:42:29"
+   ]
+  }
+ },
+ "tb_fonte_media_2km": 229.42,
+ "tb_fonte_min_2km": 223.1,
+ "textura_10km_K_2km": 6.64,
+ "tb_fonte_media_4km": 229.6,
+ "tb_fonte_min_4km": 223.47,
+ "textura_10km_K_4km": 6.49
+}

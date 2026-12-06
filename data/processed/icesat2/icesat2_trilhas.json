@@ -1,0 +1,4325 @@
+{
+ "fonte": "NSIDC ATL06/ATL08 v007; GLO-30 (EGM2008); mascaras S2 de cicatriz_e_lago.py",
+ "nota": "dh = h_ICESat-2 (ortometrica, EGM2008 do ATL06) - GLO-30; medianas sem os segmentos > 100 m acima do GLO-30",
+ "passagens_atl06": [
+  {
+   "granulo": "ATL06_20250601020906_11632706_007_01.h5",
+   "data": "2025-06-01 02:09",
+   "rgt": 1163,
+   "ciclo": 27,
+   "pos_evento": false,
+   "feixes_na_caixa": 2,
+   "feixe_mais_perto_de_A": {
+    "feixe": "gt1l",
+    "dist_min_A_km": 12.6,
+    "lat": 28.301,
+    "lon": 85.399
+   },
+   "todos_sem_pontos": [
+    {
+     "feixe": "gt1l",
+     "dist_min_A_km": 12.6,
+     "lat": 28.301,
+     "lon": 85.399
+    },
+    {
+     "feixe": "gt1r",
+     "dist_min_A_km": 12.7,
+     "lat": 28.302,
+     "lon": 85.398
+    },
+    {
+     "feixe": "gt2l",
+     "dist_min_A_km": 15.8,
+     "lat": 28.306,
+     "lon": 85.367
+    },
+    {
+     "feixe": "gt2r",
+     "dist_min_A_km": 15.9,
+     "lat": 28.307,
+     "lon": 85.366
+    },
+    {
+     "feixe": "gt3l",
+     "dist_min_A_km": 18.9,
+     "lat": 28.308,
+     "lon": 85.335
+    },
+    {
+     "feixe": "gt3r",
+     "dist_min_A_km": 19.0,
+     "lat": 28.308,
+     "lon": 85.334
+    }
+   ]
+  },
+  {
+   "granulo": "ATL06_20250630004505_02182806_007_01.h5",
+   "data": "2025-06-30 00:45",
+   "rgt": 218,
+   "ciclo": 28,
+   "pos_evento": false,
+   "feixes_na_caixa": 6,
+   "feixe_mais_perto_de_A": {
+    "feixe": "gt3r",
+    "dist_min_A_km": 5.2,
+    "lat": 28.268,
+    "lon": 85.573
+   },
+   "todos_sem_pontos": [
+    {
+     "feixe": "gt1l",
+     "dist_min_A_km": 11.7,
+     "lat": 28.248,
+     "lon": 85.636
+    },
+    {
+     "feixe": "gt1r",
+     "dist_min_A_km": 11.7,
+     "lat": 28.249,
+     "lon": 85.635
+    },
+    {
+     "feixe": "gt2l",
+     "dist_min_A_km": 8.2,
+     "lat": 28.302,
+     "lon": 85.61
+    },
+    {
+     "feixe": "gt2r",
+     "dist_min_A_km": 8.1,
+     "lat": 28.302,
+     "lon": 85.609
+    },
+    {
+     "feixe": "gt3l",
+     "dist_min_A_km": 5.3,
+     "lat": 28.268,
+     "lon": 85.574
+    },
+    {
+     "feixe": "gt3r",
+     "dist_min_A_km": 5.2,
+     "lat": 28.268,
+     "lon": 85.573
+    }
+   ]
+  },
+  {
+   "granulo": "ATL06_20250815103140_09272802_007_01.h5",
+   "data": "2025-08-15 10:31",
+   "rgt": 927,
+   "ciclo": 28,
+   "pos_evento": false,
+   "feixes_na_caixa": 6,
+   "feixe_mais_perto_de_A": {
+    "feixe": "gt3l",
+    "dist_min_A_km": 4.5,
+    "lat": 28.261,
+    "lon": 85.496
+   },
+   "todos_sem_pontos": [
+    {
+     "feixe": "gt1l",
+     "dist_min_A_km": 10.9,
+     "lat": 28.33,
+     "lon": 85.424
+    },
+    {
+     "feixe": "gt1r",
+     "dist_min_A_km": 10.9,
+     "lat": 28.33,
+     "lon": 85.425
+    },
+    {
+     "feixe": "gt2l",
+     "dist_min_A_km": 8.3,
+     "lat": 28.333,
+     "lon": 85.456
+    },
+    {
+     "feixe": "gt2r",
+     "dist_min_A_km": 8.2,
+     "lat": 28.333,
+     "lon": 85.457
+    },
+    {
+     "feixe": "gt3l",
+     "dist_min_A_km": 4.5,
+     "lat": 28.261,
+     "lon": 85.496
+    },
+    {
+     "feixe": "gt3r",
+     "dist_min_A_km": 4.5,
+     "lat": 28.262,
+     "lon": 85.497
+    }
+   ]
+  },
+  {
+   "granulo": "ATL06_20250830214825_11632806_007_01.h5",
+   "data": "2025-08-30 21:48",
+   "rgt": 1163,
+   "ciclo": 28,
+   "pos_evento": false,
+   "feixes_na_caixa": 0,
+   "feixe_mais_perto_de_A": {
+    "feixe": "gt2l",
+    "dist_min_A_km": 25.7,
+    "lat": 28.478,
+    "lon": 85.37
+   },
+   "todos_sem_pontos": [
+    {
+     "feixe": "gt1l",
+     "dist_min_A_km": 33.9,
+     "lat": 28.581,
+     "lon": 85.413
+    },
+    {
+     "feixe": "gt1r",
+     "dist_min_A_km": 33.9,
+     "lat": 28.581,
+     "lon": 85.412
+    },
+    {
+     "feixe": "gt2l",
+     "dist_min_A_km": 25.7,
+     "lat": 28.478,
+     "lon": 85.37
+    },
+    {
+     "feixe": "gt2r",
+     "dist_min_A_km": 25.8,
+     "lat": 28.478,
+     "lon": 85.369
+    },
+    {
+     "feixe": "gt3l",
+     "dist_min_A_km": 31.3,
+     "lat": 28.523,
+     "lon": 85.342
+    },
+    {
+     "feixe": "gt3r",
+     "dist_min_A_km": 31.4,
+     "lat": 28.523,
+     "lon": 85.342
+    }
+   ]
+  },
+  {
+   "granulo": "ATL06_20250913090731_13692802_007_01.h5",
+   "data": "2025-09-13 09:07",
+   "rgt": 1369,
+   "ciclo": 28,
+   "pos_evento": false,
+   "feixes_na_caixa": 0,
+   "feixe_mais_perto_de_A": {
+    "feixe": "gt1l",
+    "dist_min_A_km": 15.7,
+    "lat": 28.306,
+    "lon": 85.686
+   },
+   "todos_sem_pontos": [
+    {
+     "feixe": "gt1l",
+     "dist_min_A_km": 15.7,
+     "lat": 28.306,
+     "lon": 85.686
+    },
+    {
+     "feixe": "gt1r",
+     "dist_min_A_km": 15.8,
+     "lat": 28.307,
+     "lon": 85.687
+    },
+    {
+     "feixe": "gt2l",
+     "dist_min_A_km": 19.0,
+     "lat": 28.285,
+     "lon": 85.721
+    },
+    {
+     "feixe": "gt2r",
+     "dist_min_A_km": 19.1,
+     "lat": 28.285,
+     "lon": 85.722
+    },
+    {
+     "feixe": "gt3l",
+     "dist_min_A_km": 22.1,
+     "lat": 28.312,
+     "lon": 85.751
+    },
+    {
+     "feixe": "gt3r",
+     "dist_min_A_km": 22.1,
+     "lat": 28.312,
+     "lon": 85.752
+    }
+   ]
+  },
+  {
+   "granulo": "ATL06_20250928202402_02182906_007_01.h5",
+   "data": "2025-09-28 20:24",
+   "rgt": 218,
+   "ciclo": 29,
+   "pos_evento": false,
+   "feixes_na_caixa": 2,
+   "feixe_mais_perto_de_A": {
+    "feixe": "gt3l",
+    "dist_min_A_km": 12.7,
+    "lat": 28.281,
+    "lon": 85.656
+   },
+   "todos_sem_pontos": [
+    {
+     "feixe": "gt1l",
+     "dist_min_A_km": 19.0,
+     "lat": 28.276,
+     "lon": 85.72
+    },
+    {
+     "feixe": "gt1r",
+     "dist_min_A_km": 18.9,
+     "lat": 28.276,
+     "lon": 85.719
+    },
+    {
+     "feixe": "gt2l",
+     "dist_min_A_km": 15.9,
+     "lat": 28.277,
+     "lon": 85.688
+    },
+    {
+     "feixe": "gt2r",
+     "dist_min_A_km": 15.8,
+     "lat": 28.277,
+     "lon": 85.687
+    },
+    {
+     "feixe": "gt3l",
+     "dist_min_A_km": 12.7,
+     "lat": 28.281,
+     "lon": 85.656
+    },
+    {
+     "feixe": "gt3r",
+     "dist_min_A_km": 12.7,
+     "lat": 28.282,
+     "lon": 85.656
+    }
+   ]
+  },
+  {
+   "granulo": "ATL06_20251114061126_09272902_007_01.h5",
+   "data": "2025-11-14 06:11",
+   "rgt": 927,
+   "ciclo": 29,
+   "pos_evento": false,
+   "feixes_na_caixa": 2,
+   "feixe_mais_perto_de_A": {
+    "feixe": "gt3r",
+    "dist_min_A_km": 11.2,
+    "lat": 28.282,
+    "lon": 85.414
+   },
+   "todos_sem_pontos": [
+    {
+     "feixe": "gt1l",
+     "dist_min_A_km": 17.6,
+     "lat": 28.274,
+     "lon": 85.349
+    },
+    {
+     "feixe": "gt1r",
+     "dist_min_A_km": 17.5,
+     "lat": 28.274,
+     "lon": 85.35
+    },
+    {
+     "feixe": "gt2l",
+     "dist_min_A_km": 14.4,
+     "lat": 28.278,
+     "lon": 85.381
+    },
+    {
+     "feixe": "gt2r",
+     "dist_min_A_km": 14.3,
+     "lat": 28.278,
+     "lon": 85.382
+    },
+    {
+     "feixe": "gt3l",
+     "dist_min_A_km": 11.3,
+     "lat": 28.282,
+     "lon": 85.413
+    },
+    {
+     "feixe": "gt3r",
+     "dist_min_A_km": 11.2,
+     "lat": 28.282,
+     "lon": 85.414
+    }
+   ]
+  },
+  {
+   "granulo": "ATL06_20251129172803_11632906_007_01.h5",
+   "data": "2025-11-29 17:28",
+   "rgt": 1163,
+   "ciclo": 29,
+   "pos_evento": false,
+   "feixes_na_caixa": 6,
+   "feixe_mais_perto_de_A": {
+    "feixe": "gt1l",
+    "dist_min_A_km": 6.3,
+    "lat": 28.296,
+    "lon": 85.463
+   },
+   "todos_sem_pontos": [
+    {
+     "feixe": "gt1l",
+     "dist_min_A_km": 6.3,
+     "lat": 28.296,
+     "lon": 85.463
+    },
+    {
+     "feixe": "gt1r",
+     "dist_min_A_km": 6.3,
+     "lat": 28.298,
+     "lon": 85.463
+    },
+    {
+     "feixe": "gt2l",
+     "dist_min_A_km": 9.4,
+     "lat": 28.299,
+     "lon": 85.431
+    },
+    {
+     "feixe": "gt2r",
+     "dist_min_A_km": 9.5,
+     "lat": 28.3,
+     "lon": 85.431
+    },
+    {
+     "feixe": "gt3l",
+     "dist_min_A_km": 12.6,
+     "lat": 28.301,
+     "lon": 85.399
+    },
+    {
+     "feixe": "gt3r",
+     "dist_min_A_km": 12.7,
+     "lat": 28.302,
+     "lon": 85.398
+    }
+   ]
+  },
+  {
+   "granulo": "ATL06_20251228160429_02183006_007_01.h5",
+   "data": "2025-12-28 16:04",
+   "rgt": 218,
+   "ciclo": 30,
+   "pos_evento": false,
+   "feixes_na_caixa": 6,
+   "feixe_mais_perto_de_A": {
+    "feixe": "gt3r",
+    "dist_min_A_km": 4.7,
+    "lat": 28.288,
+    "lon": 85.575
+   },
+   "todos_sem_pontos": [
+    {
+     "feixe": "gt1l",
+     "dist_min_A_km": 11.1,
+     "lat": 28.28,
+     "lon": 85.639
+    },
+    {
+     "feixe": "gt1r",
+     "dist_min_A_km": 11.0,
+     "lat": 28.279,
+     "lon": 85.638
+    },
+    {
+     "feixe": "gt2l",
+     "dist_min_A_km": 8.0,
+     "lat": 28.285,
+     "lon": 85.608
+    },
+    {
+     "feixe": "gt2r",
+     "dist_min_A_km": 7.9,
+     "lat": 28.285,
+     "lon": 85.607
+    },
+    {
+     "feixe": "gt3l",
+     "dist_min_A_km": 4.8,
+     "lat": 28.288,
+     "lon": 85.576
+    },
+    {
+     "feixe": "gt3r",
+     "dist_min_A_km": 4.7,
+     "lat": 28.288,
+     "lon": 85.575
+    }
+   ]
+  },
+  {
+   "granulo": "ATL06_20260213015106_09273002_007_01.h5",
+   "data": "2026-02-13 01:51",
+   "rgt": 927,
+   "ciclo": 30,
+   "pos_evento": false,
+   "feixes_na_caixa": 6,
+   "feixe_mais_perto_de_A": {
+    "feixe": "gt3r",
+    "dist_min_A_km": 3.3,
+    "lat": 28.289,
+    "lon": 85.494
+   },
+   "todos_sem_pontos": [
+    {
+     "feixe": "gt1l",
+     "dist_min_A_km": 9.7,
+     "lat": 28.285,
+     "lon": 85.428
+    },
+    {
+     "feixe": "gt1r",
+     "dist_min_A_km": 9.6,
+     "lat": 28.285,
+     "lon": 85.429
+    },
+    {
+     "feixe": "gt2l",
+     "dist_min_A_km": 6.6,
+     "lat": 28.286,
+     "lon": 85.46
+    },
+    {
+     "feixe": "gt2r",
+     "dist_min_A_km": 6.5,
+     "lat": 28.286,
+     "lon": 85.461
+    },
+    {
+     "feixe": "gt3l",
+     "dist_min_A_km": 3.4,
+     "lat": 28.289,
+     "lon": 85.493
+    },
+    {
+     "feixe": "gt3r",
+     "dist_min_A_km": 3.3,
+     "lat": 28.289,
+     "lon": 85.494
+    }
+   ]
+  },
+  {
+   "granulo": "ATL06_20260228130810_11633006_007_01.h5",
+   "data": "2026-02-28 13:08",
+   "rgt": 1163,
+   "ciclo": 30,
+   "pos_evento": false,
+   "feixes_na_caixa": 0,
+   "feixe_mais_perto_de_A": {
+    "feixe": "gt1l",
+    "dist_min_A_km": 14.8,
+    "lat": 28.34,
+    "lon": 85.386
+   },
+   "todos_sem_pontos": [
+    {
+     "feixe": "gt1l",
+     "dist_min_A_km": 14.8,
+     "lat": 28.34,
+     "lon": 85.386
+    },
+    {
+     "feixe": "gt1r",
+     "dist_min_A_km": 14.9,
+     "lat": 28.34,
+     "lon": 85.386
+    },
+    {
+     "feixe": "gt2l",
+     "dist_min_A_km": 23.4,
+     "lat": 28.448,
+     "lon": 85.366
+    },
+    {
+     "feixe": "gt2r",
+     "dist_min_A_km": 23.5,
+     "lat": 28.448,
+     "lon": 85.365
+    },
+    {
+     "feixe": "gt3l",
+     "dist_min_A_km": 20.7,
+     "lat": 28.332,
+     "lon": 85.321
+    },
+    {
+     "feixe": "gt3r",
+     "dist_min_A_km": 20.8,
+     "lat": 28.332,
+     "lon": 85.32
+    }
+   ]
+  },
+  {
+   "granulo": "ATL06_20260314002708_13693002_007_01.h5",
+   "data": "2026-03-14 00:27",
+   "rgt": 1369,
+   "ciclo": 30,
+   "pos_evento": false,
+   "feixes_na_caixa": 0,
+   "feixe_mais_perto_de_A": {
+    "feixe": "gt1l",
+    "dist_min_A_km": 15.6,
+    "lat": 28.307,
+    "lon": 85.686
+   },
+   "todos_sem_pontos": [
+    {
+     "feixe": "gt1l",
+     "dist_min_A_km": 15.6,
+     "lat": 28.307,
+     "lon": 85.686
+    },
+    {
+     "feixe": "gt1r",
+     "dist_min_A_km": 15.7,
+     "lat": 28.306,
+     "lon": 85.687
+    },
+    {
+     "feixe": "gt2l",
+     "dist_min_A_km": 18.8,
+     "lat": 28.31,
+     "lon": 85.718
+    },
+    {
+     "feixe": "gt2r",
+     "dist_min_A_km": 18.9,
+     "lat": 28.31,
+     "lon": 85.719
+    },
+    {
+     "feixe": "gt3l",
+     "dist_min_A_km": 22.0,
+     "lat": 28.311,
+     "lon": 85.75
+    },
+    {
+     "feixe": "gt3r",
+     "dist_min_A_km": 22.0,
+     "lat": 28.312,
+     "lon": 85.751
+    }
+   ]
+  },
+  {
+   "granulo": "ATL06_20260329114408_02183106_007_01.h5",
+   "data": "2026-03-29 11:44",
+   "rgt": 218,
+   "ciclo": 31,
+   "pos_evento": false,
+   "feixes_na_caixa": 0,
+   "feixe_mais_perto_de_A": {
+    "feixe": "gt3r",
+    "dist_min_A_km": 15.8,
+    "lat": 28.277,
+    "lon": 85.687
+   },
+   "todos_sem_pontos": [
+    {
+     "feixe": "gt1l",
+     "dist_min_A_km": 22.2,
+     "lat": 28.273,
+     "lon": 85.752
+    },
+    {
+     "feixe": "gt1r",
+     "dist_min_A_km": 22.1,
+     "lat": 28.274,
+     "lon": 85.751
+    },
+    {
+     "feixe": "gt2l",
+     "dist_min_A_km": 19.0,
+     "lat": 28.275,
+     "lon": 85.72
+    },
+    {
+     "feixe": "gt2r",
+     "dist_min_A_km": 19.0,
+     "lat": 28.276,
+     "lon": 85.72
+    },
+    {
+     "feixe": "gt3l",
+     "dist_min_A_km": 15.9,
+     "lat": 28.275,
+     "lon": 85.688
+    },
+    {
+     "feixe": "gt3r",
+     "dist_min_A_km": 15.8,
+     "lat": 28.277,
+     "lon": 85.687
+    }
+   ]
+  },
+  {
+   "granulo": "ATL06_20260514213059_09273102_007_01.h5",
+   "data": "2026-05-14 21:30",
+   "rgt": 927,
+   "ciclo": 31,
+   "pos_evento": false,
+   "feixes_na_caixa": 6,
+   "feixe_mais_perto_de_A": {
+    "feixe": "gt3r",
+    "dist_min_A_km": 3.2,
+    "lat": 28.29,
+    "lon": 85.494
+   },
+   "todos_sem_pontos": [
+    {
+     "feixe": "gt1l",
+     "dist_min_A_km": 9.7,
+     "lat": 28.283,
+     "lon": 85.429
+    },
+    {
+     "feixe": "gt1r",
+     "dist_min_A_km": 9.6,
+     "lat": 28.284,
+     "lon": 85.43
+    },
+    {
+     "feixe": "gt2l",
+     "dist_min_A_km": 6.5,
+     "lat": 28.286,
+     "lon": 85.461
+    },
+    {
+     "feixe": "gt2r",
+     "dist_min_A_km": 6.4,
+     "lat": 28.286,
+     "lon": 85.462
+    },
+    {
+     "feixe": "gt3l",
+     "dist_min_A_km": 3.3,
+     "lat": 28.289,
+     "lon": 85.493
+    },
+    {
+     "feixe": "gt3r",
+     "dist_min_A_km": 3.2,
+     "lat": 28.29,
+     "lon": 85.494
+    }
+   ]
+  },
+  {
+   "granulo": "ATL06_20260530084758_11633106_007_01.h5",
+   "data": "2026-05-30 08:47",
+   "rgt": 1163,
+   "ciclo": 31,
+   "pos_evento": false,
+   "feixes_na_caixa": 2,
+   "feixe_mais_perto_de_A": {
+    "feixe": "gt1l",
+    "dist_min_A_km": 9.5,
+    "lat": 28.375,
+    "lon": 85.503
+   },
+   "todos_sem_pontos": [
+    {
+     "feixe": "gt1l",
+     "dist_min_A_km": 9.5,
+     "lat": 28.375,
+     "lon": 85.503
+    },
+    {
+     "feixe": "gt1r",
+     "dist_min_A_km": 9.5,
+     "lat": 28.375,
+     "lon": 85.502
+    },
+    {
+     "feixe": "gt2l",
+     "dist_min_A_km": 16.8,
+     "lat": 28.437,
+     "lon": 85.478
+    },
+    {
+     "feixe": "gt2r",
+     "dist_min_A_km": 16.8,
+     "lat": 28.437,
+     "lon": 85.477
+    },
+    {
+     "feixe": "gt3l",
+     "dist_min_A_km": 38.6,
+     "lat": 28.637,
+     "lon": 85.468
+    },
+    {
+     "feixe": "gt3r",
+     "dist_min_A_km": 38.6,
+     "lat": 28.637,
+     "lon": 85.467
+    }
+   ]
+  },
+  {
+   "granulo": "ATL06_20260612200708_13693102_007_01.h5",
+   "data": "2026-06-12 20:07",
+   "rgt": 1369,
+   "ciclo": 31,
+   "pos_evento": false,
+   "feixes_na_caixa": 0,
+   "feixe_mais_perto_de_A": {
+    "feixe": "gt1l",
+    "dist_min_A_km": 15.7,
+    "lat": 28.306,
+    "lon": 85.686
+   },
+   "todos_sem_pontos": [
+    {
+     "feixe": "gt1l",
+     "dist_min_A_km": 15.7,
+     "lat": 28.306,
+     "lon": 85.686
+    },
+    {
+     "feixe": "gt1r",
+     "dist_min_A_km": 15.8,
+     "lat": 28.306,
+     "lon": 85.687
+    },
+    {
+     "feixe": "gt2l",
+     "dist_min_A_km": 18.9,
+     "lat": 28.308,
+     "lon": 85.718
+    },
+    {
+     "feixe": "gt2r",
+     "dist_min_A_km": 18.9,
+     "lat": 28.309,
+     "lon": 85.719
+    },
+    {
+     "feixe": "gt3l",
+     "dist_min_A_km": 22.0,
+     "lat": 28.311,
+     "lon": 85.75
+    },
+    {
+     "feixe": "gt3r",
+     "dist_min_A_km": 22.1,
+     "lat": 28.311,
+     "lon": 85.751
+    }
+   ]
+  },
+  {
+   "granulo": "ATL06_20260628072354_02183206_007_01.h5",
+   "data": "2026-06-28 07:23",
+   "rgt": 218,
+   "ciclo": 32,
+   "pos_evento": false,
+   "feixes_na_caixa": 2,
+   "feixe_mais_perto_de_A": {
+    "feixe": "gt1l",
+    "dist_min_A_km": 4.0,
+    "lat": 28.257,
+    "lon": 85.516
+   },
+   "todos_sem_pontos": [
+    {
+     "feixe": "gt1l",
+     "dist_min_A_km": 4.0,
+     "lat": 28.257,
+     "lon": 85.516
+    },
+    {
+     "feixe": "gt1r",
+     "dist_min_A_km": 4.0,
+     "lat": 28.257,
+     "lon": 85.515
+    },
+    {
+     "feixe": "gt2l",
+     "dist_min_A_km": 31.3,
+     "lat": 28.574,
+     "lon": 85.518
+    },
+    {
+     "feixe": "gt2r",
+     "dist_min_A_km": 31.3,
+     "lat": 28.574,
+     "lon": 85.517
+    },
+    {
+     "feixe": "gt3l",
+     "dist_min_A_km": 30.8,
+     "lat": 28.029,
+     "lon": 85.426
+    },
+    {
+     "feixe": "gt3r",
+     "dist_min_A_km": 30.8,
+     "lat": 28.029,
+     "lon": 85.425
+    }
+   ]
+  },
+  {
+   "granulo": "ATL06_20260715183507_04853202_007_01.h5",
+   "data": "2026-07-15 18:35",
+   "rgt": 485,
+   "ciclo": 32,
+   "pos_evento": false,
+   "feixes_na_caixa": 0,
+   "feixe_mais_perto_de_A": {
+    "feixe": "gt1r",
+    "dist_min_A_km": 25.8,
+    "lat": 28.166,
+    "lon": 85.306
+   },
+   "todos_sem_pontos": [
+    {
+     "feixe": "gt1l",
+     "dist_min_A_km": 25.9,
+     "lat": 28.166,
+     "lon": 85.305
+    },
+    {
+     "feixe": "gt1r",
+     "dist_min_A_km": 25.8,
+     "lat": 28.166,
+     "lon": 85.306
+    },
+    {
+     "feixe": "gt2l",
+     "dist_min_A_km": 26.6,
+     "lat": 28.117,
+     "lon": 85.342
+    },
+    {
+     "feixe": "gt2r",
+     "dist_min_A_km": 26.5,
+     "lat": 28.117,
+     "lon": 85.343
+    },
+    {
+     "feixe": "gt3l",
+     "dist_min_A_km": 28.7,
+     "lat": 28.07,
+     "lon": 85.378
+    },
+    {
+     "feixe": "gt3r",
+     "dist_min_A_km": 28.6,
+     "lat": 28.07,
+     "lon": 85.379
+    }
+   ]
+  },
+  {
+   "granulo": "ATL06_20260813171106_09273202_007_01.h5",
+   "data": "2026-08-13 17:11",
+   "rgt": 927,
+   "ciclo": 32,
+   "pos_evento": false,
+   "feixes_na_caixa": 0,
+   "feixe_mais_perto_de_A": {
+    "feixe": "gt1l",
+    "dist_min_A_km": 40.7,
+    "lat": 27.928,
+    "lon": 85.468
+   },
+   "todos_sem_pontos": [
+    {
+     "feixe": "gt1l",
+     "dist_min_A_km": 40.7,
+     "lat": 27.928,
+     "lon": 85.468
+    },
+    {
+     "feixe": "gt1r",
+     "dist_min_A_km": 40.7,
+     "lat": 27.929,
+     "lon": 85.469
+    },
+    {
+     "feixe": "gt2l",
+     "dist_min_A_km": 748.0,
+     "lat": 35.001,
+     "lon": 84.7
+    },
+    {
+     "feixe": "gt2r",
+     "dist_min_A_km": 748.0,
+     "lat": 35.001,
+     "lon": 84.701
+    },
+    {
+     "feixe": "gt3l",
+     "dist_min_A_km": 42.0,
+     "lat": 28.665,
+     "lon": 85.452
+    },
+    {
+     "feixe": "gt3r",
+     "dist_min_A_km": 42.0,
+     "lat": 28.665,
+     "lon": 85.453
+    }
+   ]
+  },
+  {
+   "granulo": "ATL06_20260829042753_11633206_007_01.h5",
+   "data": "2026-08-29 04:27",
+   "rgt": 1163,
+   "ciclo": 32,
+   "pos_evento": true,
+   "feixes_na_caixa": 0,
+   "feixe_mais_perto_de_A": {
+    "feixe": "gt1l",
+    "dist_min_A_km": 28.5,
+    "lat": 28.417,
+    "lon": 85.274
+   },
+   "todos_sem_pontos": [
+    {
+     "feixe": "gt1l",
+     "dist_min_A_km": 28.5,
+     "lat": 28.417,
+     "lon": 85.274
+    },
+    {
+     "feixe": "gt1r",
+     "dist_min_A_km": 28.5,
+     "lat": 28.417,
+     "lon": 85.273
+    },
+    {
+     "feixe": "gt2l",
+     "dist_min_A_km": 30.2,
+     "lat": 28.387,
+     "lon": 85.239
+    },
+    {
+     "feixe": "gt2r",
+     "dist_min_A_km": 30.2,
+     "lat": 28.387,
+     "lon": 85.238
+    },
+    {
+     "feixe": "gt3l",
+     "dist_min_A_km": 32.4,
+     "lat": 28.338,
+     "lon": 85.201
+    },
+    {
+     "feixe": "gt3r",
+     "dist_min_A_km": 32.5,
+     "lat": 28.338,
+     "lon": 85.2
+    }
+   ]
+  },
+  {
+   "granulo": "ATL06_20260911154702_13693202_007_01.h5",
+   "data": "2026-09-11 15:47",
+   "rgt": 1369,
+   "ciclo": 32,
+   "pos_evento": true,
+   "feixes_na_caixa": 0,
+   "feixe_mais_perto_de_A": {
+    "feixe": "gt1l",
+    "dist_min_A_km": 15.7,
+    "lat": 28.305,
+    "lon": 85.686
+   },
+   "todos_sem_pontos": [
+    {
+     "feixe": "gt1l",
+     "dist_min_A_km": 15.7,
+     "lat": 28.305,
+     "lon": 85.686
+    },
+    {
+     "feixe": "gt1r",
+     "dist_min_A_km": 15.8,
+     "lat": 28.305,
+     "lon": 85.687
+    },
+    {
+     "feixe": "gt2l",
+     "dist_min_A_km": 18.9,
+     "lat": 28.309,
+     "lon": 85.718
+    },
+    {
+     "feixe": "gt2r",
+     "dist_min_A_km": 19.0,
+     "lat": 28.309,
+     "lon": 85.719
+    },
+    {
+     "feixe": "gt3l",
+     "dist_min_A_km": 22.0,
+     "lat": 28.31,
+     "lon": 85.751
+    },
+    {
+     "feixe": "gt3r",
+     "dist_min_A_km": 22.1,
+     "lat": 28.31,
+     "lon": 85.752
+    }
+   ]
+  }
+ ],
+ "feixes": [
+  {
+   "produto": "ATL06",
+   "granulo": "ATL06_20250601020906_11632706_007_01.h5",
+   "data": "2025-06-01 02:09",
+   "rgt": 1163,
+   "ciclo": 27,
+   "pos_evento": false,
+   "feixe": "gt1l",
+   "forte": false,
+   "n_caixa": 478,
+   "n_validos": 21,
+   "n_nuvem_acima_100m": 0,
+   "n_sem_altura": 457,
+   "dist_min_A_m": 12624,
+   "dist_min_C_m": 7618,
+   "dist_min_cicatriz_m": 12398,
+   "lon_media": 85.4048,
+   "estavel_n_med_dh_nmad": [
+    21,
+    0.47,
+    5.01
+   ],
+   "deposito_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL06",
+   "granulo": "ATL06_20250601020906_11632706_007_01.h5",
+   "data": "2025-06-01 02:09",
+   "rgt": 1163,
+   "ciclo": 27,
+   "pos_evento": false,
+   "feixe": "gt1r",
+   "forte": true,
+   "n_caixa": 432,
+   "n_validos": 31,
+   "n_nuvem_acima_100m": 0,
+   "n_sem_altura": 401,
+   "dist_min_A_m": 12809,
+   "dist_min_C_m": 7708,
+   "dist_min_cicatriz_m": 12659,
+   "lon_media": 85.4044,
+   "estavel_n_med_dh_nmad": [
+    31,
+    1.59,
+    4.27
+   ],
+   "deposito_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL08",
+   "granulo": "ATL08_20250601020906_11632706_007_01.h5",
+   "data": "2025-06-01 02:09",
+   "rgt": 1163,
+   "ciclo": 27,
+   "pos_evento": false,
+   "feixe": "gt1l",
+   "forte": false,
+   "n_caixa": 5,
+   "n_validos": 5,
+   "n_nuvem_acima_100m": 0,
+   "n_sem_altura": 0,
+   "dist_min_A_m": 13898,
+   "dist_min_C_m": 7978,
+   "dist_min_cicatriz_m": 13989,
+   "lon_media": 85.4052,
+   "estavel_n_med_dh_nmad": [
+    5,
+    9.4,
+    24.28
+   ],
+   "deposito_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL08",
+   "granulo": "ATL08_20250601020906_11632706_007_01.h5",
+   "data": "2025-06-01 02:09",
+   "rgt": 1163,
+   "ciclo": 27,
+   "pos_evento": false,
+   "feixe": "gt1r",
+   "forte": true,
+   "n_caixa": 44,
+   "n_validos": 32,
+   "n_nuvem_acima_100m": 0,
+   "n_sem_altura": 12,
+   "dist_min_A_m": 12811,
+   "dist_min_C_m": 7710,
+   "dist_min_cicatriz_m": 12662,
+   "lon_media": 85.4039,
+   "estavel_n_med_dh_nmad": [
+    32,
+    0.43,
+    4.03
+   ],
+   "deposito_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL06",
+   "granulo": "ATL06_20250630004505_02182806_007_01.h5",
+   "data": "2025-06-30 00:45",
+   "rgt": 218,
+   "ciclo": 28,
+   "pos_evento": false,
+   "feixe": "gt1l",
+   "forte": false,
+   "n_caixa": 8,
+   "n_validos": 0,
+   "n_nuvem_acima_100m": 0,
+   "n_sem_altura": 8,
+   "dist_min_A_m": 11750,
+   "dist_min_C_m": 17675,
+   "dist_min_cicatriz_m": 11261,
+   "lon_media": 85.6304,
+   "estavel_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "deposito_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL06",
+   "granulo": "ATL06_20250630004505_02182806_007_01.h5",
+   "data": "2025-06-30 00:45",
+   "rgt": 218,
+   "ciclo": 28,
+   "pos_evento": false,
+   "feixe": "gt1r",
+   "forte": true,
+   "n_caixa": 8,
+   "n_validos": 0,
+   "n_nuvem_acima_100m": 0,
+   "n_sem_altura": 8,
+   "dist_min_A_m": 11665,
+   "dist_min_C_m": 17594,
+   "dist_min_cicatriz_m": 11175,
+   "lon_media": 85.6295,
+   "estavel_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "deposito_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL06",
+   "granulo": "ATL06_20250630004505_02182806_007_01.h5",
+   "data": "2025-06-30 00:45",
+   "rgt": 218,
+   "ciclo": 28,
+   "pos_evento": false,
+   "feixe": "gt2l",
+   "forte": false,
+   "n_caixa": 42,
+   "n_validos": 2,
+   "n_nuvem_acima_100m": 1,
+   "n_sem_altura": 39,
+   "dist_min_A_m": 8187,
+   "dist_min_C_m": 12999,
+   "dist_min_cicatriz_m": 7858,
+   "lon_media": 85.6129,
+   "estavel_n_med_dh_nmad": [
+    2,
+    -129.82,
+    null
+   ],
+   "deposito_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL06",
+   "granulo": "ATL06_20250630004505_02182806_007_01.h5",
+   "data": "2025-06-30 00:45",
+   "rgt": 218,
+   "ciclo": 28,
+   "pos_evento": false,
+   "feixe": "gt2r",
+   "forte": true,
+   "n_caixa": 42,
+   "n_validos": 0,
+   "n_nuvem_acima_100m": 0,
+   "n_sem_altura": 42,
+   "dist_min_A_m": 8099,
+   "dist_min_C_m": 12910,
+   "dist_min_cicatriz_m": 7769,
+   "lon_media": 85.6119,
+   "estavel_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "deposito_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL06",
+   "granulo": "ATL06_20250630004505_02182806_007_01.h5",
+   "data": "2025-06-30 00:45",
+   "rgt": 218,
+   "ciclo": 28,
+   "pos_evento": false,
+   "feixe": "gt3l",
+   "forte": false,
+   "n_caixa": 16,
+   "n_validos": 0,
+   "n_nuvem_acima_100m": 0,
+   "n_sem_altura": 16,
+   "dist_min_A_m": 5307,
+   "dist_min_C_m": 10931,
+   "dist_min_cicatriz_m": 4790,
+   "lon_media": 85.5762,
+   "estavel_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "deposito_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL06",
+   "granulo": "ATL06_20250630004505_02182806_007_01.h5",
+   "data": "2025-06-30 00:45",
+   "rgt": 218,
+   "ciclo": 28,
+   "pos_evento": false,
+   "feixe": "gt3r",
+   "forte": true,
+   "n_caixa": 16,
+   "n_validos": 0,
+   "n_nuvem_acima_100m": 0,
+   "n_sem_altura": 16,
+   "dist_min_A_m": 5225,
+   "dist_min_C_m": 10850,
+   "dist_min_cicatriz_m": 4705,
+   "lon_media": 85.5753,
+   "estavel_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "deposito_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL06",
+   "granulo": "ATL06_20250815103140_09272802_007_01.h5",
+   "data": "2025-08-15 10:31",
+   "rgt": 927,
+   "ciclo": 28,
+   "pos_evento": false,
+   "feixe": "gt1l",
+   "forte": false,
+   "n_caixa": 22,
+   "n_validos": 2,
+   "n_nuvem_acima_100m": 0,
+   "n_sem_altura": 20,
+   "dist_min_A_m": 10934,
+   "dist_min_C_m": 5488,
+   "dist_min_cicatriz_m": 10965,
+   "lon_media": 85.4291,
+   "estavel_n_med_dh_nmad": [
+    2,
+    -13.36,
+    null
+   ],
+   "deposito_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL06",
+   "granulo": "ATL06_20250815103140_09272802_007_01.h5",
+   "data": "2025-08-15 10:31",
+   "rgt": 927,
+   "ciclo": 28,
+   "pos_evento": false,
+   "feixe": "gt1r",
+   "forte": true,
+   "n_caixa": 22,
+   "n_validos": 3,
+   "n_nuvem_acima_100m": 0,
+   "n_sem_altura": 19,
+   "dist_min_A_m": 10858,
+   "dist_min_C_m": 5403,
+   "dist_min_cicatriz_m": 10894,
+   "lon_media": 85.43,
+   "estavel_n_med_dh_nmad": [
+    3,
+    -36.85,
+    1.03
+   ],
+   "deposito_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL06",
+   "granulo": "ATL06_20250815103140_09272802_007_01.h5",
+   "data": "2025-08-15 10:31",
+   "rgt": 927,
+   "ciclo": 28,
+   "pos_evento": false,
+   "feixe": "gt2l",
+   "forte": false,
+   "n_caixa": 216,
+   "n_validos": 8,
+   "n_nuvem_acima_100m": 0,
+   "n_sem_altura": 208,
+   "dist_min_A_m": 8269,
+   "dist_min_C_m": 2379,
+   "dist_min_cicatriz_m": 8346,
+   "lon_media": 85.4548,
+   "estavel_n_med_dh_nmad": [
+    8,
+    -6.15,
+    7.94
+   ],
+   "deposito_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL06",
+   "granulo": "ATL06_20250815103140_09272802_007_01.h5",
+   "data": "2025-08-15 10:31",
+   "rgt": 927,
+   "ciclo": 28,
+   "pos_evento": false,
+   "feixe": "gt2r",
+   "forte": true,
+   "n_caixa": 216,
+   "n_validos": 8,
+   "n_nuvem_acima_100m": 0,
+   "n_sem_altura": 208,
+   "dist_min_A_m": 8199,
+   "dist_min_C_m": 2293,
+   "dist_min_cicatriz_m": 8273,
+   "lon_media": 85.4557,
+   "estavel_n_med_dh_nmad": [
+    8,
+    -2.0,
+    2.38
+   ],
+   "deposito_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL06",
+   "granulo": "ATL06_20250815103140_09272802_007_01.h5",
+   "data": "2025-08-15 10:31",
+   "rgt": 927,
+   "ciclo": 28,
+   "pos_evento": false,
+   "feixe": "gt3l",
+   "forte": false,
+   "n_caixa": 77,
+   "n_validos": 1,
+   "n_nuvem_acima_100m": 0,
+   "n_sem_altura": 76,
+   "dist_min_A_m": 4523,
+   "dist_min_C_m": 4292,
+   "dist_min_cicatriz_m": 3500,
+   "lon_media": 85.4905,
+   "estavel_n_med_dh_nmad": [
+    1,
+    -60.52,
+    null
+   ],
+   "deposito_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL06",
+   "granulo": "ATL06_20250815103140_09272802_007_01.h5",
+   "data": "2025-08-15 10:31",
+   "rgt": 927,
+   "ciclo": 28,
+   "pos_evento": false,
+   "feixe": "gt3r",
+   "forte": true,
+   "n_caixa": 76,
+   "n_validos": 4,
+   "n_nuvem_acima_100m": 3,
+   "n_sem_altura": 69,
+   "dist_min_A_m": 4458,
+   "dist_min_C_m": 4312,
+   "dist_min_cicatriz_m": 3429,
+   "lon_media": 85.4915,
+   "estavel_n_med_dh_nmad": [
+    4,
+    -9.15,
+    3.2
+   ],
+   "deposito_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL08",
+   "granulo": "ATL08_20250815103140_09272802_007_01.h5",
+   "data": "2025-08-15 10:31",
+   "rgt": 927,
+   "ciclo": 28,
+   "pos_evento": false,
+   "feixe": "gt2r",
+   "forte": true,
+   "n_caixa": 3,
+   "n_validos": 0,
+   "n_nuvem_acima_100m": 0,
+   "n_sem_altura": 3,
+   "dist_min_A_m": 13949,
+   "dist_min_C_m": 8282,
+   "dist_min_cicatriz_m": 13834,
+   "lon_media": 85.45,
+   "estavel_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "deposito_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL06",
+   "granulo": "ATL06_20250928202402_02182906_007_01.h5",
+   "data": "2025-09-28 20:24",
+   "rgt": 218,
+   "ciclo": 29,
+   "pos_evento": false,
+   "feixe": "gt3l",
+   "forte": false,
+   "n_caixa": 205,
+   "n_validos": 0,
+   "n_nuvem_acima_100m": 0,
+   "n_sem_altura": 205,
+   "dist_min_A_m": 14299,
+   "dist_min_C_m": 20348,
+   "dist_min_cicatriz_m": 13757,
+   "lon_media": 85.6459,
+   "estavel_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "deposito_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL06",
+   "granulo": "ATL06_20250928202402_02182906_007_01.h5",
+   "data": "2025-09-28 20:24",
+   "rgt": 218,
+   "ciclo": 29,
+   "pos_evento": false,
+   "feixe": "gt3r",
+   "forte": true,
+   "n_caixa": 249,
+   "n_validos": 0,
+   "n_nuvem_acima_100m": 0,
+   "n_sem_altura": 249,
+   "dist_min_A_m": 13833,
+   "dist_min_C_m": 19842,
+   "dist_min_cicatriz_m": 13310,
+   "lon_media": 85.6458,
+   "estavel_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "deposito_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL08",
+   "granulo": "ATL08_20250928202402_02182906_007_01.h5",
+   "data": "2025-09-28 20:24",
+   "rgt": 218,
+   "ciclo": 29,
+   "pos_evento": false,
+   "feixe": "gt3r",
+   "forte": true,
+   "n_caixa": 3,
+   "n_validos": 0,
+   "n_nuvem_acima_100m": 0,
+   "n_sem_altura": 3,
+   "dist_min_A_m": 13829,
+   "dist_min_C_m": 19837,
+   "dist_min_cicatriz_m": 13306,
+   "lon_media": 85.6499,
+   "estavel_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "deposito_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL06",
+   "granulo": "ATL06_20251114061126_09272902_007_01.h5",
+   "data": "2025-11-14 06:11",
+   "rgt": 927,
+   "ciclo": 29,
+   "pos_evento": false,
+   "feixe": "gt3l",
+   "forte": false,
+   "n_caixa": 1388,
+   "n_validos": 102,
+   "n_nuvem_acima_100m": 1,
+   "n_sem_altura": 1285,
+   "dist_min_A_m": 11255,
+   "dist_min_C_m": 7022,
+   "dist_min_cicatriz_m": 10724,
+   "lon_media": 85.4138,
+   "estavel_n_med_dh_nmad": [
+    102,
+    -3.24,
+    7.17
+   ],
+   "deposito_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL06",
+   "granulo": "ATL06_20251114061126_09272902_007_01.h5",
+   "data": "2025-11-14 06:11",
+   "rgt": 927,
+   "ciclo": 29,
+   "pos_evento": false,
+   "feixe": "gt3r",
+   "forte": true,
+   "n_caixa": 1388,
+   "n_validos": 211,
+   "n_nuvem_acima_100m": 0,
+   "n_sem_altura": 1177,
+   "dist_min_A_m": 11165,
+   "dist_min_C_m": 6932,
+   "dist_min_cicatriz_m": 10634,
+   "lon_media": 85.4147,
+   "estavel_n_med_dh_nmad": [
+    211,
+    -2.88,
+    6.57
+   ],
+   "deposito_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL08",
+   "granulo": "ATL08_20251114061126_09272902_007_01.h5",
+   "data": "2025-11-14 06:11",
+   "rgt": 927,
+   "ciclo": 29,
+   "pos_evento": false,
+   "feixe": "gt3l",
+   "forte": false,
+   "n_caixa": 34,
+   "n_validos": 31,
+   "n_nuvem_acima_100m": 0,
+   "n_sem_altura": 3,
+   "dist_min_A_m": 11332,
+   "dist_min_C_m": 7042,
+   "dist_min_cicatriz_m": 10959,
+   "lon_media": 85.4119,
+   "estavel_n_med_dh_nmad": [
+    31,
+    -6.89,
+    8.74
+   ],
+   "deposito_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL08",
+   "granulo": "ATL08_20251114061126_09272902_007_01.h5",
+   "data": "2025-11-14 06:11",
+   "rgt": 927,
+   "ciclo": 29,
+   "pos_evento": false,
+   "feixe": "gt3r",
+   "forte": true,
+   "n_caixa": 192,
+   "n_validos": 173,
+   "n_nuvem_acima_100m": 0,
+   "n_sem_altura": 19,
+   "dist_min_A_m": 11165,
+   "dist_min_C_m": 6932,
+   "dist_min_cicatriz_m": 10634,
+   "lon_media": 85.4134,
+   "estavel_n_med_dh_nmad": [
+    173,
+    -7.84,
+    10.23
+   ],
+   "deposito_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL06",
+   "granulo": "ATL06_20251129172803_11632906_007_01.h5",
+   "data": "2025-11-29 17:28",
+   "rgt": 1163,
+   "ciclo": 29,
+   "pos_evento": false,
+   "feixe": "gt1l",
+   "forte": true,
+   "n_caixa": 1389,
+   "n_validos": 446,
+   "n_nuvem_acima_100m": 0,
+   "n_sem_altura": 943,
+   "dist_min_A_m": 6270,
+   "dist_min_C_m": 1309,
+   "dist_min_cicatriz_m": 5909,
+   "lon_media": 85.4608,
+   "estavel_n_med_dh_nmad": [
+    442,
+    -7.22,
+    11.52
+   ],
+   "deposito_n_med_dh_nmad": [
+    4,
+    0.16,
+    2.54
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL06",
+   "granulo": "ATL06_20251129172803_11632906_007_01.h5",
+   "data": "2025-11-29 17:28",
+   "rgt": 1163,
+   "ciclo": 29,
+   "pos_evento": false,
+   "feixe": "gt1r",
+   "forte": false,
+   "n_caixa": 1388,
+   "n_validos": 267,
+   "n_nuvem_acima_100m": 1,
+   "n_sem_altura": 1120,
+   "dist_min_A_m": 6340,
+   "dist_min_C_m": 1379,
+   "dist_min_cicatriz_m": 5991,
+   "lon_media": 85.4598,
+   "estavel_n_med_dh_nmad": [
+    266,
+    -6.3,
+    7.9
+   ],
+   "deposito_n_med_dh_nmad": [
+    1,
+    -6.87,
+    null
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL06",
+   "granulo": "ATL06_20251129172803_11632906_007_01.h5",
+   "data": "2025-11-29 17:28",
+   "rgt": 1163,
+   "ciclo": 29,
+   "pos_evento": false,
+   "feixe": "gt2l",
+   "forte": true,
+   "n_caixa": 1388,
+   "n_validos": 111,
+   "n_nuvem_acima_100m": 0,
+   "n_sem_altura": 1277,
+   "dist_min_A_m": 9435,
+   "dist_min_C_m": 4484,
+   "dist_min_cicatriz_m": 9084,
+   "lon_media": 85.4283,
+   "estavel_n_med_dh_nmad": [
+    111,
+    1.33,
+    4.11
+   ],
+   "deposito_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL06",
+   "granulo": "ATL06_20251129172803_11632906_007_01.h5",
+   "data": "2025-11-29 17:28",
+   "rgt": 1163,
+   "ciclo": 29,
+   "pos_evento": false,
+   "feixe": "gt2r",
+   "forte": false,
+   "n_caixa": 1388,
+   "n_validos": 135,
+   "n_nuvem_acima_100m": 0,
+   "n_sem_altura": 1253,
+   "dist_min_A_m": 9500,
+   "dist_min_C_m": 4547,
+   "dist_min_cicatriz_m": 9159,
+   "lon_media": 85.4274,
+   "estavel_n_med_dh_nmad": [
+    135,
+    1.13,
+    3.51
+   ],
+   "deposito_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL06",
+   "granulo": "ATL06_20251129172803_11632906_007_01.h5",
+   "data": "2025-11-29 17:28",
+   "rgt": 1163,
+   "ciclo": 29,
+   "pos_evento": false,
+   "feixe": "gt3l",
+   "forte": true,
+   "n_caixa": 478,
+   "n_validos": 154,
+   "n_nuvem_acima_100m": 0,
+   "n_sem_altura": 324,
+   "dist_min_A_m": 12690,
+   "dist_min_C_m": 7675,
+   "dist_min_cicatriz_m": 12494,
+   "lon_media": 85.4047,
+   "estavel_n_med_dh_nmad": [
+    154,
+    -0.11,
+    8.33
+   ],
+   "deposito_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL06",
+   "granulo": "ATL06_20251129172803_11632906_007_01.h5",
+   "data": "2025-11-29 17:28",
+   "rgt": 1163,
+   "ciclo": 29,
+   "pos_evento": false,
+   "feixe": "gt3r",
+   "forte": false,
+   "n_caixa": 446,
+   "n_validos": 69,
+   "n_nuvem_acima_100m": 0,
+   "n_sem_altura": 377,
+   "dist_min_A_m": 12828,
+   "dist_min_C_m": 7738,
+   "dist_min_cicatriz_m": 12685,
+   "lon_media": 85.4041,
+   "estavel_n_med_dh_nmad": [
+    69,
+    -2.71,
+    4.9
+   ],
+   "deposito_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL08",
+   "granulo": "ATL08_20251129172803_11632906_007_01.h5",
+   "data": "2025-11-29 17:28",
+   "rgt": 1163,
+   "ciclo": 29,
+   "pos_evento": false,
+   "feixe": "gt1l",
+   "forte": true,
+   "n_caixa": 71,
+   "n_validos": 44,
+   "n_nuvem_acima_100m": 0,
+   "n_sem_altura": 27,
+   "dist_min_A_m": 7717,
+   "dist_min_C_m": 1621,
+   "dist_min_cicatriz_m": 7733,
+   "lon_media": 85.4688,
+   "estavel_n_med_dh_nmad": [
+    44,
+    -2.78,
+    6.06
+   ],
+   "deposito_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL08",
+   "granulo": "ATL08_20251129172803_11632906_007_01.h5",
+   "data": "2025-11-29 17:28",
+   "rgt": 1163,
+   "ciclo": 29,
+   "pos_evento": false,
+   "feixe": "gt1r",
+   "forte": false,
+   "n_caixa": 96,
+   "n_validos": 93,
+   "n_nuvem_acima_100m": 0,
+   "n_sem_altura": 3,
+   "dist_min_A_m": 6340,
+   "dist_min_C_m": 1395,
+   "dist_min_cicatriz_m": 5995,
+   "lon_media": 85.4578,
+   "estavel_n_med_dh_nmad": [
+    93,
+    -9.5,
+    11.59
+   ],
+   "deposito_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL08",
+   "granulo": "ATL08_20251129172803_11632906_007_01.h5",
+   "data": "2025-11-29 17:28",
+   "rgt": 1163,
+   "ciclo": 29,
+   "pos_evento": false,
+   "feixe": "gt2l",
+   "forte": true,
+   "n_caixa": 175,
+   "n_validos": 141,
+   "n_nuvem_acima_100m": 1,
+   "n_sem_altura": 33,
+   "dist_min_A_m": 10180,
+   "dist_min_C_m": 4490,
+   "dist_min_cicatriz_m": 10298,
+   "lon_media": 85.4275,
+   "estavel_n_med_dh_nmad": [
+    141,
+    0.07,
+    8.39
+   ],
+   "deposito_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL08",
+   "granulo": "ATL08_20251129172803_11632906_007_01.h5",
+   "data": "2025-11-29 17:28",
+   "rgt": 1163,
+   "ciclo": 29,
+   "pos_evento": false,
+   "feixe": "gt2r",
+   "forte": false,
+   "n_caixa": 69,
+   "n_validos": 51,
+   "n_nuvem_acima_100m": 0,
+   "n_sem_altura": 18,
+   "dist_min_A_m": 10307,
+   "dist_min_C_m": 4572,
+   "dist_min_cicatriz_m": 10420,
+   "lon_media": 85.4306,
+   "estavel_n_med_dh_nmad": [
+    51,
+    -2.17,
+    5.4
+   ],
+   "deposito_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL08",
+   "granulo": "ATL08_20251129172803_11632906_007_01.h5",
+   "data": "2025-11-29 17:28",
+   "rgt": 1163,
+   "ciclo": 29,
+   "pos_evento": false,
+   "feixe": "gt3l",
+   "forte": true,
+   "n_caixa": 30,
+   "n_validos": 12,
+   "n_nuvem_acima_100m": 0,
+   "n_sem_altura": 18,
+   "dist_min_A_m": 14851,
+   "dist_min_C_m": 8775,
+   "dist_min_cicatriz_m": 14889,
+   "lon_media": 85.4082,
+   "estavel_n_med_dh_nmad": [
+    12,
+    -9.57,
+    10.22
+   ],
+   "deposito_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL08",
+   "granulo": "ATL08_20251129172803_11632906_007_01.h5",
+   "data": "2025-11-29 17:28",
+   "rgt": 1163,
+   "ciclo": 29,
+   "pos_evento": false,
+   "feixe": "gt3r",
+   "forte": false,
+   "n_caixa": 31,
+   "n_validos": 31,
+   "n_nuvem_acima_100m": 0,
+   "n_sem_altura": 0,
+   "dist_min_A_m": 12836,
+   "dist_min_C_m": 7738,
+   "dist_min_cicatriz_m": 12697,
+   "lon_media": 85.403,
+   "estavel_n_med_dh_nmad": [
+    31,
+    -2.72,
+    5.58
+   ],
+   "deposito_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL06",
+   "granulo": "ATL06_20251228160429_02183006_007_01.h5",
+   "data": "2025-12-28 16:04",
+   "rgt": 218,
+   "ciclo": 30,
+   "pos_evento": false,
+   "feixe": "gt1l",
+   "forte": true,
+   "n_caixa": 1248,
+   "n_validos": 0,
+   "n_nuvem_acima_100m": 0,
+   "n_sem_altura": 1248,
+   "dist_min_A_m": 11119,
+   "dist_min_C_m": 16095,
+   "dist_min_cicatriz_m": 10763,
+   "lon_media": 85.6376,
+   "estavel_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "deposito_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL06",
+   "granulo": "ATL06_20251228160429_02183006_007_01.h5",
+   "data": "2025-12-28 16:04",
+   "rgt": 218,
+   "ciclo": 30,
+   "pos_evento": false,
+   "feixe": "gt1r",
+   "forte": false,
+   "n_caixa": 1293,
+   "n_validos": 0,
+   "n_nuvem_acima_100m": 0,
+   "n_sem_altura": 1293,
+   "dist_min_A_m": 11025,
+   "dist_min_C_m": 16020,
+   "dist_min_cicatriz_m": 10665,
+   "lon_media": 85.6372,
+   "estavel_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "deposito_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL06",
+   "granulo": "ATL06_20251228160429_02183006_007_01.h5",
+   "data": "2025-12-28 16:04",
+   "rgt": 218,
+   "ciclo": 30,
+   "pos_evento": false,
+   "feixe": "gt2l",
+   "forte": true,
+   "n_caixa": 1388,
+   "n_validos": 366,
+   "n_nuvem_acima_100m": 0,
+   "n_sem_altura": 1022,
+   "dist_min_A_m": 7984,
+   "dist_min_C_m": 12945,
+   "dist_min_cicatriz_m": 7637,
+   "lon_media": 85.6068,
+   "estavel_n_med_dh_nmad": [
+    366,
+    -0.81,
+    7.87
+   ],
+   "deposito_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL06",
+   "granulo": "ATL06_20251228160429_02183006_007_01.h5",
+   "data": "2025-12-28 16:04",
+   "rgt": 218,
+   "ciclo": 30,
+   "pos_evento": false,
+   "feixe": "gt2r",
+   "forte": false,
+   "n_caixa": 1388,
+   "n_validos": 323,
+   "n_nuvem_acima_100m": 0,
+   "n_sem_altura": 1065,
+   "dist_min_A_m": 7879,
+   "dist_min_C_m": 12860,
+   "dist_min_cicatriz_m": 7532,
+   "lon_media": 85.6058,
+   "estavel_n_med_dh_nmad": [
+    323,
+    -1.34,
+    7.0
+   ],
+   "deposito_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL06",
+   "granulo": "ATL06_20251228160429_02183006_007_01.h5",
+   "data": "2025-12-28 16:04",
+   "rgt": 218,
+   "ciclo": 30,
+   "pos_evento": false,
+   "feixe": "gt3l",
+   "forte": true,
+   "n_caixa": 1388,
+   "n_validos": 900,
+   "n_nuvem_acima_100m": 15,
+   "n_sem_altura": 473,
+   "dist_min_A_m": 4826,
+   "dist_min_C_m": 9790,
+   "dist_min_cicatriz_m": 4478,
+   "lon_media": 85.5744,
+   "estavel_n_med_dh_nmad": [
+    900,
+    -0.16,
+    8.48
+   ],
+   "deposito_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL06",
+   "granulo": "ATL06_20251228160429_02183006_007_01.h5",
+   "data": "2025-12-28 16:04",
+   "rgt": 218,
+   "ciclo": 30,
+   "pos_evento": false,
+   "feixe": "gt3r",
+   "forte": false,
+   "n_caixa": 1389,
+   "n_validos": 673,
+   "n_nuvem_acima_100m": 0,
+   "n_sem_altura": 716,
+   "dist_min_A_m": 4727,
+   "dist_min_C_m": 9701,
+   "dist_min_cicatriz_m": 4378,
+   "lon_media": 85.5735,
+   "estavel_n_med_dh_nmad": [
+    673,
+    -0.81,
+    6.39
+   ],
+   "deposito_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL08",
+   "granulo": "ATL08_20251228160429_02183006_007_01.h5",
+   "data": "2025-12-28 16:04",
+   "rgt": 218,
+   "ciclo": 30,
+   "pos_evento": false,
+   "feixe": "gt1l",
+   "forte": true,
+   "n_caixa": 113,
+   "n_validos": 0,
+   "n_nuvem_acima_100m": 0,
+   "n_sem_altura": 113,
+   "dist_min_A_m": 11295,
+   "dist_min_C_m": 16723,
+   "dist_min_cicatriz_m": 10872,
+   "lon_media": 85.6362,
+   "estavel_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "deposito_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL08",
+   "granulo": "ATL08_20251228160429_02183006_007_01.h5",
+   "data": "2025-12-28 16:04",
+   "rgt": 218,
+   "ciclo": 30,
+   "pos_evento": false,
+   "feixe": "gt1r",
+   "forte": false,
+   "n_caixa": 111,
+   "n_validos": 0,
+   "n_nuvem_acima_100m": 0,
+   "n_sem_altura": 111,
+   "dist_min_A_m": 11230,
+   "dist_min_C_m": 16971,
+   "dist_min_cicatriz_m": 10799,
+   "lon_media": 85.6308,
+   "estavel_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "deposito_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL08",
+   "granulo": "ATL08_20251228160429_02183006_007_01.h5",
+   "data": "2025-12-28 16:04",
+   "rgt": 218,
+   "ciclo": 30,
+   "pos_evento": false,
+   "feixe": "gt2l",
+   "forte": true,
+   "n_caixa": 101,
+   "n_validos": 85,
+   "n_nuvem_acima_100m": 0,
+   "n_sem_altura": 16,
+   "dist_min_A_m": 9166,
+   "dist_min_C_m": 15245,
+   "dist_min_cicatriz_m": 8611,
+   "lon_media": 85.5983,
+   "estavel_n_med_dh_nmad": [
+    85,
+    -4.1,
+    9.45
+   ],
+   "deposito_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL08",
+   "granulo": "ATL08_20251228160429_02183006_007_01.h5",
+   "data": "2025-12-28 16:04",
+   "rgt": 218,
+   "ciclo": 30,
+   "pos_evento": false,
+   "feixe": "gt2r",
+   "forte": false,
+   "n_caixa": 105,
+   "n_validos": 88,
+   "n_nuvem_acima_100m": 0,
+   "n_sem_altura": 17,
+   "dist_min_A_m": 8075,
+   "dist_min_C_m": 13906,
+   "dist_min_cicatriz_m": 7633,
+   "lon_media": 85.598,
+   "estavel_n_med_dh_nmad": [
+    88,
+    -1.67,
+    8.98
+   ],
+   "deposito_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL08",
+   "granulo": "ATL08_20251228160429_02183006_007_01.h5",
+   "data": "2025-12-28 16:04",
+   "rgt": 218,
+   "ciclo": 30,
+   "pos_evento": false,
+   "feixe": "gt3l",
+   "forte": true,
+   "n_caixa": 100,
+   "n_validos": 100,
+   "n_nuvem_acima_100m": 0,
+   "n_sem_altura": 0,
+   "dist_min_A_m": 5479,
+   "dist_min_C_m": 11555,
+   "dist_min_cicatriz_m": 4933,
+   "lon_media": 85.5683,
+   "estavel_n_med_dh_nmad": [
+    100,
+    -2.83,
+    8.01
+   ],
+   "deposito_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL08",
+   "granulo": "ATL08_20251228160429_02183006_007_01.h5",
+   "data": "2025-12-28 16:04",
+   "rgt": 218,
+   "ciclo": 30,
+   "pos_evento": false,
+   "feixe": "gt3r",
+   "forte": false,
+   "n_caixa": 137,
+   "n_validos": 119,
+   "n_nuvem_acima_100m": 0,
+   "n_sem_altura": 18,
+   "dist_min_A_m": 5801,
+   "dist_min_C_m": 10216,
+   "dist_min_cicatriz_m": 5219,
+   "lon_media": 85.5733,
+   "estavel_n_med_dh_nmad": [
+    119,
+    -1.54,
+    7.43
+   ],
+   "deposito_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL06",
+   "granulo": "ATL06_20260213015106_09273002_007_01.h5",
+   "data": "2026-02-13 01:51",
+   "rgt": 927,
+   "ciclo": 30,
+   "pos_evento": false,
+   "feixe": "gt1l",
+   "forte": true,
+   "n_caixa": 799,
+   "n_validos": 19,
+   "n_nuvem_acima_100m": 0,
+   "n_sem_altura": 780,
+   "dist_min_A_m": 9739,
+   "dist_min_C_m": 5553,
+   "dist_min_cicatriz_m": 9201,
+   "lon_media": 85.4334,
+   "estavel_n_med_dh_nmad": [
+    19,
+    -8.49,
+    2.84
+   ],
+   "deposito_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL06",
+   "granulo": "ATL06_20260213015106_09273002_007_01.h5",
+   "data": "2026-02-13 01:51",
+   "rgt": 927,
+   "ciclo": 30,
+   "pos_evento": false,
+   "feixe": "gt1r",
+   "forte": false,
+   "n_caixa": 800,
+   "n_validos": 5,
+   "n_nuvem_acima_100m": 0,
+   "n_sem_altura": 795,
+   "dist_min_A_m": 9649,
+   "dist_min_C_m": 5464,
+   "dist_min_cicatriz_m": 9111,
+   "lon_media": 85.4344,
+   "estavel_n_med_dh_nmad": [
+    5,
+    -54.32,
+    72.16
+   ],
+   "deposito_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL06",
+   "granulo": "ATL06_20260213015106_09273002_007_01.h5",
+   "data": "2026-02-13 01:51",
+   "rgt": 927,
+   "ciclo": 30,
+   "pos_evento": false,
+   "feixe": "gt2l",
+   "forte": true,
+   "n_caixa": 844,
+   "n_validos": 103,
+   "n_nuvem_acima_100m": 0,
+   "n_sem_altura": 741,
+   "dist_min_A_m": 6557,
+   "dist_min_C_m": 2393,
+   "dist_min_cicatriz_m": 6015,
+   "lon_media": 85.4654,
+   "estavel_n_med_dh_nmad": [
+    103,
+    -5.27,
+    6.91
+   ],
+   "deposito_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL06",
+   "granulo": "ATL06_20260213015106_09273002_007_01.h5",
+   "data": "2026-02-13 01:51",
+   "rgt": 927,
+   "ciclo": 30,
+   "pos_evento": false,
+   "feixe": "gt2r",
+   "forte": false,
+   "n_caixa": 843,
+   "n_validos": 52,
+   "n_nuvem_acima_100m": 1,
+   "n_sem_altura": 790,
+   "dist_min_A_m": 6467,
+   "dist_min_C_m": 2305,
+   "dist_min_cicatriz_m": 5925,
+   "lon_media": 85.4663,
+   "estavel_n_med_dh_nmad": [
+    52,
+    -3.68,
+    4.29
+   ],
+   "deposito_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL06",
+   "granulo": "ATL06_20260213015106_09273002_007_01.h5",
+   "data": "2026-02-13 01:51",
+   "rgt": 927,
+   "ciclo": 30,
+   "pos_evento": false,
+   "feixe": "gt3l",
+   "forte": true,
+   "n_caixa": 897,
+   "n_validos": 267,
+   "n_nuvem_acima_100m": 0,
+   "n_sem_altura": 630,
+   "dist_min_A_m": 3377,
+   "dist_min_C_m": 894,
+   "dist_min_cicatriz_m": 2841,
+   "lon_media": 85.4978,
+   "estavel_n_med_dh_nmad": [
+    267,
+    -9.02,
+    7.61
+   ],
+   "deposito_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL06",
+   "granulo": "ATL06_20260213015106_09273002_007_01.h5",
+   "data": "2026-02-13 01:51",
+   "rgt": 927,
+   "ciclo": 30,
+   "pos_evento": false,
+   "feixe": "gt3r",
+   "forte": false,
+   "n_caixa": 898,
+   "n_validos": 132,
+   "n_nuvem_acima_100m": 0,
+   "n_sem_altura": 766,
+   "dist_min_A_m": 3287,
+   "dist_min_C_m": 978,
+   "dist_min_cicatriz_m": 2753,
+   "lon_media": 85.4987,
+   "estavel_n_med_dh_nmad": [
+    132,
+    -13.76,
+    8.23
+   ],
+   "deposito_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL08",
+   "granulo": "ATL08_20260213015106_09273002_007_01.h5",
+   "data": "2026-02-13 01:51",
+   "rgt": 927,
+   "ciclo": 30,
+   "pos_evento": false,
+   "feixe": "gt1l",
+   "forte": true,
+   "n_caixa": 13,
+   "n_validos": 11,
+   "n_nuvem_acima_100m": 0,
+   "n_sem_altura": 2,
+   "dist_min_A_m": 9841,
+   "dist_min_C_m": 6317,
+   "dist_min_cicatriz_m": 9498,
+   "lon_media": 85.435,
+   "estavel_n_med_dh_nmad": [
+    11,
+    -12.33,
+    4.91
+   ],
+   "deposito_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL08",
+   "granulo": "ATL08_20260213015106_09273002_007_01.h5",
+   "data": "2026-02-13 01:51",
+   "rgt": 927,
+   "ciclo": 30,
+   "pos_evento": false,
+   "feixe": "gt2l",
+   "forte": true,
+   "n_caixa": 48,
+   "n_validos": 37,
+   "n_nuvem_acima_100m": 0,
+   "n_sem_altura": 11,
+   "dist_min_A_m": 6564,
+   "dist_min_C_m": 3097,
+   "dist_min_cicatriz_m": 6035,
+   "lon_media": 85.4701,
+   "estavel_n_med_dh_nmad": [
+    37,
+    -6.36,
+    8.29
+   ],
+   "deposito_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL08",
+   "granulo": "ATL08_20260213015106_09273002_007_01.h5",
+   "data": "2026-02-13 01:51",
+   "rgt": 927,
+   "ciclo": 30,
+   "pos_evento": false,
+   "feixe": "gt2r",
+   "forte": false,
+   "n_caixa": 20,
+   "n_validos": 14,
+   "n_nuvem_acima_100m": 0,
+   "n_sem_altura": 6,
+   "dist_min_A_m": 13325,
+   "dist_min_C_m": 16226,
+   "dist_min_cicatriz_m": 12234,
+   "lon_media": 85.4743,
+   "estavel_n_med_dh_nmad": [
+    14,
+    -10.84,
+    6.87
+   ],
+   "deposito_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL08",
+   "granulo": "ATL08_20260213015106_09273002_007_01.h5",
+   "data": "2026-02-13 01:51",
+   "rgt": 927,
+   "ciclo": 30,
+   "pos_evento": false,
+   "feixe": "gt3l",
+   "forte": true,
+   "n_caixa": 85,
+   "n_validos": 71,
+   "n_nuvem_acima_100m": 0,
+   "n_sem_altura": 14,
+   "dist_min_A_m": 3384,
+   "dist_min_C_m": 3396,
+   "dist_min_cicatriz_m": 2842,
+   "lon_media": 85.5014,
+   "estavel_n_med_dh_nmad": [
+    71,
+    -10.62,
+    8.45
+   ],
+   "deposito_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL08",
+   "granulo": "ATL08_20260213015106_09273002_007_01.h5",
+   "data": "2026-02-13 01:51",
+   "rgt": 927,
+   "ciclo": 30,
+   "pos_evento": false,
+   "feixe": "gt3r",
+   "forte": false,
+   "n_caixa": 43,
+   "n_validos": 29,
+   "n_nuvem_acima_100m": 0,
+   "n_sem_altura": 14,
+   "dist_min_A_m": 3467,
+   "dist_min_C_m": 5575,
+   "dist_min_cicatriz_m": 2761,
+   "lon_media": 85.5052,
+   "estavel_n_med_dh_nmad": [
+    29,
+    -12.95,
+    7.86
+   ],
+   "deposito_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL06",
+   "granulo": "ATL06_20260514213059_09273102_007_01.h5",
+   "data": "2026-05-14 21:30",
+   "rgt": 927,
+   "ciclo": 31,
+   "pos_evento": false,
+   "feixe": "gt1l",
+   "forte": true,
+   "n_caixa": 1389,
+   "n_validos": 235,
+   "n_nuvem_acima_100m": 0,
+   "n_sem_altura": 1154,
+   "dist_min_A_m": 9658,
+   "dist_min_C_m": 5462,
+   "dist_min_cicatriz_m": 9123,
+   "lon_media": 85.4299,
+   "estavel_n_med_dh_nmad": [
+    235,
+    -6.05,
+    12.9
+   ],
+   "deposito_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL06",
+   "granulo": "ATL06_20260514213059_09273102_007_01.h5",
+   "data": "2026-05-14 21:30",
+   "rgt": 927,
+   "ciclo": 31,
+   "pos_evento": false,
+   "feixe": "gt1r",
+   "forte": false,
+   "n_caixa": 1388,
+   "n_validos": 126,
+   "n_nuvem_acima_100m": 0,
+   "n_sem_altura": 1262,
+   "dist_min_A_m": 9568,
+   "dist_min_C_m": 5372,
+   "dist_min_cicatriz_m": 9033,
+   "lon_media": 85.4308,
+   "estavel_n_med_dh_nmad": [
+    126,
+    -3.55,
+    8.59
+   ],
+   "deposito_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL06",
+   "granulo": "ATL06_20260514213059_09273102_007_01.h5",
+   "data": "2026-05-14 21:30",
+   "rgt": 927,
+   "ciclo": 31,
+   "pos_evento": false,
+   "feixe": "gt2l",
+   "forte": true,
+   "n_caixa": 1387,
+   "n_validos": 316,
+   "n_nuvem_acima_100m": 0,
+   "n_sem_altura": 1071,
+   "dist_min_A_m": 6487,
+   "dist_min_C_m": 2284,
+   "dist_min_cicatriz_m": 5953,
+   "lon_media": 85.4624,
+   "estavel_n_med_dh_nmad": [
+    316,
+    -2.91,
+    12.51
+   ],
+   "deposito_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL06",
+   "granulo": "ATL06_20260514213059_09273102_007_01.h5",
+   "data": "2026-05-14 21:30",
+   "rgt": 927,
+   "ciclo": 31,
+   "pos_evento": false,
+   "feixe": "gt2r",
+   "forte": false,
+   "n_caixa": 1387,
+   "n_validos": 190,
+   "n_nuvem_acima_100m": 1,
+   "n_sem_altura": 1196,
+   "dist_min_A_m": 6396,
+   "dist_min_C_m": 2192,
+   "dist_min_cicatriz_m": 5862,
+   "lon_media": 85.4633,
+   "estavel_n_med_dh_nmad": [
+    190,
+    -2.87,
+    10.21
+   ],
+   "deposito_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL06",
+   "granulo": "ATL06_20260514213059_09273102_007_01.h5",
+   "data": "2026-05-14 21:30",
+   "rgt": 927,
+   "ciclo": 31,
+   "pos_evento": false,
+   "feixe": "gt3l",
+   "forte": true,
+   "n_caixa": 1388,
+   "n_validos": 647,
+   "n_nuvem_acima_100m": 4,
+   "n_sem_altura": 737,
+   "dist_min_A_m": 3315,
+   "dist_min_C_m": 901,
+   "dist_min_cicatriz_m": 2787,
+   "lon_media": 85.4949,
+   "estavel_n_med_dh_nmad": [
+    621,
+    -5.28,
+    15.51
+   ],
+   "deposito_n_med_dh_nmad": [
+    22,
+    -5.06,
+    1.23
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL06",
+   "granulo": "ATL06_20260514213059_09273102_007_01.h5",
+   "data": "2026-05-14 21:30",
+   "rgt": 927,
+   "ciclo": 31,
+   "pos_evento": false,
+   "feixe": "gt3r",
+   "forte": false,
+   "n_caixa": 1388,
+   "n_validos": 387,
+   "n_nuvem_acima_100m": 0,
+   "n_sem_altura": 1001,
+   "dist_min_A_m": 3226,
+   "dist_min_C_m": 989,
+   "dist_min_cicatriz_m": 2699,
+   "lon_media": 85.4958,
+   "estavel_n_med_dh_nmad": [
+    374,
+    -5.34,
+    13.54
+   ],
+   "deposito_n_med_dh_nmad": [
+    13,
+    -11.69,
+    1.12
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL08",
+   "granulo": "ATL08_20260514213059_09273102_007_01.h5",
+   "data": "2026-05-14 21:30",
+   "rgt": 927,
+   "ciclo": 31,
+   "pos_evento": false,
+   "feixe": "gt1l",
+   "forte": true,
+   "n_caixa": 74,
+   "n_validos": 63,
+   "n_nuvem_acima_100m": 0,
+   "n_sem_altura": 11,
+   "dist_min_A_m": 11147,
+   "dist_min_C_m": 11382,
+   "dist_min_cicatriz_m": 10223,
+   "lon_media": 85.4389,
+   "estavel_n_med_dh_nmad": [
+    63,
+    -6.54,
+    14.94
+   ],
+   "deposito_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL08",
+   "granulo": "ATL08_20260514213059_09273102_007_01.h5",
+   "data": "2026-05-14 21:30",
+   "rgt": 927,
+   "ciclo": 31,
+   "pos_evento": false,
+   "feixe": "gt1r",
+   "forte": false,
+   "n_caixa": 19,
+   "n_validos": 16,
+   "n_nuvem_acima_100m": 0,
+   "n_sem_altura": 3,
+   "dist_min_A_m": 10895,
+   "dist_min_C_m": 5432,
+   "dist_min_cicatriz_m": 10931,
+   "lon_media": 85.4214,
+   "estavel_n_med_dh_nmad": [
+    16,
+    -2.2,
+    3.69
+   ],
+   "deposito_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL08",
+   "granulo": "ATL08_20260514213059_09273102_007_01.h5",
+   "data": "2026-05-14 21:30",
+   "rgt": 927,
+   "ciclo": 31,
+   "pos_evento": false,
+   "feixe": "gt2l",
+   "forte": true,
+   "n_caixa": 75,
+   "n_validos": 42,
+   "n_nuvem_acima_100m": 0,
+   "n_sem_altura": 33,
+   "dist_min_A_m": 11242,
+   "dist_min_C_m": 5285,
+   "dist_min_cicatriz_m": 11191,
+   "lon_media": 85.4633,
+   "estavel_n_med_dh_nmad": [
+    42,
+    -8.72,
+    7.94
+   ],
+   "deposito_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL08",
+   "granulo": "ATL08_20260514213059_09273102_007_01.h5",
+   "data": "2026-05-14 21:30",
+   "rgt": 927,
+   "ciclo": 31,
+   "pos_evento": false,
+   "feixe": "gt2r",
+   "forte": false,
+   "n_caixa": 110,
+   "n_validos": 87,
+   "n_nuvem_acima_100m": 1,
+   "n_sem_altura": 22,
+   "dist_min_A_m": 6459,
+   "dist_min_C_m": 5447,
+   "dist_min_cicatriz_m": 5861,
+   "lon_media": 85.4669,
+   "estavel_n_med_dh_nmad": [
+    87,
+    -6.48,
+    14.96
+   ],
+   "deposito_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL08",
+   "granulo": "ATL08_20260514213059_09273102_007_01.h5",
+   "data": "2026-05-14 21:30",
+   "rgt": 927,
+   "ciclo": 31,
+   "pos_evento": false,
+   "feixe": "gt3l",
+   "forte": true,
+   "n_caixa": 74,
+   "n_validos": 56,
+   "n_nuvem_acima_100m": 0,
+   "n_sem_altura": 18,
+   "dist_min_A_m": 4980,
+   "dist_min_C_m": 901,
+   "dist_min_cicatriz_m": 4989,
+   "lon_media": 85.4853,
+   "estavel_n_med_dh_nmad": [
+    43,
+    -5.72,
+    5.73
+   ],
+   "deposito_n_med_dh_nmad": [
+    11,
+    -6.93,
+    2.38
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL08",
+   "granulo": "ATL08_20260514213059_09273102_007_01.h5",
+   "data": "2026-05-14 21:30",
+   "rgt": 927,
+   "ciclo": 31,
+   "pos_evento": false,
+   "feixe": "gt3r",
+   "forte": false,
+   "n_caixa": 14,
+   "n_validos": 12,
+   "n_nuvem_acima_100m": 0,
+   "n_sem_altura": 2,
+   "dist_min_A_m": 5076,
+   "dist_min_C_m": 1102,
+   "dist_min_cicatriz_m": 5067,
+   "lon_media": 85.4863,
+   "estavel_n_med_dh_nmad": [
+    11,
+    -6.65,
+    5.45
+   ],
+   "deposito_n_med_dh_nmad": [
+    1,
+    -14.8,
+    null
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL06",
+   "granulo": "ATL06_20260530084758_11633106_007_01.h5",
+   "data": "2026-05-30 08:47",
+   "rgt": 1163,
+   "ciclo": 31,
+   "pos_evento": false,
+   "feixe": "gt1l",
+   "forte": true,
+   "n_caixa": 7,
+   "n_validos": 6,
+   "n_nuvem_acima_100m": 0,
+   "n_sem_altura": 1,
+   "dist_min_A_m": 9518,
+   "dist_min_C_m": 5723,
+   "dist_min_cicatriz_m": 9274,
+   "lon_media": 85.5035,
+   "estavel_n_med_dh_nmad": [
+    6,
+    0.57,
+    0.35
+   ],
+   "deposito_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL06",
+   "granulo": "ATL06_20260530084758_11633106_007_01.h5",
+   "data": "2026-05-30 08:47",
+   "rgt": 1163,
+   "ciclo": 31,
+   "pos_evento": false,
+   "feixe": "gt1r",
+   "forte": false,
+   "n_caixa": 7,
+   "n_validos": 0,
+   "n_nuvem_acima_100m": 0,
+   "n_sem_altura": 7,
+   "dist_min_A_m": 9548,
+   "dist_min_C_m": 5696,
+   "dist_min_cicatriz_m": 9308,
+   "lon_media": 85.5026,
+   "estavel_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "deposito_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL06",
+   "granulo": "ATL06_20260628072354_02183206_007_01.h5",
+   "data": "2026-06-28 07:23",
+   "rgt": 218,
+   "ciclo": 32,
+   "pos_evento": false,
+   "feixe": "gt1l",
+   "forte": true,
+   "n_caixa": 2,
+   "n_validos": 1,
+   "n_nuvem_acima_100m": 0,
+   "n_sem_altura": 1,
+   "dist_min_A_m": 4017,
+   "dist_min_C_m": 8636,
+   "dist_min_cicatriz_m": 2944,
+   "lon_media": 85.5163,
+   "estavel_n_med_dh_nmad": [
+    1,
+    -29.25,
+    null
+   ],
+   "deposito_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "produto": "ATL06",
+   "granulo": "ATL06_20260628072354_02183206_007_01.h5",
+   "data": "2026-06-28 07:23",
+   "rgt": 218,
+   "ciclo": 32,
+   "pos_evento": false,
+   "feixe": "gt1r",
+   "forte": false,
+   "n_caixa": 2,
+   "n_validos": 0,
+   "n_nuvem_acima_100m": 0,
+   "n_sem_altura": 2,
+   "dist_min_A_m": 4033,
+   "dist_min_C_m": 8591,
+   "dist_min_cicatriz_m": 2955,
+   "lon_media": 85.5154,
+   "estavel_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "deposito_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "perda_neve_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_cicatriz_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ],
+   "ate_500m_C_n_med_dh_nmad": [
+    0,
+    null,
+    null
+   ]
+  }
+ ]
+}

@@ -1,8 +1,13 @@
 # -*- coding: utf-8 -*-
 """
-O colapso da bigorna sobre a fonte (25/08 21:30 a 26/08 02:00 UTC) visto pelos dois satelites juntos: FY-2H (79 E,
-zenite de 33 graus em A, pixel IR de 5 km, a cada 30 min) e Himawari-9 (140,7 E, zenite de 58 graus, 2 km, a cada
-10 min). Hipotese do pesquisador: nucleacao secundaria congela a agua super-resfriada, libera calor latente e produz
+O colapso da bigorna sobre a fonte (25/08 21:30 a 26/08 02:00 UTC) visto por tres satelites juntos: FY-2H (79 E,
+zenite de 33 graus em A, pixel IR de 5 km, a cada 30 min), Himawari-9 (140,7 E, 2 km, a cada 10 min) e GK-2A (128,2 E,
+zenite de ~57 graus, 2 km, a cada 10 min; recortes de scripts/gk2a/gk2a_recorte.py). O GK-2A varre o Nepal ~20 s antes
+do Himawari: nao acrescenta horarios, mas da uma segunda visada quase simultanea; a diferenca GK - Himawari na fonte,
+comparada com a do entorno, aponta estrutura menor que o pixel ou dependente do angulo de visada. Quarta serie: FY-4B
+GHI (105 E, zenite de ~39 graus, regiao REGX de 2 km, so o canal de 11,4 um no infravermelho), com uma imagem a cada
+1-4 min (pedido NSMC C202612052135115357, data/raw/fy4b_ghi/); a navegacao tem um desvio fixo medido contra o Himawari
+(GHI_DESVIO). Hipotese do pesquisador: nucleacao secundaria congela a agua super-resfriada, libera calor latente e produz
 aquecimento e turbulencia num colapso rapido (< 5 min), talvez menor que um pixel.
 
 O que o script faz:
@@ -50,8 +55,28 @@ PONTOS = {"A": (28.292, 85.527), "anfiteatro": (28.271, 85.515), "cume_LL": (28.
 BOX = (27.85, 28.75, 85.05, 85.95)
 DG = 0.01
 INICIO, FIM = datetime(2026, 8, 25, 21, 30), datetime(2026, 8, 26, 2, 0)
-HIM_DIRS = {"B13": ["himawari_10min", "himawari_b13"], "B07": ["himawari_10min", "himawari_fase"], "B15": ["himawari_fase"],
-            "B09": ["himawari_wv"], "B08": ["himawari_wv"]}
+HIM_DIRS = {"B13": ["himawari_10min", "himawari_b13", "himawari_colapso"], "B07": ["himawari_10min", "himawari_fase", "himawari_colapso"],
+            "B15": ["himawari_fase", "himawari_colapso"], "B09": ["himawari_wv", "himawari_fase", "himawari_colapso"],
+            "B08": ["himawari_wv", "himawari_fase", "himawari_colapso"]}
+GK_DIR = os.path.join(RAW, "gk2a")
+sys.path.insert(0, os.path.join(AQUI, "..", "gk2a"))
+import gk2a_recorte as gkr  # noqa: E402
+GK_CANAIS = {"B13": "ir105", "t39": "sw038", "t12": "ir123", "tvap": "wv069"}
+GHI_DIR = os.path.join(RAW, "fy4b_ghi")
+# grade nominal de 2 km do FY-4 (mesma formula do HSD; conferida com Navigation/ColumnNumber e LineNumber do GEO:
+# o valor da formula e o indice 0-based da grade do disco)
+GHI_NAV = dict(cfac=20466275, lfac=20466275, coff=2747.5, loff=2747.5)
+# (linhas, colunas) somados a navegacao nominal. Medido em 06/12/2026 contra o Aqua MODIS de 1 km (22:34:17, MYD03
+# geolocalizado no relevo), GHI de 22:33 e 22:34, 26,8-29,8 N x 83,2-87,8 E:
+#   chao limpo (MODIS 11 um > 262 K / > 270 K, ~12-18 mil celulas, busca de 0,5 px): (-2,0, -3,5) / (-2,5, -4,0),
+#   desvio padrao 3,0-3,5 K contra 4,7-5,4 K na navegacao nominal;
+#   campo de nuvem na caixa do colapso (posicao verdadeira, MODIS degradado a 2 km, busca de 1 px): (-2, -2), r = 0,96.
+# Controle: o Himawari B13 contra o mesmo chao do MODIS encaixa em (0, 0).
+# O valor anterior, (-0,25, +6,0), medido em 05/12 contra o Himawari sobre "chao limpo" (Tb do Himawari > 262 K, com
+# muito cirro fino visto a 55 graus de zenite) e numa busca que nao incluia colunas negativas, estava errado: contra o
+# MODIS ele da desvio padrao de 8-9 K no chao e r = 0,59 na nuvem, e foi ele que criou o "aquecimento proprio" da fonte
+# no GHI. Incerteza ~+-0,5 linha e +-1 coluna (~+-2 km). O arquivo diz "CMA/NSMC post-launch test".
+GHI_DESVIO = (-2.25, -3.75)
 
 
 def arq_him(t, banda):
@@ -101,6 +126,62 @@ class FY:
         return ndimage.map_coordinates(self.d["tb"][canal], [L, C], order=1, cval=np.nan)
 
 
+class GK:
+    """recorte do GK-2A; hora de varredura da fonte interpolada linearmente na linha entre o inicio e o fim do disco"""
+    def __init__(self, t):
+        z = np.load(os.path.join(GK_DIR, "gk2a_%s.npz" % t.strftime("%Y%m%d_%H%M")))
+        self.m = eval(str(z["meta"]))
+        self.tb = {b: gkr.tb(z[b], b, self.m["coef_" + b]) for b in z.files if b != "meta"}
+        m = self.m
+        _, l = gkr.ll2cl(CENTRO[0], CENTRO[1], m["sub_lon"], m["cfac"], m["lfac"], m["coff"], m["loff"])
+        ini, fim = datetime.fromisoformat(m["ini"]), datetime.fromisoformat(m["fim"])
+        self.t = (ini + (fim - ini) * float((l - 1) / m["nlin_disco"])).replace(microsecond=0)
+
+    def amostra(self, LA, LO, Z, banda):
+        m = self.m
+        la, lo = est.aparente(LA, LO, Z, 0.0, m["sub_lon"])
+        c, l = gkr.ll2cl(la, lo, m["sub_lon"], m["cfac"], m["lfac"], m["coff"], m["loff"])
+        return ndimage.map_coordinates(np.asarray(self.tb[banda], float), [l - m["lin0"], c - m["col0"]], order=1, cval=np.nan)
+
+
+class GHI:
+    """FY-4B GHI, regiao REGX de 2 km (so o canal 7, 11,4 um, no infravermelho). Tb pela tabela CALChannel07;
+    hora de varredura da fonte pela NOMObsTime da linha que a contem."""
+    def __init__(self, arq, desvio=None):
+        import h5py
+        with h5py.File(arq, "r") as h:
+            dn = h["Data/NOMChannel07"][:].astype(np.int64)
+            cal = h["Calibration/CALChannel07"][:].astype(np.float64)
+            self.l0 = int(h.attrs["Begin Line Number"][0]) - 1
+            self.c0 = int(h.attrs["Begin Pixel Number"][0]) - 1
+            self.slon = float(h.attrs["NOMSubSatLon"][0])
+            tobs = h["Data_Info/NOMObsTime"][:, 0]
+        ok = (dn >= 0) & (dn < cal.size)
+        tb = np.full(dn.shape, np.nan)
+        tb[ok] = cal[dn[ok]]
+        tb[(tb < 150) | (tb > 350)] = np.nan
+        self.tb = {"t11": tb}
+        self.dl, self.dc = GHI_DESVIO if desvio is None else desvio
+        _, l = hsd.ll2cl(CENTRO[0], CENTRO[1], self.slon, **GHI_NAV)
+        s = str(int(tobs[int(round(l - self.l0 + self.dl))]))
+        self.t = datetime.strptime(s[:14], "%Y%m%d%H%M%S") + timedelta(milliseconds=int(s[14:17] or 0))
+        self.t = self.t.replace(microsecond=0)
+
+    def amostra(self, LA, LO, Z, canal="t11"):
+        la, lo = est.aparente(LA, LO, Z, 0.0, self.slon)
+        c, l = hsd.ll2cl(la, lo, self.slon, **GHI_NAV)
+        return ndimage.map_coordinates(self.tb[canal], [l - self.l0 + self.dl, c - self.c0 + self.dc], order=1, cval=np.nan)
+
+
+def arqs_ghi():
+    out = []
+    for f in sorted(glob.glob(os.path.join(GHI_DIR, "FY4B-_GHI---_N_REGX_1050E_L1-_FDI-_*.HDF"))):
+        tn = datetime.strptime(os.path.basename(f).split("_")[9], "%Y%m%d%H%M%S")
+        if INICIO - timedelta(minutes=1) <= tn <= FIM:
+            out.append(f)
+    return out
+
+
 MAPA = (datetime(2026, 8, 25, 23, 25), datetime(2026, 8, 26, 1, 0))
 MAPAS = []
 
@@ -137,7 +218,11 @@ def main():
     while t <= FIM:
         if arq_him(t, "B13"):
             imagens.append(("Himawari", t))
+        if os.path.exists(os.path.join(GK_DIR, "gk2a_%s.npz" % t.strftime("%Y%m%d_%H%M"))):
+            imagens.append(("GK-2A", t))
         t += timedelta(minutes=10)
+    for f in arqs_ghi():
+        imagens.append(("GHI", f))
     for k, v in sorted(resumo.items()):
         tn = datetime.strptime(k, "%Y%m%d_%H%M")
         if INICIO <= tn <= FIM:
@@ -153,6 +238,20 @@ def main():
             disp = lambda nome: canais[nome] if canais[nome] in im.s else None
             amost = lambda h, nome: im.amostra(LA, LO, h, disp(nome)) if disp(nome) else None
             vapor_nome = disp("tvap")
+        elif sat == "GK-2A":
+            im = GK(ref)
+            amostrar = lambda h: im.amostra(LA, LO, h, "ir105")
+            tt = im.t
+            amost = lambda h, nome: im.amostra(LA, LO, h, GK_CANAIS[nome]) if GK_CANAIS[nome] in im.tb else None
+            vapor_nome = "wv069"
+        elif sat == "GHI":
+            im = GHI(ref)
+            if not (INICIO <= im.t <= FIM + timedelta(minutes=3)):
+                continue
+            amostrar = lambda h: im.amostra(LA, LO, h)
+            tt = im.t
+            amost = lambda h, nome: None      # o GHI so tem o canal de 11,4 um no infravermelho
+            vapor_nome = None
         else:
             im = FY(ref[0], ref[1])
             amostrar = lambda h, c="IR1": im.amostra(LA, LO, h, c)
@@ -179,8 +278,11 @@ def main():
             e["canal_vapor"] = vapor_nome
         if sat == "FY-2H":
             e["navegacao_dl_dc"] = list(ref[1])
+        if sat == "GHI":
+            e["navegacao_dl_dc"] = list(GHI_DESVIO)
+            e["canal"] = "11,4 um"
         linhas.append(e)
-        if MAPA[0] <= tt <= MAPA[1]:
+        if MAPA[0] <= tt <= MAPA[1] and sat != "GHI":
             MAPAS.append((tt, sat, tb, h))
         print(e["hora_varredura"][11:], sat, "h %.1f" % e["h_fonte_km"], "Tb fonte %.1f (min %.1f) entorno %.1f" %
               (e["tb_fonte_media"], e["tb_fonte_min"], e["tb_entorno_media"]), "tex %.1f" % e["textura_10km_K"],
@@ -190,7 +292,7 @@ def main():
     him = [e for e in linhas if e["satelite"] == "Himawari"]
     th = np.array([datetime.strptime(e["hora_varredura"], "%Y-%m-%d %H:%M:%S").timestamp() for e in him])
     for e in linhas:
-        if e["satelite"] != "FY-2H":
+        if e["satelite"] == "Himawari":
             continue
         x = datetime.strptime(e["hora_varredura"], "%Y-%m-%d %H:%M:%S").timestamp()
         if th.min() <= x <= th.max():
@@ -198,8 +300,13 @@ def main():
                 e[k + "_himawari_interp"] = round(float(np.interp(x, th, [v[k] for v in him])), 2)
             e["fy_menos_him_fonte"] = round(e["tb_fonte_media"] - e["tb_fonte_media_himawari_interp"], 2)
             e["fy_menos_him_entorno"] = round(e["tb_entorno_media"] - e["tb_entorno_media_himawari_interp"], 2)
-    # saltos entre amostras consecutivas (as duas series juntas): taxa de variacao da fonte e do contraste fonte - entorno
-    for a, b in zip(linhas[:-1], linhas[1:]):
+    # saltos entre amostras consecutivas do mesmo satelite (calibracao e visada diferentes impedem misturar as series):
+    # taxa de variacao da fonte e do contraste fonte - entorno
+    pares = []
+    for sat in ("Himawari", "GK-2A", "FY-2H", "GHI"):
+        L = [e for e in linhas if e["satelite"] == sat]
+        pares += list(zip(L[:-1], L[1:]))
+    for a, b in pares:
         dt = (datetime.strptime(b["hora_varredura"], "%Y-%m-%d %H:%M:%S") - datetime.strptime(a["hora_varredura"], "%Y-%m-%d %H:%M:%S")).total_seconds() / 60
         b["dt_min_desde_anterior"] = round(dt, 1)
         b["d_tb_fonte_K_por_min"] = round((b["tb_fonte_media"] - a["tb_fonte_media"]) / dt, 3)
@@ -207,7 +314,7 @@ def main():
     json.dump({"centro": CENTRO, "raio_fonte_km": 5, "anel_entorno_km": [15, 40], "imagens": linhas},
               open(os.path.join(SAIDA, "colapso_fy_him.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     cab = ("hora(UTC) sat       h_km  Tb_fonte  Tb_min  Tb_ent  fonte-ent  textura  BTD3,9  BTDsplit  vap-jan  "
-           "FY-Him(fonte/ent)  dt  dTb/min")
+           "sat-Him(fonte/ent)  dt  dTb/min")
     lin = ["# Fonte = raio de 5 km em 28,28 N 85,52 E (A, bacia do drone, anfiteatro); entorno = anel de 15-40 km.", cab]
     for e in linhas:
         f = lambda k, fmt="%7.1f": (fmt % e[k]) if e.get(k) is not None else "    -  "
@@ -239,13 +346,14 @@ def mapas(LA, LO, Zdem):
         a.add_patch(circ)
         for p, (y, x) in PONTOS.items():
             a.plot(x, y, "+", color="#cf222e", ms=5)
-        a.set_title("%s %s" % (sat, tt.strftime("%H:%M:%S")), fontsize=8, color="#cf222e" if sat == "FY-2H" else "#1f2328")
+        a.set_title("%s %s" % (sat, tt.strftime("%H:%M:%S")), fontsize=8,
+                    color={"FY-2H": "#cf222e", "GK-2A": "#1a7f37"}.get(sat, "#1f2328"))
         a.tick_params(labelsize=6)
     for a in axs.flat[len(M):]:
         a.axis("off")
     fig.colorbar(im, ax=axs, shrink=0.5, label="Tb 10,4/10,8 um na posicao verdadeira (K)")
     fig.suptitle("Bigorna sobre a fonte, em ordem de varredura. Circulo: 5 km em torno de 28,28 N 85,52 E; cruzes: A, anfiteatro, "
-                 "cume do Langtang Lirung; laranja: relevo de 5 e 6,5 km. FY-2H em vermelho no titulo.", fontsize=9)
+                 "cume do Langtang Lirung; laranja: relevo de 5 e 6,5 km. FY-2H em vermelho e GK-2A em verde no titulo.", fontsize=9)
     fig.savefig(os.path.join(SAIDA, "colapso_fy_him_mapas.png"), dpi=100, bbox_inches="tight")
 
 
@@ -255,17 +363,22 @@ def figura(linhas):
     import matplotlib.pyplot as plt
     import matplotlib.dates as mdates
     fig, axs = plt.subplots(4, 1, figsize=(11, 11), sharex=True)
-    est_ = {"Himawari": dict(color="#1f5fa8", marker="o", ls="-"), "FY-2H": dict(color="#cf222e", marker="s", ls="none")}
-    for sat in ("Himawari", "FY-2H"):
+    est_ = {"Himawari": dict(color="#1f5fa8", marker="o", ls="-"), "FY-2H": dict(color="#cf222e", marker="s", ls="none"),
+            "GK-2A": dict(color="#1a7f37", marker="D", ls="none"),
+            "GHI": dict(color="#bc4c00", marker=".", ls="-")}
+    for sat in ("GHI", "Himawari", "GK-2A", "FY-2H"):
         L = [e for e in linhas if e["satelite"] == sat]
+        if not L:
+            continue
         t = [datetime.strptime(e["hora_varredura"], "%Y-%m-%d %H:%M:%S") for e in L]
         g = lambda k: [e.get(k, np.nan) if e.get(k) is not None else np.nan for e in L]
         k = est_[sat]
-        axs[0].plot(t, g("tb_fonte_media"), ms=5, lw=1.5, label=sat + ", fonte (5 km)", **k)
+        ms, lw = (3, 0.9) if sat == "GHI" else (5, 1.5)
+        axs[0].plot(t, g("tb_fonte_media"), ms=ms, lw=lw, label=sat + ", fonte (5 km)", **k)
         axs[0].plot(t, g("tb_entorno_media"), ms=3, lw=0.8, alpha=0.5, label=sat + ", entorno (15-40 km)",
-                    **{**k, "ls": "--" if sat == "Himawari" else "none"})
-        axs[1].plot(t, np.array(g("tb_fonte_media")) - np.array(g("tb_entorno_media")), ms=5, lw=1.5, label=sat, **k)
-        axs[2].plot(t, g("textura_10km_K"), ms=5, lw=1.5, label=sat, **k)
+                    **{**k, "ls": "--" if sat in ("Himawari", "GHI") else "none"})
+        axs[1].plot(t, np.array(g("tb_fonte_media")) - np.array(g("tb_entorno_media")), ms=ms, lw=lw, label=sat, **k)
+        axs[2].plot(t, g("textura_10km_K"), ms=ms, lw=lw, label=sat, **k)
         axs[3].plot(t, g("btd39_fonte_media"), ms=5, lw=1.5, label=sat + " 3,9-10,8", **k)
         axs[3].plot(t, g("vapor_menos_janela_fonte_media"), ms=4, lw=0.8, alpha=0.6, label=sat + " vapor-janela",
                     **{**k, "ls": ":" if sat == "Himawari" else "none", "marker": "^"})
@@ -279,8 +392,11 @@ def figura(linhas):
             a.axvline(x, color="#6e7781", lw=0.6, ls=":")
     axs[1].legend(fontsize=7, frameon=False)
     axs[-1].xaxis.set_major_formatter(mdates.DateFormatter("%H:%M")); axs[-1].set_xlabel("UTC, hora real de varredura da fonte (25-26/08/2026)")
-    fig.suptitle("Colapso da bigorna sobre a fonte: FY-2H (quadrados, 5 km, zenite 33 graus) e Himawari-9 (circulos, 2 km, zenite 58 graus),\n"
-                 "posicao verdadeira pela altura de Tb (perfil ERA5). Linhas pontilhadas verticais: 00:00 e 01:20 (descida do topo, 2b).", fontsize=9)
+    for a in axs:
+        for x0, x1 in ((datetime(2026, 8, 25, 22, 22), datetime(2026, 8, 25, 22, 52)), (datetime(2026, 8, 26, 0, 12), datetime(2026, 8, 26, 1, 12))):
+            a.axvspan(x0, x1, color="#eaeef2", zorder=0)
+    fig.suptitle("Colapso da bigorna sobre a fonte: FY-2H (quadrados, 5 km, zenite 33 graus), Himawari-9 (circulos, 2 km), GK-2A (losangos, 2 km)\n"
+                 "e FY-4B GHI (laranja, 2 km, 11,4 um, a cada 1-4 min). Posicao verdadeira pela altura de Tb (perfil ERA5). Faixas cinza: os dois episodios do colapso.", fontsize=9)
     fig.savefig(os.path.join(SAIDA, "colapso_fy_him.png"), dpi=110, bbox_inches="tight")
 
 
