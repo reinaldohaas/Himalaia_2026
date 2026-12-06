@@ -26,6 +26,7 @@ Figura: `data/processed/linha_do_tempo/linha_do_tempo_por_lugar.png` (`scripts/h
 | | Lugar | Lat / lon | Distância e rumo a partir de A |
 | :--- | :--- | :--- | :--- |
 | **A** | **Ruptura principal**: flanco norte do Tsangbu Ri, cicatriz em rocha de ~4.000 a ~5.140 m (Petley; linha de campo de Adhikari et al.) | 28,292 / 85,527 | — |
+| **A0** | **Acúmulo** (hipótese do pesquisador, 06/12): platô da geleira suspensa que alimenta a borda da ruptura, ~5.300 m, quase plano (5°). É onde o granizo e a água teriam se acumulado; não é o lugar da ruptura | 28,2861 / 85,5419 | 1,6 km a ESE |
 | **B** | **Precursor ML 2,5**: do outro lado da crista, no vale ao sul, a ~9 km de profundidade (mal resolvida) | ~28,21 / 85,58 (lido na Fig. 2) | 10,5 km a SSE |
 | **C** | **2º deslizamento**: na ponta do depósito de A, onde ele encontra o Lhende Khola (posto por imagem pelo USGS) | 28,328 / 85,480 | 6,1 km a NO |
 | sítio | Ponto do USGS posto à mão, dentro do anfiteatro do Langtang Lirung. É o centro das caixas dos modelos (WRF, CM1, assimilação) | 28,271 / 85,515 | 2,6 km a SSO |
@@ -72,6 +73,144 @@ Figura: `data/processed/linha_do_tempo/linha_do_tempo_por_lugar.png` (`scripts/h
        * O pixel do FY-2H tem 5 km.
        * Depois de 01:00, a diferença entre os satélites é dominada pela iluminação do relevo: o FY-2H vê as encostas voltadas para O, e o Himawari as voltadas para L.
        * O intervalo mínimo é de 4 min, e o máximo de 10 min.
+     * **Terceiro satélite e passagens polares (05/12/2026, à tarde).**
+       * **GK-2A (KMA, 128,2 °E, zênite de ~57°, 2 km).**
+         * O disco completo de 10 em 10 min está aberto na AWS (`noaa-gk2a-pds`). Só o recorte do Nepal é lido (`scripts/gk2a/gk2a_recorte.py`), com as 10 bandas infravermelhas de 21:00 a 03:00. O GK-2A não tem o disco das 23:50.
+         * O GK-2A entrou como terceira série no `colapso_fy_him.py`. A taxa de variação agora é calculada dentro de cada satélite.
+         * Ele varre a fonte ~13 s depois do Himawari (hora interpolada na linha, ±10 s). Por isso não acrescenta horários novos; dá uma segunda visada quase simultânea.
+         * Sobre o planalto, o GK-2A mede cerca de 3 K a mais que o Himawari, e 5–9 K a mais na bigorna. É a mesma assinatura de nuvem semitransparente vista pelo FY-2H.
+       * **Os três satélites concordam na sequência.**
+         * O núcleo frio fica sobre a fonte às 22:10–22:20, com a fonte 16–18 K mais fria que o entorno no GK-2A.
+         * O primeiro episódio (22:22–22:52) dá +14 K no GK-2A, contra +12 K no Himawari.
+         * Há um novo pulso frio às 23:40.
+         * Às 00:12–01:12 a fonte esquenta 31 K no GK-2A e 40 K no Himawari. A taxa máxima é de ~0,7 K/min no GK-2A (00:22–00:32 e 00:42–00:52) e de 1,1 K/min no Himawari (00:42–00:52).
+         * **A fonte passa a ser mais quente que o entorno em ~00:45 nos três satélites**, e fica assim até pelo menos 02:00: +6 a +8 K no GK-2A, +4 a +12 K no Himawari (máximo às 01:22) e +1,5 a +4 K no FY-2H.
+         * Com três visadas diferentes, isso deixa de ser efeito de ângulo: **a bigorna abriu primeiro sobre o maciço.**
+       * **Onde os satélites discordam só sobre a fonte.** A diferença GK-2A − Himawari na fonte cai abaixo da do entorno em dois momentos:
+         * às 22:22–22:42: +1,9 a +3,3 K na fonte, contra +5,0 a +5,9 K no entorno;
+         * às 00:52–01:32: −0,9 a +0,8 K na fonte, contra +3,5 a +5,6 K no entorno.
+         * O FY-2H faz o mesmo às 01:06: −4,0 K na fonte, contra +5,9 K no entorno.
+         * São os dois episódios de aquecimento. Nesses momentos, o que se vê sobre a fonte depende do ângulo de visada: há estrutura menor que o pixel, ou de paredes verticais (bordas de abertura, nuvem nas encostas). **É o único indício de estrutura abaixo do pixel na noite.** Com 2 km e 10 min, ele não diz se o evento durou menos de 5 min.
+       * **O que os dados não mostram.**
+         * Nenhuma amostra tem salto maior que ~1 K/min.
+         * Nenhum topo sobe: vapor − janela fica sempre ≤ −3 K nos três satélites e cai a −35 K depois de 01:00, com ar seco em cima.
+         * A Tb mais quente aqui significa nuvem mais fina ou mais baixa, não ar mais quente. Um pulso de calor latente que levantasse o topo deixaria uma Tb mais fria por alguns minutos. Isso não aparece, mas caberia entre duas amostras de 10 min.
+       * **Passagens polares sobre a fonte** (catálogo CMR da NASA, imagens abertas do NASA GIBS com a cor convertida em Tb). Fontes: `scripts/polares/gibs_tb_noite.py`, com saídas em `data/processed/polares_gibs/`. As posições são aparentes, sem paralaxe.
+         * VIIRS I5 (375 m), três passagens antes da janela:
+           * NOAA-21 às 20:12: fonte de 232 K;
+           * Suomi NPP às 20:48: 232 K;
+           * NOAA-20 às 21:06: 230 K, com mínimo de 219 K e textura de 10 K em 10 km. A borda norte da bigorna, nítida, passa em cima do maciço.
+         * **Aqua MODIS (1 km), granulo de 22:30–22:35; a fonte é varrida às 22:34:17, no meio do 1º episódio.** É a única imagem de 1 km dentro da janela do colapso.
+           * Pela imagem do GIBS (posição aparente): núcleo frio de ~20 km sobre a fonte, média de 225 K, mínimo de 222 K, contra 245 K no entorno.
+           * **Arquivos completos (06/12/2026):** `MYD021KM`, `MYD03`, `MYD06_L2` e `MYD35_L2` de 2026-237 22:30, baixados do LAADS com o token do Earthdata (146 MB, em `data/raw/modis_2230/`). Análise em `scripts/polares/modis_2230_colapso.py`, saídas em `data/processed/modis_2230/`.
+           * **Geometria:** zênite de 39,4° na fonte, satélite a oeste (azimute 282°). Com o topo a ~12,5 km, a paralaxe desloca a imagem 5,9 km para leste. Corrigi célula a célula, com a altura tirada da Tb de 11 µm no perfil do ERA5 (mesma rotina das outras séries). Sem a correção, a fonte dá 225,0 K, como no GIBS.
+           * **Na posição verdadeira:**
+             * a fonte tem 230,1 K de média (mínimo de 222,8 K), contra 246,1 K no anel de 15–40 km: 16 K mais fria;
+             * a textura é de 6,9 K em 10 km;
+             * degradado a 2 km e a 4 km, o MODIS dá 229,4 e 229,6 K: a resolução não muda o quadro;
+             * o mínimo num raio de 25 km, 220,9 K, fica 7 km a noroeste da fonte (28,32 N 85,46 E).
+           * **Fase e topo (MYD06 e MYD35, 1 km):**
+             * a fonte está 100% nublada e 100% em fase de gelo; no anel, 62% gelo e 34% indeterminada;
+             * na fonte, o topo fica em 12,9 km, 223 K e 190 hPa, com emissividade de 0,92; no anel, em 12,6 km, com emissividade de 0,72;
+             * o teste de nuvem na estratosfera (banda 35 − banda 33 > 0,5 K) não dispara em nenhum pixel.
+           * **Diferenças entre bandas na fonte (entre parênteses, o anel):**
+             * 8,5 − 11 µm = +1,9 K (+1,0 K): gelo;
+             * 11 − 12 µm = +0,2 K (+0,7 K): nuvem espessa, quase opaca;
+             * 6,7 − 11 µm = −4,9 K (−15 K): o topo mais alto da caixa fica sobre a fonte, numa faixa de vapor menos janela perto de zero que corta o maciço de oés-sudoeste para lés-nordeste;
+             * 13,3 − 11 µm = −3,0 K (−6,6 K).
+           * **Os geoestacionários, interpolados para 22:34:17** (fonte / anel):
+             * MODIS: 230,1 / 246,1 K;
+             * GK-2A: 230,3 / 243,2 K;
+             * GHI, com a navegação nova (abaixo): 231,7 / 247,2 K;
+             * Himawari: 227,8 / 237,7 K;
+             * FY-2H: 239,9 / 246,2 K.
+             * O MODIS concorda com o GK-2A e com o GHI em 1–2 K. O Himawari, que olha a ~55°, fica 3 K mais frio na fonte e 8 K mais frio no anel.
+           * **Leitura:** no meio do 1º episódio, a 1 km, o topo sobre a fonte é gelo espesso, o mais alto da caixa, e 16 K mais frio que o entorno. Não há abertura nem buraco. O aquecimento do 1º episódio começa numa coluna coberta por gelo espesso a ~13 km.
+           * `scripts/polares/modis_2230_baixar.py` baixa outros horários (`python modis_2230_baixar.py HHMM`), e `earthdata_chave.py` lê o token de `EARTHDATA_TOKEN` a cada execução, sem exibi-lo. O mesmo token já abre o NSIDC (ICESat-2).
+         * O GPM (DPR e GMI) não passou sobre a fonte de 21:00 a 03:00. O MHS do MetOp-B tem uma órbita de 01:40–03:21 que passa pela região.
+       * **O que mais existe e depende de login do pesquisador:**
+         * no NSMC: FY-4C LMI e AGRI, FY-2H de :15/:45 e FY-3E (Carta 06). O GHI do FY-4B (L1 e GEO, 2 km, 105 °E, imagens a cada 1–4 min de 21:01 a 02:57) foi pedido e baixado em 05/12 (pedido C202612052135115357, 480 arquivos, 4,6 GB, em `data/raw/fy4b_ghi/`) e já entrou como quarta série (abaixo);
+         * no Earthdata: VIIRS completo e outros horários do MODIS. O MODIS das 22:30 foi baixado em 06/12 (acima).
+         * A varredura rápida de 2,5 min do Himawari estava sobre o Mar da China Oriental (23–33 N, 120–132 E). O setor rápido do GK-2A fica sobre a Coreia.
+     * **Quarto satélite: FY-4B GHI, uma imagem a cada 1–4 min (05/12/2026, à noite).**
+       * Dados: pedido NSMC C202612052135115357, com 240 imagens L1 e 240 arquivos de geolocalização (4,6 GB), de 21:01 a 02:57, em `data/raw/fy4b_ghi/`.
+       * Geometria: FY-4B a 105 °E, zênite de 39,4° na fonte, visada de sudeste. Região REGX de 2 km.
+       * Canal: no infravermelho, só o de 11,4 µm. Não há 3,9 µm, 12 µm nem vapor.
+       * Entra como quarta série no `scripts/fengyun/colapso_fy_him.py`: 180 imagens de 21:31 a 01:57, 126 delas com 1 min de intervalo, 36 com 2 min e 17 com 4 min.
+       * **Hora:** a hora de cada linha vem no próprio arquivo. A fonte é varrida às hh:m1:29, hh:m2:29 etc. Às hh:m2:29, o GHI coincide com o Himawari, que varre às hh:m2:33.
+       * **Navegação:**
+         * a grade nominal confere com a geolocalização do arquivo;
+         * **o desvio usado agora é (−2,25 linhas; −3,75 colunas)**, ~4,5 km a oeste e a norte, medido em 06/12 contra o MODIS de 22:34:
+           * sobre chão limpo (MODIS > 262 K e > 270 K, 12–18 mil células), o encaixe fica em (−2,0; −3,5) e (−2,5; −4,0), com desvio padrão de 3,0–3,5 K, contra 4,7–5,4 K na navegação nominal;
+           * no campo de nuvem da caixa do colapso, o encaixe fica em (−2; −2), com correlação de 0,96;
+           * pelo mesmo método, o Himawari encaixa no MODIS sem deslocamento;
+           * a incerteza é de ~±2 km;
+         * o arquivo traz a anotação "CMA/NSMC post-launch test".
+       * **Correção (06/12/2026): o "aquecimento próprio da fonte" de 21:57–22:16 era erro de navegação.**
+         * Na versão de 05/12, eu usava o desvio de (−0,25; +6 colunas), medido contra o Himawari sobre "chão limpo". Esse chão tinha muito cirro fino visto a 55° de zênite, e a busca não testava colunas negativas.
+         * Contra o MODIS, esse desvio dá desvio padrão de 8–9 K no chão e correlação de 0,59 na nuvem. Ele punha na fonte a borda quente ~12 km a leste.
+         * Com a navegação nova, desaparecem a subida de 238 para 251 K, a taxa de 1,2–1,4 K/min, a fonte mais quente que o entorno às 22:11, a textura de 8,6 K e a diferença GHI − Himawari de +28–31 K.
+         * A leitura de "abertura do lado sudeste" fica retirada.
+       * **Calibração relativa:** contra o MODIS de 22:34, sobre a caixa, o GHI fica 1,2–1,4 K acima e o Himawari 8,7 K abaixo. A diferença GHI − Himawari de ~10 K em Tb fria vem, portanto, quase toda do Himawari, que atravessa mais nuvem semitransparente a 55° de zênite.
+       * **O que o GHI mostra com a navegação nova:**
+         * **Antes do 1º episódio:** a fonte esfria e fica estável. De 21:51 a 22:27, ela vai de 235 para 230,7 K e fica 4 a 15 K abaixo do entorno. A maior taxa é de 0,17 K/min.
+         * **O 1º episódio:** a fonte tem o mínimo às 22:27:29 (230,7 K) e começa a esquentar às 22:33. Sobe de forma contínua até 240,2 K às 22:54, com 0,25–0,54 K/min, e a diferença para o entorno passa de −15,8 para −10,7 K. O Himawari mostra o mesmo, de 222 para 234 K entre 22:22 e 22:52.
+         * **Entre os episódios** (22:57–00:02): no GHI, a fonte e o anel esquentam juntos, e a diferença fica entre −10 e −7 K. O GHI não mostra o pulso frio de 23:05–23:55 do Himawari e do GK-2A, em que a diferença vai de −6 para −14 K. O FY-2H, quase a pino, mostra um aprofundamento menor, de −3 para −9 K. O pulso aparece mais forte quanto mais oblíqua a visada, como espera de uma bigorna semitransparente mais espessa sobre a fonte.
+         * **O 2º episódio:** aquecimento contínuo de 00:02 (250,6 K) a 01:02 (271,7 K). A maior taxa é de 0,86–0,87 K/min (00:34–00:37). A fonte passa a ser mais quente que o entorno às **~00:35**, entre as imagens de 00:34:29 (−0,1 K) e 00:36:29 (+1,5 K). No Himawari e no GK-2A, isso acontece às ~00:44–00:45. Depois, a fonte fica ~5 K acima do entorno.
+         * **Mesmo com 1 min entre as imagens, não há salto em nenhum dos dois episódios.** Se houve um evento de menos de 5 min, ele é menor que os 2 km do pixel ou não muda a Tb do topo.
+       * Fontes:
+         * `scripts/polares/modis_ghi_deslocamento.py` → `data/processed/modis_2230/modis_ghi_deslocamento.json`;
+         * a série inteira refeita em `data/processed/colapso_fy_him/`.
+     * **O colapso no ensemble assimilado do vlab (ens_da, d02 de 3 km, 20 membros; 05/12/2026, à noite).**
+       * Fonte: `wrf_lhende/colapso_bigorna_ens_da.py` no vlab, que só lê arquivos. Tabelas em `saida/toro_cm1_lhende/relatorios/colapso_bigorna_ens_da_20261205.txt/.csv` no Drive.
+       * Regiões: a fonte é o círculo de 5 km de raio em 28,28 N 85,52 E (~79 km²); o anel vai de 15 a 40 km (~4.300 km²). As comparações abaixo são **por km²**.
+       * Horários disponíveis:
+         * média do ensemble a cada 20 min de 21:00 a 00:40 (antes e depois do filtro);
+         * análise de cada membro a cada 40 min;
+         * previsão livre de cada membro a cada 10 min de 00:40 a 02:00.
+       * **O maciço concentra água super-resfriada.** Antes do colapso, a fonte tem 20 a 25 vezes mais água super-resfriada por km² que o anel, e cerca de 3 vezes mais gelo.
+       * **1º episódio: pulso sobre a fonte às 22:20.** Da média do ensemble das 22:00 para a das 22:20:
+         * graupel: 2,2 → 7,7 × 10⁶ kg (3,5 vezes; no anel, 1,6 vez);
+         * água super-resfriada entre −20 e −38 °C: 0,34 → 2,4 × 10⁶ kg (7 vezes);
+         * número de cristais: 2 vezes mais entre 0 e −10 °C e 4 vezes mais entre −10 e −20 °C.
+         * Às 22:40 tudo cai de novo.
+         * Água super-resfriada, graupel e cristais crescendo em temperatura relativamente quente, juntos, são o ambiente da nucleação secundária. A microfísica NSSL inclui o Hallett–Mossop.
+       * **23:40: novo pulso de graupel sobre a fonte (6,3 × 10⁶ kg).** Coincide com o pulso frio visto pelos satélites às 23:40.
+       * **2º episódio: a fonte se esvazia antes do anel.**
+
+         | | 22:20 | 00:40 | 01:20 (previsão livre) |
+         | :--- | ---: | ---: | ---: |
+         | água super-resfriada por km², fonte ÷ anel | 25× | 8× | **1,3×** |
+         | gelo por km², fonte ÷ anel | 3,2× | 1,4× | **0,4×** |
+
+         * Na previsão livre de 00:40 a 01:20, a fonte perde 85% da água super-resfriada e 78% do gelo. No anel, a água fica quase constante e o gelo cai 30%.
+         * Às 01:20 a fonte tem menos gelo que o entorno. É o equivalente, no modelo, de os três satélites verem a fonte mais quente que o entorno a partir de ~00:45.
+       * **Ressalvas:**
+         * As análises assimilaram o Himawari. Mas a estimativa do modelo antes de assimilar é quase igual à análise em todos os horários: os pulsos vêm da dinâmica do modelo, não do ajuste.
+         * A previsão de 00:40 a 02:00 é livre, mas parte de um estado que já tinha visto o início do 2º episódio.
+         * O espalhamento entre os membros é grande: a água super-resfriada às 22:40 vai de 1,7 a 37 × 10⁶ kg.
+         * A corrente vertical na fonte é fraca: W máximo de 0,5 a 1,6 m/s.
+         * O 1º episódio só tem amostras a cada 20 min.
+         * Os arquivos do ens_da não têm H_DIABATIC (calor latente da microfísica) nem TKE. A previsão não tem QNICE.
+       * **Rodada nova pedida em 05/12** (`ordem_20261205_2020_colapso_hdiabatic_tke.txt`, entregue às 23:21 UTC):
+         * os 20 membros, a partir das análises de 22:00 (até 23:00) e de 00:00 (até 01:30);
+         * saída a cada 5 min, com H_DIABATIC, a TKE da física em uso e QNICE;
+         * resultado esperado em `relatorios/colapso_bigorna_prev_colapso_20261205.txt/.csv`.
+     * **Superfície antes e depois no PlanetScope (3 m; 05/12/2026).**
+       * Fontes: `scripts/planet/planet_previas.py` (prévias, sem gasto de cota), `planet_pedido.py` (pedido de 6 cenas recortadas, refletância de superfície e máscara UDM2) e `planet_antes_depois.py`. Saídas em `data/processed/planet/`.
+       * O Planet passa por volta das 05:00 UTC, então não vê a noite do colapso. Ele mostra o que mudou na superfície.
+       * **Antes (12/08 e 25/08):** a parte alta está limpa. A e o anfiteatro são gelo coberto de detrito, com refletância de 0,07 a 0,13 no azul. O cume tem neve limpa, de 0,80 a 0,93. O vale de A até C está verde, com canal estreito.
+       * **Logo depois (26/08 05:44, 2h52 depois da ruptura, e 28/08 04:57):**
+         * o recorte das duas cenas não chega ao anfiteatro nem ao cume;
+         * A, em 26/08, está 65% sob nuvem ou neblina;
+         * só a metade norte do vale aparece.
+       * **Depois (29 e 30/09):**
+         * o depósito de A até C aparece como uma faixa cinza larga no lugar da vegetação;
+         * em volta de A há uma área marrom nova;
+         * a neve nova cobre o anfiteatro e o cume, com refletância de 0,33 a 0,38 no azul no anfiteatro, contra 0,07 antes.
+       * A comparação limpa da parte alta, de 25/08 contra 26–28/08, não existe no PlanetScope.
+       * O SkySat, de ~0,7 m, tem cenas só a partir de 29/08, e nenhuma com permissão de download nesta conta.
+       * A UDM2 classifica o gelo com detrito de A como "neve". A cicatriz tem de ser medida por cor e textura, não pela classe de neve.
    * **Altura geométrica dos topos, por estereoscopia FY-2H × Himawari-9 (04/12/2026).**
      * Fontes: `scripts/fengyun/estereo_fy2h_himawari.py` e `estereo_figura.py`, com saídas em `data/processed/estereo_fy2h_himawari/`. Não usa a temperatura de brilho para a altura.
      * **Método.** As duas visadas diferem ~2,45 km no chão por km de altura, quase todo leste–oeste. Para cada altura de 0 a 18 km, as duas imagens de 10,8 µm são projetadas naquela altura. Fica a altura em que elas coincidem, pela correlação local. O Himawari entra pelos dois quadros que cercam a varredura do FY-2H, com interpolação no tempo para cancelar a advecção.
@@ -286,6 +425,61 @@ A **cicatriz verificada em campo** na Fig. 2 de Adhikari et al. (linha vermelha,
 
 Adhikari et al. dão nome à fonte: **flanco norte do Tsangbu Ri (6.781 m)**, perto do Langtang Lirung. Segundo eles, o volume é da ordem de 10⁸ m³, "principalmente rocha, com uma parte menor de gelo". Pelas imagens de satélite, não havia lago glacial na origem.
 
+**A0, A e o vídeo do drone (06/12/2026).**
+* **Método:** a câmera do vídeo de 黑沐 foi ajustada até o horizonte do GLO-30 coincidir com o do quadro (erro típico de ~3 pixels). Ela sai a ~13 km a NO da ruptura, a ~4.540 m, olhando para SE. O mirante dos relatos fica a ~4.500 m, dado não usado no ajuste.
+* **A faixa de gelo sai da borda do gelo,** em ~28,294 N / 85,530 E, ~5.050 m: 0,2–0,4 km do ponto de Petley (A) e ~1,5 km de A0.
+* **A0 cai no platô branco acima da borda.** O drone vê o platô quase de perfil, com erro de centenas de metros ao longo da visada.
+* **Limite:** o vídeo começa com a ruptura em curso e não exclui um início antes, no platô.
+* Figura dos pontos no Planet: `data/processed/planet/pontos_a_c_pesquisador.png` (`scripts/planet/pontos_a_c_pesquisador.py`). Os quadros do vídeo e o ajuste ficam fora do git (material de terceiros).
+* **C continua o do USGS.** O ponto alternativo 28,3051 / 85,5026 era o lugar do suposto lago ("Arena de Erosão") e foi descartado pelo pesquisador.
+
+**Quanto gelo havia, e quanto derreteu (leitura de 06/12/2026).** Nenhum dos artigos lidos estima o gelo **derretido**.
+
+| Trabalho | Volume da ruptura | Gelo | Gelo derretido |
+| :--- | :--- | :--- | :--- |
+| Adhikari et al., *Seismica* ([doi](https://doi.org/10.26443/seismica.v5i2.3433)) | ~100 Mm³ (calibração sísmica, "highly uncertain") | "smaller portion", sem número | não estima |
+| **Li et al., *J. Mt. Sci.* 23(10), 4663** ([doi](https://doi.org/10.1007/s11629-026-1482-y)) | 103 Mm³ em 0,76 km² | **12,6 Mm³ (≈12 %)**: 0,21 km² × 60 m. O máximo de ~120 m foi estimado na coroa, e a média é metade, supondo seção triangular | não estima; as contribuições de cada fonte de água não podem ser separadas. Não inclui o gelo arrastado da língua de 0,92 km² no vale |
+| Zhao et al., *J. Mt. Sci.* 23(10), 4682 ([doi](https://doi.org/10.1007/s11629-026-1475-x)) | não estima (0,75 km²; coroa a 5.120 m) | não quantificado | não estima |
+| Wang et al., *Landslides* 23, 3489 ([doi](https://doi.org/10.1007/s10346-026-02842-6); lido inteiro) | não estima | não estima | só qualitativo |
+| Roy et al., *J. Indian Soc. Remote Sens.* 54, 4901 ([doi](https://doi.org/10.1007/s12524-026-02611-x); lido inteiro) | 99 ± 10 Mm³: 0,99 km² × ~100 m (cunha com ~200 m na coroa); "mostly a planar rock failure" | sem volume nem fração; espessura modelada de até 150–155 m no centro e no alto da geleira | só qualitativo: fusão pelo calor do impacto |
+
+* **Limites pela energia (conta nossa, não dos artigos).** Com as massas de Li et al. e a queda de 1.180 m até a língua (5.190 → 4.010 m), a energia é de ~3 × 10¹⁵ J. Supõe gelo a 0 °C e toda a energia virando calor.
+  * Se todo o calor fosse para o gelo: ~9 Mm³ de água (teto).
+  * Se o calor se repartisse por igual na massa, sem a rocha ceder o dela: ~0,4 Mm³.
+* **O que muda aqui:** `MEDICAO_SENTINEL2_2026_CICATRIZ_E_LAGO.md` § 5 fechou a rota da fusão por atrito supondo ~1 % de gelo. Com 12 %, essa rota **volta a ficar aberta**.
+* **Comparação com o gatilho:** 10⁶–10⁷ kg de gelo da nuvem são ~1.000 a 10.000 vezes menos que o gelo da geleira em Li et al. O gelo da nuvem só cabe como gatilho.
+* **"Sem chuva extrema" em Li et al.** vem do IMERG e do ERA5-Land, que não resolvem uma célula de ~1 km² a 5 km de altitude.
+* **Outros dados de Roy et al.:**
+  * **Posição:** fonte em 28,29 N / 85,53 E, ~5.130 m (confirma A); queda até ~3.800 m.
+  * **Movimento antes da ruptura (NISAR):** cresce em quatro intervalos, de 20/06 a 19/08. No último (26/07–19/08), muitos pixels passam de 5 m em 24 dias.
+  * **Segundo deslizamento:** erosão do pé da encosta pelo fluxo no Lhende Khola, ~3 h depois, com lago represado (compatível com C).
+  * **Chuva:** o artigo não analisa precipitação.
+  * **Temperatura:** dá 2026 como um dos verões mais quentes em 26 anos (ERA5-Land). Li et al., também com ERA5-Land, dão os três meses anteriores um pouco abaixo da média (8,11 contra 8,44 °C, 1951–2025).
+  * **Conta refeita com o ERA5-Land (06/12):** os dois estão certos, porque olham períodos diferentes. `scripts/era5/era5land_verao_fonte.py`, `data/processed/era5land_verao/`. Média de 4 células de 0,1° em volta da fonte; desvios em relação a 2001–2025; postos em 76 anos (1951–2026).
+
+    | Período de 2026 | T média | Desvio | Posto (1 = mais quente) |
+    | :--- | ---: | ---: | :--- |
+    | Junho | 3,5 °C | −0,6 | 63º |
+    | 1/07–25/08 | 6,9 °C | +0,9 | 2º |
+    | 19–25/08 | 6,9 °C | +1,4 | **1º** |
+    | 26/05–25/08 (janela de três meses) | 5,3 °C | +0,3 | 16º |
+
+    * Na janela de três meses, junho frio esconde julho e agosto quentes. O sinal depende da célula: na de A (28,3/85,5) o desvio é −0,1 °C (41º).
+    * 19–25/08 é recorde **para a época do ano**, por pouco (2023: 6,79 °C contra 6,87). Em 34 dos 75 anos anteriores houve semana mais quente em algum momento do verão.
+    * O ERA5 de 0,25° concorda: julho–agosto em 2º e 19–25/08 em 1º de 36 anos (1991–2026). Não é prova independente, porque o ERA5 é a atmosfera que força o ERA5-Land.
+    * Chuva no ERA5 (a do ERA5-Land não estava disponível): julho–25/08 em 5º de 36 (978 contra 829 mm); 19–25/08 normal (81 contra 87 mm). Nenhum dos dois resolve uma célula sobre a geleira.
+* **Wang et al., *Landslides* 23, 3489 ([doi](https://doi.org/10.1007/s10346-026-02842-6); lido inteiro em 06/12).**
+  * **Posição: confirma A.** O polígono da ruptura na Fig. 1a tem centro em ~28,289 N / 85,527 E (lido na figura). A coordenada do texto (28°16′48″ N, 85°32′59″ E) está escrita junto do nome do pico e fica a ~0,7 km do ponto do pico na figura, e a ~2,5 km do polígono. A revisão 10.1007/s13753-026-00786-y a cita como se fosse a do destacamento. Os 5.308 m são o começo do perfil da Fig. 1d, cuja área de colapso está a ~5.100 m; a semelhança com a cota de A0 (5.302 m) não quer dizer que a ruptura foi em A0.
+  * **A0 e A se moviam de modo diferente** (Sentinel-2, 2017 a 24/08/2026). A geleira principal, onde fica A0 (posição lida na Fig. 2), manteve 42,2 m/ano e não acelerou. A geleira suspensa na borda (A) passou de 7,4 para 55,0 m/ano a partir de janeiro de 2026. A incerteza no fim da série é grande: ~80 a ~165 m acumulados, pela faixa da Fig. 2c.
+  * **O que o material suplementar acrescenta (lido em 06/12):**
+    * **Quase não há imagem no verão.** A série densa tem 159 entradas (Tabela S2), mas depois de 24/04/2026 só cinco: 11/05, 19/05, 15/06, 12/08 e 24/08. Não há nenhuma em julho. A primeira e a última saíram do gráfico, por incerteza de borda; o último ponto mostrado é, portanto, o de 12/08, e entre ele e o anterior há 58 dias.
+    * **Não há verão normal para comparar.** Em 2024 não há imagem de maio a setembro, e em 2025 só 08 e 10/06. A série não separa a aceleração de 2026 de uma variação sazonal de verão; o começo, em janeiro, não tem esse problema.
+    * **A janela é maior que a faixa medida.** A correlação final usa 32 × 32 pixels de 10 m, isto é, 320 m. A faixa em A tem ~0,25 km de largura (lida na Fig. 1b). A velocidade em A pode, então, misturar a da geleira vizinha e a da rocha parada (inferência nossa).
+    * **Contagem:** o suplemento fala em 145 imagens, e as tabelas somam 62 + 159. Das 159, nove são datas repetidas, oito delas entre 01 e 21/01/2026; são 150 datas distintas.
+    * **Leitura:** a aceleração tem apoio independente no NISAR de Roy et al. (20/06 a 19/08), mas o valor de 55 m/ano é pouco seguro. Nada aqui cobre a noite de 25 para 26/08, e o suplemento não trata de gelo derretido, chuva ou nuvem: não apoia nem contraria o gatilho pelo colapso da bigorna.
+  * **Gelo e água:** não dão volume da ruptura, do gelo nem do derretido; dizem só que o calor "likely melts a portion". A água viria do rio, do lençol raso e dos reservatórios, empurrados pela massa ("piston-effect"), sem balanço de volume.
+  * **Tempo:** "no reported earthquake or precipitation", por citação, sem análise própria de chuva. ERA5-Land: junho no percentil 0 e julho–agosto no 96,8, de acordo com a nossa conta.
+
 **Consequência:** a ruptura foi no flanco logo a nordeste do exutório, entre ~4.000 e ~5.140 m, e não dentro da bacia de 3,41 km² que caracterizamos (4.000–7.200 m). O anfiteatro fica a montante e a sudoeste dela. O ponto do USGS e a retroprojeção caem no anfiteatro, mas o primeiro foi posto a olho e a segunda não resolve 2–3 km.
 
 ---
@@ -391,7 +585,22 @@ Adhikari et al. dão nome à fonte: **flanco norte do Tsangbu Ri (6.781 m)**, pe
    * O LP DAAC tem modelos AST14DEM (30 m) de 27/05, 16/06 e 11/07/2026 (antes) e de **30/08/2026** (quatro dias depois). Não há aquisição ASTER posterior até 21/10.
    * O de 30/08 cobre todo o depósito, mas fica em média **4.458 m acima do terreno** do GLO-30. Em nenhum pixel do depósito a diferença é menor que 50 m. É o topo das nuvens da monção (~7,6 km), não o chão. As cenas tinham 41–53% de nuvem, e sobre o sítio ela era total.
    * O de 16/06, de controle, alinhado ao GLO-30 (deslocamento de −60/+30 m), dá no depósito **mediana de −1,5 m** e dispersão de 12–20 m. Esse é o ruído do método: sem evento, nada muda. O de 11/07 não cobre a área.
-   * **Resultado:** o ASTER não mede a profundidade da cicatriz nem a espessura do depósito. Não há ICESat-2 nem GEDI cruzando a área entre julho e outubro de 2026.
+   * **Resultado:** o ASTER não mede a profundidade da cicatriz nem a espessura do depósito.
+   * **ICESat-2 (06/12/2026): nenhuma passagem depois do evento cruza a cicatriz ou o depósito** (`scripts/polares/icesat2_baixar.py`, `scripts/polares/icesat2_trilhas.py`, `data/processed/icesat2/icesat2_trilhas.{json,txt,png}`).
+     * **Dados:** foram baixados do NSIDC ATL06, ATL08 (jun/2025 a set/2026, 21 + 21 grânulos) e dois ATL03, com 6,0 GB em `data/raw/icesat2/`. A busca espacial do CMR perdeu os grânulos de 13/08 e 29/08/2026, que só aparecem na busca pelo nome da trilha. O script faz as duas buscas.
+     * **Passagens depois do evento:**
+       * **29/08/2026, 04:27 UTC, trilha 1163:** com o apontamento lateral, o feixe mais próximo passa **28,5 km a oeste de A**.
+       * **11/09/2026, 15:47 UTC, trilha 1369:** passa **15,7 km a leste de A**.
+       * Nenhuma tem segmento na caixa de 28,15–28,40 N / 85,40–85,65 E.
+     * **A última passagem antes do evento que cruza o vale** é a de 13/08/2026 (trilha 0927), cujo trilho de referência passa a ~1 km de C. Ela estava sob nuvem: o ATL06 não tem segmento na caixa, e o ATL03 tem só 5 fótons de sinal alto a ~5 km de A.
+     * **Linha de base sobre o depósito, antes do evento:**
+       * Trilha 0927 em 14/05/2026, feixes gt3l/gt3r, a ~0,9 km de C: 22 e 13 segmentos de 40 m no depósito, com ATL06 − GLO-30 de −5,1 e −11,7 m (NMAD ~1 m). No terreno estável do mesmo feixe, o valor é de −5,3 m (NMAD 14–16 m).
+       * Trilha 1163 em 29/11/2025, gt1l: 4 segmentos no depósito, com +0,2 m.
+       * O mapa do Sentinel-2 marca como depósito trechos que já eram vale antes. Por isso esses números são a superfície de antes, a comparar com uma passagem posterior no mesmo trilho.
+     * **Próximas oportunidades:**
+       * A trilha 0927 cruza o vale de C na mesma posição em fev, mai e ago/2026 (~85,49 E). A passagem do ciclo 33 (~12/11/2026) deve repetir essa posição, mas ainda não está no CMR.
+       * Pelo ciclo de 91 dias, a 0218 (~27/09) e a 1163 (~27/11) também passam, mas nenhuma das duas está publicada. A 1163 do ciclo 32 já foi apontada para fora.
+     * GEDI: continua valendo a verificação anterior, sem passagem cruzando a área entre julho e outubro de 2026. Não foi refeita aqui.
    * Para medir o volume falta um par estéreo pós-evento sem nuvem. As opções são todas por solicitação: Pléiades, WorldView ou SkySat (comerciais), ou um modelo TanDEM-X (DLR).
 7. **Sentinel-1: nenhum lago acima de ~1 ha no ponto do segundo deslizamento a partir de 28/08** (`scripts/neve_anfiteatro/s1_lago.py`, `data/processed/cicatriz_lago/s1_lago.json`).
    * Teste: VV antes > −15 dB, para descartar sombra de relevo e água antiga; VV depois < −18 dB; queda > 5 dB na mesma órbita. Três órbitas, com o par de antes do evento como ruído.
@@ -470,7 +679,7 @@ O 2a é o que se vê nas imagens regionais, como a que o pesquisador anotou. O 2
       * os raios do LMI do FY-4C (eventos, grupos e flashes). Para a hipótese Jz, a ausência de raios sobre a fonte durante o colapso é tão informativa quanto a presença;
       * as imagens do AGRI do FY-4C;
       * as do GHI do FY-4B, se a região cobria o Tibete.
-    * **A Carta 06** (`docs/solicitacoes_institucionais/CARTA_06_NSMC_CMA_FY4A_LMI.md`), que pedia o LMI do FY-4A, deve ser refeita para o LMI do FY-4C.
+    * **A Carta 06 foi refeita em 05/12** (`docs/solicitacoes_institucionais/CARTA_06_NSMC_CMA_FY4C_LMI.md`; antes pedia o LMI do FY-4A). Pede o LMI e o AGRI do FY-4C, o GHI do FY-4B, as imagens de :15/:45 do FY-2H e o MERSI-LL do FY-3E, com a lista do que procurar no portal do NSMC.
 
 ---
 
@@ -500,7 +709,7 @@ O 2a é o que se vê nas imagens regionais, como a que o pesquisador anotou. O 2
 * Os "clarões azuis" às 09:24–09:35 NPT na UHE Rasuwagadhi seriam **arcos elétricos** das linhas de 132/220 kV arrancadas pela cheia, não relâmpagos. É plausível, mas não achamos fonte primária.
 
 **Como verificar:**
-* Rede de detecção de descargas: WWLLN (acadêmica, por solicitação), Blitzortung (comunitária) e o imageador de relâmpagos do FY-4A/4B (LMI; carta já preparada em `docs/solicitacoes_institucionais/CARTA_06_NSMC_CMA_FY4A_LMI.md`).
+* Rede de detecção de descargas: WWLLN (acadêmica, por solicitação), Blitzortung (comunitária) e o imageador de relâmpagos do FY-4C (LMI; carta em `docs/solicitacoes_institucionais/CARTA_06_NSMC_CMA_FY4C_LMI.md`).
 * Fica a pergunta: houve descargas a até 50 km da fonte entre 17:00 e 03:00 UTC?
 
 ---
