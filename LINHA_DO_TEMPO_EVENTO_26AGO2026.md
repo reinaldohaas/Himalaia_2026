@@ -195,7 +195,30 @@ Figura: `data/processed/linha_do_tempo/linha_do_tempo_por_lugar.png` (`scripts/h
        * **Rodada nova pedida em 05/12** (`ordem_20261205_2020_colapso_hdiabatic_tke.txt`, entregue às 23:21 UTC):
          * os 20 membros, a partir das análises de 22:00 (até 23:00) e de 00:00 (até 01:30);
          * saída a cada 5 min, com H_DIABATIC, a TKE da física em uso e QNICE;
-         * resultado esperado em `relatorios/colapso_bigorna_prev_colapso_20261205.txt/.csv`.
+         * resultado em `relatorios/colapso_bigorna_prev_colapso_20261205.txt/.csv`. A física em uso (YSU) não produz TKE.
+       * **Calor latente da microfísica na coluna (média dos 20 membros):** nas janelas do colapso, a fonte recebe mais que o anel: +1.776 W/m² no 1º episódio e +318 W/m² no 2º. O máximo na fonte é de ~2.900 W/m² às 22:15, a maior parte entre 0 e −20 °C. Inclui condensação, e não só congelamento.
+       * **Quanto gelo havia na nuvem, e quanto chegou ao chão (07/12/2026).** `scripts/wrf/gelo_ens_da.py` → `data/processed/gelo_ens_da/` (json, txt e figura); campos 2D do vlab em `saida/wrf_lhende/ens_da/gelo2d/`.
+         * **Escolha do membro:** topo da nuvem (OLR convertido em Tb) contra a média de Himawari-9 e GK-2A, na fonte e na diferença fonte − anel. O **membro 19** é o melhor nas três previsões. No 1º episódio, os membros mais próximos dos satélites têm mais gelo (r = −0,65 entre o erro e o gelo máximo).
+
+           | Gelo na nuvem, raio de 5 km (gelo + neve + graupel) | membro 19 | média dos 20 |
+           | :--- | ---: | ---: |
+           | máximo do 1º episódio | **73 mil t** (22:25; 0,9 kg/m²) | 47 mil t (22:35) |
+           | 00:00 | 18 mil t | 34 mil t |
+           | 01:30 | 3 mil t | 5 mil t |
+
+         * Nos cinco membros mais próximos dos satélites, o máximo do 1º episódio vai de 65 a 110 mil t. Quase tudo é neve; o granizo, ligado no NSSL, é praticamente zero.
+         * **No chão, de 22:00 a 23:00, média da fonte:** membro 19, 0,6 mm, dos quais ~0,1 mm congelado; média dos 20, 0,7 e 0,1 mm. O maior valor congelado numa célula e num membro é 1,3 mm. De 00:00 a 03:00 quase nada cai congelado.
+         * **Para onde foi:** a isoterma de 0 °C está a ~5.700 m, acima de A0. A maior parte do que cai chega como chuva.
+         * **Limites:** A0 e A caem na mesma célula de 3 km, com relevo de 4.855 m (A0 real: ~5.300 m). A fração congelada é estimada pelo nível mais baixo, pois não há SNOWNC nem GRAUPELNC. Não há precipitação gravada antes de 22:00 nem entre 23:00 e 00:00. O modelo não resolve uma célula de ~1 km.
+       * **Para onde foi a água super-resfriada, sem a anti-varredura (07/12/2026).** `scripts/wrf/agua_sr_ens_da.py` → `data/processed/gelo_ens_da/agua_sr_ens_da.json`. O `ens_da` e as previsões do colapso rodaram com o NSSL normal, **sem o módulo toro (Estado A, Tinsley)**.
+         * Membro 19, raio de 5 km: a água super-resfriada cai de 65 mil t (22:00) para 6 mil t (22:50), enquanto o gelo sobe de 15 para 73 mil t (22:25), quase todo neve. Média dos 20: 37 → 11 mil t.
+         * Balanço de 22:00 a 23:00: ~210–240 mil t de condensado novo (calor latente ÷ L); ~50 mil t caem no disco, quase tudo chuva; **~220–250 mil t saem pelos lados** (média dos 20: ~180–210). É um resíduo, e o espalhamento entre os membros é grande (4 a 500 mil t). O gelo na coluna cresce a SW e W, de 5 a 20 km, e some a N e NE.
+         * Limite: a queda começa logo depois da partida das 22:00, e a previsão parte a frio da análise. Parte do horário pode ser ajuste do modelo.
+       * **Chuva do modelo contra a medida (07/12/2026).** `scripts/wrf/imerg_noite.py` e `chuva_modelo_x_obs.py` → `data/processed/chuva_noite/`. IMERG V07 Late, 0,1°, 30 min.
+         * **24 h até 03 UTC de 26/08, pluviômetro / IMERG na mesma célula:** Kyanjin ~1 / 4,0 mm; Dhunche 29,8 / 8,7 mm. Thamachit, 16–23 UTC: ~7 / 3,9 mm. O IMERG erra de 2 a 4 vezes, para os dois lados. Não há pluviômetro na fonte.
+         * **Célula da fonte no IMERG:** 4,0 mm em 24 h, dos quais 1,6 mm das 22:00 às 22:30. Nada das 23:00 às 03:00, inclusive no colapso da bigorna (00:12–01:12).
+         * **Célula da fonte, IMERG / média dos 20 membros / membro 19:** 22:00–23:00, 1,7 / 0,4 / 0,4 mm; 00:00–01:30, 0 / 0,24 / 0,04 mm; 01:00–03:00, 0 / 0,03 / 0,03 mm. Os avanços de 17:00 a 22:00 não gravaram chuva.
+         * 10 mil t na bacia de 1,2 km² (8,4 mm) são 0,09 mm na célula do IMERG: um toró desse tamanho não apareceria nele.
      * **Superfície antes e depois no PlanetScope (3 m; 05/12/2026).**
        * Fontes: `scripts/planet/planet_previas.py` (prévias, sem gasto de cota), `planet_pedido.py` (pedido de 6 cenas recortadas, refletância de superfície e máscara UDM2) e `planet_antes_depois.py`. Saídas em `data/processed/planet/`.
        * O Planet passa por volta das 05:00 UTC, então não vê a noite do colapso. Ele mostra o que mudou na superfície.
@@ -447,7 +470,7 @@ Adhikari et al. dão nome à fonte: **flanco norte do Tsangbu Ri (6.781 m)**, pe
   * Se todo o calor fosse para o gelo: ~9 Mm³ de água (teto).
   * Se o calor se repartisse por igual na massa, sem a rocha ceder o dela: ~0,4 Mm³.
 * **O que muda aqui:** `MEDICAO_SENTINEL2_2026_CICATRIZ_E_LAGO.md` § 5 fechou a rota da fusão por atrito supondo ~1 % de gelo. Com 12 %, essa rota **volta a ficar aberta**.
-* **Comparação com o gatilho:** 10⁶–10⁷ kg de gelo da nuvem são ~1.000 a 10.000 vezes menos que o gelo da geleira em Li et al. O gelo da nuvem só cabe como gatilho.
+* **Comparação com o gatilho (corrigida em 07/12):** o valor anterior, 10⁶–10⁷ kg, não contava a neve. No membro do WRF mais próximo dos satélites, a nuvem tinha até 7,3 × 10⁷ kg de gelo num raio de 5 km, ~150 vezes menos que o gelo de Li et al. (~1,1 × 10¹⁰ kg). Se tudo caísse só sobre 1 km², seriam ~70 mm de água. O gelo da nuvem só cabe como gatilho.
 * **"Sem chuva extrema" em Li et al.** vem do IMERG e do ERA5-Land, que não resolvem uma célula de ~1 km² a 5 km de altitude.
 * **Outros dados de Roy et al.:**
   * **Posição:** fonte em 28,29 N / 85,53 E, ~5.130 m (confirma A); queda até ~3.800 m.

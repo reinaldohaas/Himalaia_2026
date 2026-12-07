@@ -1,0 +1,6 @@
+&toro_wrf
+ t_ini       = 99.0,     ! controle: fisica normal; so o balanco por processo, que nao muda a rodada
+ t_rel       = 99.0,
+ t_dur       = 0.0,
+ ibal        = 1,
+/

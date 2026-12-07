@@ -429,3 +429,81 @@ Os critérios C1–C5 e a regra de decisão são os mesmos. O C2 usa a janela do
 **O limite já conhecido do reservatório.** O limiar do C4 (10⁶ kg) equivale a 0,84 kg/m² em média até 3 km da frente. No E2_m1, à meia-noite, a coluna média de água super-resfriada até 3 km era 0,05 kg/m², e só colunas isoladas chegavam a 1,2–1,4 kg/m². Mesmo que tudo congele e caia no lugar, o E3 só passa no C4 se o gelo convergir para a frente ou se o reservatório crescer.
 
 **Compilação:** `compilar_toro_v43.sh`, no WSL, a partir da árvore do 4.2 (`wrf471_toroV`): os 4 arquivos voltam ao original (`*.antes_toro`), o patch é aplicado e a recompilação é incremental. Compara também as chamadas de `coshf` com o 4.2.
+
+## Braço T: o Estado A no caminho do sistema convectivo (03/11/2026)
+
+**Por quê.**
+* **O que falta no modelo:** sobre o d03, o WRF quase não tem nuvem fria das 20:00 às 00:30, enquanto o Himawari tem 50–66 % da área até 30 km da frente abaixo de 235 K (`data/processed/himawari_origem_topo/sat_x_wrf_d03.png`).
+* **De onde vem essa nuvem:** das 22:00 às 00:40, o topo frio sobre o sítio é a bigorna do sistema que vem do Tibete (`origem_topo_frio.txt`), e o ERA5 perde esse sistema às 16–18 UTC.
+* **A leitura do pesquisador:** se a carga elétrica das gotas mantém a água super-resfriada, um modelo sem esse processo precipita ou evapora a nuvem cedo demais. Perder o sistema é, então, o que a hipótese prevê.
+
+O T testa isso sem impor a observação: com a retenção sobre o caminho do sistema, o WRF mantém a nuvem fria?
+
+**Configuração** (`toro_wrf_ens_T.txt`, executável 4.2, sem recompilar):
+* o Estado A de S (mesmos fatores, desde 17 UTC, sem liberação), num disco de 400 km centrado em 28,9 N / 87,3 E;
+* o disco contém o de S: o sítio está a 187 km do centro, e o disco de S chega a 337 km;
+* contém também o centroide do sistema do Himawari desde as 09 UTC: 384 km às 09:00, 190 km às 15:00 e 25–61 km às 18–21 UTC;
+* T = S = A bit a bit até 17:00. A diferença T − S isola o tamanho da região.
+* Variante **T11** (`toro_wrf_ens_T11.txt`): o mesmo, desde 11 UTC. O Jz modelado (`gec_jz_model_himalaya.csv`) sobe depois da explosão solar das 10 UTC e tem o máximo às 17 UTC. O T11 só vale se o WRF já tiver perdido o sistema antes das 17 UTC (`sistema_wrf_x_himawari.py`).
+
+**O que medir:**
+* o sistema nos d01 e d02 (`sistema_wrf_x_himawari.py`): até que hora o objeto com OLR < 120 W/m² existe, a que distância do sítio e com que separação do Himawari;
+* o C5 no d03;
+* C1–C4, como nos outros braços;
+* precipitação no sul do disco (26–27 N), contra o IMERG. Se o Estado A suprimir a chuva onde choveu de fato, a região do T está grande demais.
+
+**Limites:**
+* o Estado A zera processos, não modela carga;
+* no d01 a convecção é parametrizada (`cu_physics = 3`), e o Estado A só age na microfísica;
+* sem precipitação, também falta o resfriamento por evaporação, que propaga o sistema. Por isso o efeito pode ser o oposto do esperado.
+
+**O que o rastreamento já mostrou** (`relatorios/toro_wrf/sistema_wrf/sistema_wrf_x_himawari.txt`, 8 rodadas):
+* **No d02 do membro 1, o WRF tem o sistema até 16:30 UTC:** está a 46–103 km do centroide do Himawari, mas com 5–10 vezes menos área abaixo de 120 W/m² (11–18 mil km², contra 70–140 mil). Às 17:00 ele some, como no ERA5 às 16–18 UTC.
+* **Nos membros 2 e 3 o sistema já está deslocado:** a separação média é de 290–310 km entre 09 e 16 UTC.
+* **No d01 (convecção parametrizada), o objeto mais frio fica a 700–970 km do sistema.**
+* **O Estado A de S (150 km, desde 17 UTC) reduz a nuvem fria, não a mantém.** A área com OLR < 175 W/m² até 150 km do sítio cai de 12–15 mil km² no A para 5–10 mil km² no S, de 19 UTC em diante, nos dois membros. A bigorna é de gelo: com nucleação, Hallett–Mossop e Bigg zerados, sobra menos gelo para ela. O T com os fatores de S deve, então, encurtar o sistema.
+
+**Variante Tc** (`toro_wrf_ens_Tc.txt`), pela leitura da anti-varredura como menos coleta:
+* desde 11 UTC, no disco de 400 km;
+* ficam suprimidas só a coleta e o contato: autoconversão, acreção, congelamento por contato e coleta e congelamento da chuva (`frfrz`, que também inclui o Bigg da chuva);
+* nucleação, Hallett–Mossop e Bigg das gotículas ficam livres, para a bigorna de gelo poder se formar.
+
+## Módulo toro_wrf 4.4 e os braços TK: Tinsley sobre a análise assimilada (07/12/2026)
+
+**Decisão do pesquisador (07/12/2026):** na hipótese dele, a carga também impede as gotas de congelarem sobre a neve e o graupel. A hora da reversão é a do colapso da bigorna (00:12 UTC), não a do afinamento de 22:22. A assimilação, condição posta em 03/11, está pronta.
+
+**Pergunta:** com a anti-varredura, o modelo mantém a nuvem e a água super-resfriada sobre a fonte até 00:12? Sem ela, não mantém: às 00:10 os satélites dão 237 K, e a média do `ens_da`, 254 K.
+
+**O que há de novo no código** (padrões neutros; com eles, o caminho é o do 4.3):
+
+| Chave | O que faz |
+| :--- | :--- |
+| `frim` | multiplica a coleta de gotículas por gelo, neve, graupel e granizo, só com T < 0 °C. Número, volume e Hallett–Mossop por *riming* saem dessas taxas |
+| `fccn` | multiplica o CCN de base (`nssl_cccn`) dentro do disco. No NSSL com `irenuc = 5`, o `QNCCN` do arquivo é o número **já ativado**; mexer nele no `wrfinput` teria o efeito contrário |
+| `fctfz_rel` | congelamento por contato durante a reversão, em todo o disco |
+| `ibal` | escreve no `rsl.error`, a cada 5 min, a massa trocada por processo até 5 km da fonte. Só lê as taxas. Leitura: `ler_toro_bal.py` |
+
+**O que continua com a física normal:** nucleação primária, Bigg, congelamento da chuva, coleta de chuva por graupel e granizo, e o crescimento do gelo por vapor à custa das gotas (Bergeron).
+
+**Braços** (`toro_wrf_tk_*.txt`; disco de 150 km; desde a partida, às 20:40):
+
+| Braço | CCN | Contato | Coalescência e acreção | *Riming* | Reversão |
+| :--- | ---: | ---: | ---: | ---: | :--- |
+| C | 1 | 1 | 1 | 1 | — (só o balanço) |
+| N5 | 5 | 0,01 | 1 | 1 | — |
+| T2, T5, T10 | 2, 5, 10 | 0,01 | 0,1 | 0,1 | — |
+| R5 | 5 | 0,01 | 0,1 | 0,1 | 00:12: física normal e contato × 10 |
+
+N5 contra T5 isola a supressão da coleta. R5 contra T5 isola a reversão; os dois têm de ser iguais bit a bit até 00:12.
+
+**Rodada:** d01 + d02 (3 km), das análises de 20:40 até 03:00, membros 19, 14, 07, 04 e 17 (os mais próximos dos satélites nas previsões de 22:00 e 00:00). São 30 rodadas. O d03 de 1 km fica para o braço que passar, porque as análises só existem no d01 e no d02.
+
+**Critérios, fixados antes de rodar:**
+1. **Chuva antes:** poucos mm na fonte até 00:00 (IMERG: ~3 mm de 17 a 00 UTC), e nada que contrarie ~1 mm em Kyanjin e ~7 mm em Thamachit.
+2. **Nuvem:** topo na fonte até 242 K às 00:12 (observado: ~237 K).
+3. **Reservatório:** 8 mm de água super-resfriada, em média até 5 km da fonte, às 00:12. Relata-se também quantas vezes o controle.
+4. **Liberação:** 0,8 a 8 mm de gelo no chão na célula de A0 e A entre 00:12 e 01:12, com Thamachit seco.
+
+Um braço é candidato se passar nos quatro em pelo menos 4 dos 5 membros. Senão, diz-se em qual parou, e o balanço diz qual processo consumiu a água.
+
+**Limites:** nenhum processo de carga é calculado, e não há medida de Jz para o evento. Os fatores são escolhas, não medidas, e valem na nuvem inteira, enquanto a carga do Jz se concentra nas bordas. Um braço que passe mostra o que aconteceria se a anti-varredura agisse assim, não que ela agiu. Pelo que li de Tinsley, o efeito é sobre partículas muito pequenas; a supressão do *riming* é extensão do pesquisador.

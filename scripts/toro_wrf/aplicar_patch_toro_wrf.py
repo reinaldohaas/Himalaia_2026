@@ -44,7 +44,8 @@ modsrc = open(MOD, encoding="latin-1").read()
 t = arq["phys/module_mp_nssl_2mom.F"]
 t = troca(t, "\nMODULE module_mp_nssl_2mom\n", "\n" + modsrc + "\n", "modulo toro_wrf antes do NSSL", depois=False)
 t = troca(t, "\nMODULE module_mp_nssl_2mom\n",
-          "  USE module_toro_wrf, ONLY: toro_call, toro_f, toro_fnuc, toro_fwfrz, toro_inj   ! toro_wrf (modo super-resfriado)\n",
+          "  USE module_toro_wrf, ONLY: toro_call, toro_f, toro_fnuc, toro_fwfrz, toro_inj, &\n"
+          "                             toro_fccn, toro_bal_on, toro_bal_soma   ! toro_wrf (modo super-resfriado)\n",
           "use no NSSL")
 t = troca(t, "      integer jyslab,its,ids,ide,jds,jde ! domain boundaries\n",
           "      real :: tfator, tninj, tcinj   ! toro_wrf\n", "declaracao em nssl_2mom_gs")
@@ -128,6 +129,36 @@ t = troca(t, "      if ( xplate(mgs) .eq. 1 ) then\n      qipipnt(mgs) = qiint(m
         ciint(mgs) = tfator*ciint(mgs)
       ENDIF
 """ % IJ, "nucleacao primaria", depois=False)
+# v4.4: riming (frim), logo depois de cada taxa; numero, volume e Hallett-Mossop do NSSL saem destas taxas
+RIM = """        IF ( toro_call ) THEN   ! toro_wrf v4.4: riming (frim)
+          tfator = toro_f(7, %s)
+%%s        ENDIF
+""" % IJ
+t = troca(t, "        csacw(mgs) = rho0(mgs)*qsacw(mgs)/xmas(mgs,lc)\n       ENDIF\n",
+          RIM % "          qsacw(mgs) = tfator*qsacw(mgs)\n          csacw(mgs) = tfator*csacw(mgs)\n          vsacw(mgs) = tfator*vsacw(mgs)\n", "riming na neve")
+t = troca(t, "\n          qhacw(mgs) = Min( qhacw(mgs), 0.5*qx(mgs,lc)*dtpinv )\n", RIM % "          qhacw(mgs) = tfator*qhacw(mgs)\n", "riming no graupel")
+t = troca(t, "\n          qhlacw(mgs) = Min( qhlacw(mgs), 0.5*qx(mgs,lc)*dtpinv )\n", RIM % "          qhlacw(mgs) = tfator*qhlacw(mgs)\n", "riming no granizo")
+t = troca(t, "       qiacw(mgs) = Min( qiacw(mgs), qxmxd(mgs,lc) )\n", RIM % "          qiacw(mgs) = tfator*qiacw(mgs)\n", "riming no gelo de nuvem")
+# v4.4: CCN de base (fccn). Com irenuc = 5 o campo cn e o numero ativado (lccna) e a base e a constante qccn
+t = troca(t, "               an(ix,1,kz,lccn) = qccn ! cn(ix,kz,jy)\n",
+          "               IF ( toro_call ) an(ix,1,kz,lccn) = toro_fccn(ix,jy)*qccn   ! toro_wrf v4.4\n", "CCN de base")
+# o teto das primeiras gotas (iccwflg = 1) e o CCN de base do namelist; com fccn > 1 passa a ser o CCN do ponto
+t = troca(t, "     &       rho0(mgs)*qx(mgs,lc)/(xdn(mgs,lc)*(4.*pi/3.)*(4.e-6)**3)))\n        ENDIF\n", """        IF ( toro_call .and. iccwflg .eq. 1 .and. lccna > 1 .and. ccnc(mgs) > 1.01*cwnccn(mgs) ) THEN   ! toro_wrf v4.4
+          cn(mgs) = Min( ccnc(mgs), Max( CCNE0*cnuctmp**(2./(2.+cck))*wvel(mgs)**cnexp,   &
+     &       rho0(mgs)*qx(mgs,lc)/(xdn(mgs,lc)*(4.*pi/3.)*(4.e-6)**3)))
+        ENDIF
+""", "teto das primeiras gotas")
+# v4.4: balanco por processo, com as taxas finais do passo (so leitura)
+t = troca(t, "!  sum the sources and sinks for qwvp, qcw, qci, qrw, qsw\n", """      IF ( toro_bal_on ) THEN   ! toro_wrf v4.4: balanco por processo
+        DO mgs = 1,ngscnt
+          CALL toro_bal_soma( igs(mgs)+its-1, jyslab, rho0(mgs)*gz(igs(mgs),jgs,kgs(mgs))*dtp, (/   &
+     &      il5(mgs)*(qrcnw(mgs)+qracw(mgs)), il5(mgs)*qwctfz(mgs), il5(mgs)*qwfrz(mgs), il5(mgs)*qiihr(mgs),   &
+     &      il5(mgs)*qiacw(mgs), il5(mgs)*qsacw(mgs), il5(mgs)*qhacw(mgs), il5(mgs)*qhlacw(mgs),   &
+     &      il5(mgs)*(qrfrz(mgs)+qiacr(mgs)+qsacr(mgs)+qhacr(mgs)+qhlacr(mgs)),   &
+     &      il5(mgs)*(qsshr(mgs)+qhshr(mgs)+qhlshr(mgs)), pdep(mgs), psub(mgs)-pdep(mgs), pmlt(mgs) /) )
+        ENDDO
+      ENDIF
+""", "balanco")
 arq["phys/module_mp_nssl_2mom.F"] = t
 
 # ---------------- driver ----------------

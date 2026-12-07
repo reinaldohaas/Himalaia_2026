@@ -1,0 +1,239 @@
+{
+ "imerg": {
+  "24 h (03-03)": {
+   "fonte": 3.97,
+   "Kyanjin": 3.97,
+   "Thamachit": 8.69,
+   "Dhunche": 8.73,
+   "media ate 15 km": 3.92,
+   "media ate 30 km": 4.94,
+   "media ate 50 km": 5.51,
+   "max ate 30 km": 15.57
+  },
+  "16-23": {
+   "fonte": 3.02,
+   "Kyanjin": 3.02,
+   "Thamachit": 3.93,
+   "Dhunche": 3.7,
+   "media ate 15 km": 3.15,
+   "media ate 30 km": 3.58,
+   "media ate 50 km": 3.74,
+   "max ate 30 km": 12.28
+  },
+  "17-22": {
+   "fonte": 1.24,
+   "Kyanjin": 1.24,
+   "Thamachit": 2.91,
+   "Dhunche": 2.75,
+   "media ate 15 km": 1.36,
+   "media ate 30 km": 2.43,
+   "media ate 50 km": 3.03,
+   "max ate 30 km": 10.96
+  },
+  "22-23": {
+   "fonte": 1.68,
+   "Kyanjin": 1.68,
+   "Thamachit": 0.6,
+   "Dhunche": 0.26,
+   "media ate 15 km": 1.66,
+   "media ate 30 km": 0.94,
+   "media ate 50 km": 0.43,
+   "max ate 30 km": 3.28
+  },
+  "23-00": {
+   "fonte": 0.0,
+   "Kyanjin": 0.0,
+   "Thamachit": 0.0,
+   "Dhunche": 0.0,
+   "media ate 15 km": 0.0,
+   "media ate 30 km": 0.01,
+   "media ate 50 km": 0.05,
+   "max ate 30 km": 0.09
+  },
+  "00-01:30": {
+   "fonte": 0.0,
+   "Kyanjin": 0.0,
+   "Thamachit": 0.0,
+   "Dhunche": 0.0,
+   "media ate 15 km": 0.0,
+   "media ate 30 km": 0.0,
+   "media ate 50 km": 0.0,
+   "max ate 30 km": 0.0
+  },
+  "01-03": {
+   "fonte": 0.0,
+   "Kyanjin": 0.0,
+   "Thamachit": 0.0,
+   "Dhunche": 0.0,
+   "media ate 15 km": 0.0,
+   "media ate 30 km": 0.0,
+   "media ate 50 km": 0.0,
+   "max ate 30 km": 0.0
+  },
+  "17-03": {
+   "fonte": 2.91,
+   "Kyanjin": 2.91,
+   "Thamachit": 3.51,
+   "Dhunche": 3.02,
+   "media ate 15 km": 3.02,
+   "media ate 30 km": 3.38,
+   "media ate 50 km": 3.52,
+   "max ate 30 km": 11.85
+  }
+ },
+ "janelas": {
+  "22:00 a 23:00": {
+   "celula da fonte (0,1 grau)": {
+    "imerg": 1.68,
+    "media": 0.4,
+    "m19": 0.37,
+    "min": 0.01,
+    "max": 1.33
+   },
+   "15 km": {
+    "imerg": 1.66,
+    "media": 0.19,
+    "m19": 0.2,
+    "min": 0.01,
+    "max": 0.56
+   },
+   "30 km": {
+    "imerg": 0.94,
+    "media": 0.13,
+    "m19": 0.11,
+    "min": 0.01,
+    "max": 0.36
+   },
+   "50 km": {
+    "imerg": 0.43,
+    "media": 0.2,
+    "m19": 0.26,
+    "min": 0.03,
+    "max": 0.43
+   },
+   "Kyanjin": {
+    "imerg": 1.68,
+    "media": 0.1,
+    "m19": 0.09,
+    "min": 0.0,
+    "max": 0.36
+   },
+   "Thamachit": {
+    "imerg": 0.6,
+    "media": 0.0,
+    "m19": 0.01,
+    "min": 0.0,
+    "max": 0.01
+   },
+   "Dhunche": {
+    "imerg": 0.26,
+    "media": 0.19,
+    "m19": 0.04,
+    "min": 0.01,
+    "max": 0.55
+   }
+  },
+  "00:00 a 01:30": {
+   "celula da fonte (0,1 grau)": {
+    "imerg": 0.0,
+    "media": 0.24,
+    "m19": 0.04,
+    "min": 0.04,
+    "max": 0.59
+   },
+   "15 km": {
+    "imerg": 0.0,
+    "media": 0.13,
+    "m19": 0.03,
+    "min": 0.02,
+    "max": 0.32
+   },
+   "30 km": {
+    "imerg": 0.0,
+    "media": 0.13,
+    "m19": 0.02,
+    "min": 0.01,
+    "max": 0.44
+   },
+   "50 km": {
+    "imerg": 0.0,
+    "media": 0.22,
+    "m19": 0.13,
+    "min": 0.06,
+    "max": 0.5
+   },
+   "Kyanjin": {
+    "imerg": 0.0,
+    "media": 0.14,
+    "m19": 0.03,
+    "min": 0.01,
+    "max": 0.36
+   },
+   "Thamachit": {
+    "imerg": 0.0,
+    "media": 0.01,
+    "m19": 0.0,
+    "min": 0.0,
+    "max": 0.08
+   },
+   "Dhunche": {
+    "imerg": 0.0,
+    "media": 0.01,
+    "m19": 0.0,
+    "min": 0.0,
+    "max": 0.1
+   }
+  },
+  "01:00 a 03:00": {
+   "celula da fonte (0,1 grau)": {
+    "imerg": 0.0,
+    "media": 0.03,
+    "m19": 0.03,
+    "min": 0.0,
+    "max": 0.06
+   },
+   "15 km": {
+    "imerg": 0.0,
+    "media": 0.04,
+    "m19": 0.04,
+    "min": 0.0,
+    "max": 0.09
+   },
+   "30 km": {
+    "imerg": 0.0,
+    "media": 0.08,
+    "m19": 0.12,
+    "min": 0.01,
+    "max": 0.22
+   },
+   "50 km": {
+    "imerg": 0.0,
+    "media": 0.14,
+    "m19": 0.2,
+    "min": 0.04,
+    "max": 0.41
+   },
+   "Kyanjin": {
+    "imerg": 0.0,
+    "media": 0.01,
+    "m19": 0.0,
+    "min": 0.0,
+    "max": 0.04
+   },
+   "Thamachit": {
+    "imerg": 0.0,
+    "media": 0.0,
+    "m19": 0.0,
+    "min": 0.0,
+    "max": 0.04
+   },
+   "Dhunche": {
+    "imerg": 0.0,
+    "media": 0.01,
+    "m19": 0.02,
+    "min": 0.0,
+    "max": 0.03
+   }
+  }
+ }
+}

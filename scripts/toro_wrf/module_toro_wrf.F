@@ -14,6 +14,8 @@
 !   com feedback = 1, apagava os dois no d03 sobre o macico. Com max_dom = 3 nada muda.
 !   v4.3 (E3): injecao de nucleos de glaciacao no reservatorio (inj = 1) e fim proprio da janela do nucleo
 !   (t_vn_fim). Com inj = 0 e t_vn_fim < 0 (padroes) o caminho e o da v4.2.
+!   v4.4 (TK): riming (frim), nucleos de condensacao (fccn), contato na reversao (fctfz_rel) e o balanco por processo
+!   (ibal). Com frim = fccn = fctfz_rel = 1 e ibal = 0 (padroes) o caminho e o da v4.3.
 !
 ! Estado A (t_ini <= t < t_rel, dentro de raio_km do centro (lat0,lon0), nos dominios marcados em dominios):
 !   fcoal  autoconversao e autocoleta de goticulas (qrcnw, crcnw, cautn)          -> chuva quente
@@ -23,6 +25,16 @@
 !   fhm    multiplicacao de gelo por Hallett-Mossop (csplinter, qsplinter)
 !   frfrz  congelamento de gotas de chuva (qrfrz, crfrz) e por colisao com gelo (qiacrf, ciacrf)
 !   fwfrz  congelamento de goticulas (Bigg) acima de t_hom_c; abaixo de t_hom_c (padrao -38 C) fica intacto
+!   frim   riming: goticulas coletadas por gelo, neve, graupel e granizo, so com T < 0 C (qiacw, qsacw, qhacw, qhlacw;
+!          numero, volume e Hallett-Mossop por riming saem destas taxas). A coleta de CHUVA por graupel/granizo nao muda
+!   fccn   concentracao de base de CCN (qccn do nssl_cccn). No NSSL com irenuc = 5 o QNCCN do arquivo e o numero ja
+!          ATIVADO, nao o disponivel: multiplicar o QNCCN do wrfinput teria o efeito contrario
+! Reversao (t_rel <= t < t_rel + t_dur, em todo o disco raio_km): congelamento por contato multiplicado por fctfz_rel.
+! Balanco (ibal = 1): soma, nas colunas a ate raio_bal_km de (lat_bal,lon_bal), a massa trocada por processo (kg m-2
+!   somados nas colunas do bloco) e escreve no rsl.error, a cada 5 min de modelo, "toro_bal id hora ncol v(1:13)":
+!   1 chuva de goticulas (autoconversao + acrecao, T < 0)  2 contato  3 Bigg + injecao  4 qiihr  5-8 riming em gelo,
+!   neve, graupel e granizo  9 chuva que congela (Bigg e coleta)  10 agua solta pelo gelo (negativo)  11 deposicao
+!   12 sublimacao (negativo)  13 derretimento (negativo). So le as taxas: nao muda a rodada.
 ! Liberacao por tempo (t_rel <= t < t_rel + t_dur): fisica normal em todo lugar e, numa coluna de raio_aer_km em
 !   torno de (lat_aer,lon_aer), a nucleacao primaria multiplicada por fnuc_rel.
 ! Vortice dinamico (ivortex = 1; t_v_ini <= t < t_v_fim, rampa de tr_v horas; dominios_v): forca tangencial
@@ -43,7 +55,8 @@
 MODULE module_toro_wrf
   IMPLICIT NONE
   PRIVATE
-  PUBLIC :: toro_wrf_prepara, toro_vortice, toro_call, toro_f, toro_fnuc, toro_fwfrz, toro_inj
+  PUBLIC :: toro_wrf_prepara, toro_vortice, toro_call, toro_f, toro_fnuc, toro_fwfrz, toro_inj, &
+            toro_fccn, toro_bal_on, toro_bal_soma
 
   LOGICAL, SAVE :: lido = .false., ativo = .false.
   LOGICAL, SAVE :: toro_call = .false.
@@ -74,14 +87,24 @@ MODULE module_toro_wrf
   REAL,    SAVE :: t_inj_min_c = -20.0, t_inj_max_c = -2.0            ! faixa de T (C) da injecao
   REAL,    SAVE :: th_mod = -1.0                  ! hora do dominio na ultima chamada de toro_wrf_prepara
   LOGICAL, SAVE :: avisou_inj = .false.
-  LOGICAL, ALLOCATABLE, SAVE :: msup(:,:), maer(:,:), mvn(:,:)
+  ! v4.4: riming, CCN, contato na reversao e balanco por processo
+  REAL,    SAVE :: frim = 1.0, fccn = 1.0, fctfz_rel = 1.0
+  INTEGER, SAVE :: ibal = 0
+  REAL,    SAVE :: lat_bal = 28.28, lon_bal = 85.52, raio_bal_km = 5.0
+  INTEGER, PARAMETER :: nbal = 13
+  LOGICAL, SAVE :: toro_bal_on = .false.
+  INTEGER, SAVE :: id_bal = 0, faixa_bal(4) = -1
+  DOUBLE PRECISION, SAVE :: soma_bal(nbal,4) = 0.0d0
+  LOGICAL, ALLOCATABLE, SAVE :: mbal(:,:)
+  LOGICAL, ALLOCATABLE, SAVE :: msup(:,:), maer(:,:), mvn(:,:), mrev(:,:)
 
   NAMELIST /toro_wrf/ t_ini, t_rel, t_dur, lat0, lon0, raio_km, fcoal, faccr, fctfz, fnuc, fhm, frfrz, fwfrz, &
                       t_hom_c, lat_aer, lon_aer, raio_aer_km, fnuc_rel, dominios, &
                       ivortex, t_v_ini, t_v_fim, tr_v, lat_v, lon_v, rmax_v_km, zr_v_m, alpha_v, dominios_v, &
                       t_vn_ini, raio_vn_km, fhm_v, fnuc_v, w_crit, q_crit, &
                       ligado, disparo_w, nucleo_no_estado_A, perfil_v, zc_v_m, zw_v_m, t_nuc_min_c, t_nuc_max_c, &
-                      t_vn_fim, inj, t_inj_ini, t_inj_fim, n_inj, t_inj_min_c, t_inj_max_c
+                      t_vn_fim, inj, t_inj_ini, t_inj_fim, n_inj, t_inj_min_c, t_inj_max_c, &
+                      frim, fccn, fctfz_rel, ibal, lat_bal, lon_bal, raio_bal_km
 
 CONTAINS
 
@@ -140,7 +163,42 @@ CONTAINS
       'toro_wrf: janela do nucleo de ', t_vn_ini, ' a ', t_vn_fim, ' h'
     IF ( ativo .and. inj == 1 ) WRITE(0,'(a,f7.2,a,f6.2,a,f6.2,a,f6.1,a,f6.1,a)') 'toro_wrf: injecao de nucleos de glaciacao: ', &
       n_inj, ' L-1 de ', t_inj_ini, ' a ', t_inj_fim, ' h, com ', t_inj_min_c, ' < T < ', t_inj_max_c, ' C'
+    IF ( ativo ) WRITE(0,'(a,f6.3,a,f6.2,a,f6.2,a,i2)') 'toro_wrf 4.4: frim = ', frim, ', fccn = ', fccn, &
+      ', fctfz_rel = ', fctfz_rel, ', ibal = ', ibal
   END SUBROUTINE le_config
+
+  ! balanco: escreve a faixa de 5 min que terminou e refaz a mascara das colunas
+  SUBROUTINE bal_prepara(id, th, xlat, xlong, ims, ime, jms, jme, its, ite, jts, jte)
+    INTEGER, INTENT(IN) :: id, ims, ime, jms, jme, its, ite, jts, jte
+    REAL,    INTENT(IN) :: th, xlat(ims:ime, jms:jme), xlong(ims:ime, jms:jme)
+    INTEGER :: i, j, n, fx
+    IF ( allocated(mbal) ) DEALLOCATE( mbal )
+    ALLOCATE( mbal(its:ite, jts:jte) )
+    n = 0
+    DO j = jts, jte
+      DO i = its, ite
+        mbal(i,j) = ( dist_km(xlat(i,j), xlong(i,j), lat_bal, lon_bal) <= raio_bal_km )
+        IF ( mbal(i,j) ) n = n + 1
+      ENDDO
+    ENDDO
+    id_bal = id
+    toro_bal_on = ( n > 0 )
+    IF ( n == 0 ) RETURN
+    fx = int( th*12.0 + 1.0e-3 )
+    IF ( faixa_bal(id) < 0 ) faixa_bal(id) = fx
+    IF ( fx > faixa_bal(id) ) THEN
+      WRITE(0,'(a,i2,f9.4,i6,13es12.4)') 'toro_bal ', id, real(fx)/12.0, n, soma_bal(:,id)
+      soma_bal(:,id) = 0.0d0
+      faixa_bal(id) = fx
+    ENDIF
+  END SUBROUTINE bal_prepara
+
+  ! soma no balanco as taxas v (kg/kg/s) vezes fac = rho*dz*dt (kg s m-2)
+  SUBROUTINE toro_bal_soma(i, j, fac, v)
+    INTEGER, INTENT(IN) :: i, j
+    REAL,    INTENT(IN) :: fac, v(nbal)
+    IF ( mbal(i,j) ) soma_bal(:,id_bal) = soma_bal(:,id_bal) + dble(fac)*dble(v)
+  END SUBROUTINE toro_bal_soma
 
   REAL FUNCTION dist_km(la, lo, la0, lo0)
     REAL, INTENT(IN) :: la, lo, la0, lo0
@@ -156,10 +214,12 @@ CONTAINS
     LOGICAL :: em_vn
     CALL le_config()
     toro_call = .false.
+    toro_bal_on = .false.
     IF ( .not. ativo ) RETURN
     IF ( id < 1 .or. id > 4 ) RETURN
-    IF ( dominios(id) /= 1 ) RETURN
     th = gmt + xtime/60.0
+    IF ( ibal == 1 ) CALL bal_prepara(id, th, xlat, xlong, ims, ime, jms, jme, its, ite, jts, jte)
+    IF ( dominios(id) /= 1 ) RETURN
     th_mod = th
     tvf = t_v_fim
     IF ( t_vn_fim >= 0.0 ) tvf = t_vn_fim
@@ -167,11 +227,12 @@ CONTAINS
     IF ( ( th < t_ini .or. th >= t_rel + t_dur ) .and. .not. em_vn ) RETURN
     IF ( allocated(msup) ) THEN
       IF ( lbound(msup,1) /= ims .or. ubound(msup,1) /= ime .or. lbound(msup,2) /= jms .or. ubound(msup,2) /= jme ) THEN
-        DEALLOCATE( msup, maer, mvn )
+        DEALLOCATE( msup, maer, mvn, mrev )
       ENDIF
     ENDIF
-    IF ( .not. allocated(msup) ) ALLOCATE( msup(ims:ime, jms:jme), maer(ims:ime, jms:jme), mvn(ims:ime, jms:jme) )
-    msup = .false. ; maer = .false. ; mvn = .false.
+    IF ( .not. allocated(msup) ) ALLOCATE( msup(ims:ime, jms:jme), maer(ims:ime, jms:jme), mvn(ims:ime, jms:jme), &
+                                               mrev(ims:ime, jms:jme) )
+    msup = .false. ; maer = .false. ; mvn = .false. ; mrev = .false.
     DO j = jts, jte
       DO i = its, ite
         IF ( em_vn ) mvn(i,j) = ( dist_km(xlat(i,j), xlong(i,j), lat_v, lon_v) <= raio_vn_km )
@@ -180,10 +241,11 @@ CONTAINS
                       ( nucleo_no_estado_A .or. .not. mvn(i,j) )
         ELSEIF ( th >= t_rel .and. th < t_rel + t_dur ) THEN
           maer(i,j) = ( dist_km(xlat(i,j), xlong(i,j), lat_aer, lon_aer) <= raio_aer_km )
+          IF ( fctfz_rel /= 1.0 ) mrev(i,j) = ( dist_km(xlat(i,j), xlong(i,j), lat0, lon0) <= raio_km )
         ENDIF
       ENDDO
     ENDDO
-    toro_call = any(msup) .or. any(maer) .or. any(mvn)
+    toro_call = any(msup) .or. any(maer) .or. any(mvn) .or. any(mrev)
   END SUBROUTINE toro_wrf_prepara
 
   ! vortice dinamico: forca tangencial ciclonica somada a rublten/rvblten (m s-2, pontos de massa)
@@ -261,6 +323,7 @@ CONTAINS
       IF ( k == 5 ) toro_f = fhm_v
       RETURN
     ENDIF
+    IF ( k == 3 .and. mrev(i,j) ) toro_f = fctfz_rel
     IF ( .not. msup(i,j) ) RETURN
     SELECT CASE (k)
       CASE (1) ; toro_f = fcoal
@@ -268,8 +331,17 @@ CONTAINS
       CASE (3) ; toro_f = fctfz
       CASE (5) ; toro_f = fhm
       CASE (6) ; toro_f = frfrz
+      CASE (7) ; IF ( tk < 273.15 ) toro_f = frim
     END SELECT
   END FUNCTION toro_f
+
+  ! fator da concentracao de base de CCN na coluna (i,j): fccn no Estado A
+  REAL FUNCTION toro_fccn(i, j)
+    INTEGER, INTENT(IN) :: i, j
+    toro_fccn = 1.0
+    IF ( .not. toro_call ) RETURN
+    IF ( msup(i,j) ) toro_fccn = fccn
+  END FUNCTION toro_fccn
 
   ! nucleacao primaria: fnuc_v no disparo; fnuc no Estado A; fnuc_rel na coluna da liberacao por tempo
   REAL FUNCTION toro_fnuc(i, j, wl, ql, tk)

@@ -1,0 +1,21 @@
+&toro_wrf
+ t_ini       = 20.6,      ! hipotese do pesquisador (07/12/2026): CCN x2, contato x0,01, coalescencia e riming x0,1, sem reversao
+ t_rel       = 27.5,
+ t_dur       = 0.0,
+ lat0        = 28.28,     ! disco de 150 km em torno da fonte
+ lon0        = 85.52,
+ raio_km     = 150.0,
+ fcoal       = 0.1,      ! autoconversao e autocoleta
+ faccr       = 0.1,      ! acrecao de goticulas pela chuva
+ fctfz       = 0.01,     ! congelamento por contato
+ frim        = 0.1,      ! riming em gelo, neve, graupel e granizo (T < 0 C)
+ fccn        = 2.0,      ! CCN de base (nssl_cccn) multiplicado
+ fnuc        = 1.0,      ! nucleacao primaria, Hallett-Mossop, Bigg e congelamento da chuva: fisica normal
+ fhm         = 1.0,
+ frfrz       = 1.0,
+ fwfrz       = 1.0,
+ fnuc_rel    = 1.0,
+ fctfz_rel   = 1.0,     ! contato na reversao
+ dominios    = 1, 1, 1, 1,
+ ibal        = 1,        ! balanco por processo a ate 5 km da fonte
+/
