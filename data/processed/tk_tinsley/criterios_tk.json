@@ -1,0 +1,102 @@
+{
+ "C_m19": {
+  "series": {
+   "agua_sr": [
+    0.284,
+    0.765,
+    0.216,
+    0.159,
+    0.267,
+    0.003,
+    0.001,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "gelo": [
+    0.053,
+    0.19,
+    0.856,
+    0.237,
+    0.194,
+    0.05,
+    0.036,
+    0.041,
+    0.033,
+    0.021
+   ],
+   "tb": [
+    NaN,
+    228.361,
+    225.117,
+    250.896,
+    261.393,
+    268.458,
+    268.062,
+    260.373,
+    264.846,
+    267.775
+   ]
+  },
+  "agua_sr_max": [
+   0.77,
+   "22:00"
+  ],
+  "altitude_modelo": {
+   "fonte": 5021,
+   "Kyanjin": 4423,
+   "Thamachit": 2258,
+   "A0": 4855,
+   "A": 4855
+  },
+  "precip_2120_0000": {
+   "fonte": 1.1,
+   "Kyanjin": 0.17,
+   "Thamachit": 0.04,
+   "A0": 0.35,
+   "A": 0.35
+  },
+  "precip_0010_0110": {
+   "fonte": 0.01,
+   "Kyanjin": 0.002,
+   "Thamachit": 0.002,
+   "A0": 0.002,
+   "A": 0.002
+  },
+  "gelo_chao_2120_0010": {
+   "fonte": 0.23,
+   "Kyanjin": 0.0,
+   "Thamachit": 0.0,
+   "A0": 0.06,
+   "A": 0.06
+  },
+  "gelo_chao_0010_0110": {
+   "fonte": 0.0,
+   "Kyanjin": 0.0,
+   "Thamachit": 0.0,
+   "A0": 0.0,
+   "A": 0.0
+  },
+  "passa": {
+   "1_chuva": true,
+   "2_topo": false,
+   "3_reservatorio": false,
+   "4_liberacao": false
+  },
+  "balanco_2120_0010_mm": {
+   "chuva_de_goticulas_mm": 0.0142,
+   "contato_mm": 0.0,
+   "bigg_mm": 0.0,
+   "qiihr_mm": 0.0,
+   "riming_gelo_mm": 0.0098,
+   "riming_neve_mm": 0.7691,
+   "riming_graupel_mm": 0.4848,
+   "riming_granizo_mm": 0.0,
+   "chuva_congela_mm": 0.003,
+   "agua_solta_mm": -0.0096,
+   "deposicao_mm": 1.9902,
+   "sublimacao_mm": -0.6784,
+   "derretimento_mm": -0.7024
+  }
+ }
+}

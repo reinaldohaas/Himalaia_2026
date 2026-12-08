@@ -485,7 +485,7 @@ O T testa isso sem impor a observação: com a retenção sobre o caminho do sis
 
 **O que continua com a física normal:** nucleação primária, Bigg, congelamento da chuva, coleta de chuva por graupel e granizo, e o crescimento do gelo por vapor à custa das gotas (Bergeron).
 
-**Braços** (`toro_wrf_tk_*.txt`; disco de 150 km; desde a partida, às 20:40):
+**Braços** (`toro_wrf_tk_*.txt`; disco de 150 km; desde a partida, às 21:20):
 
 | Braço | CCN | Contato | Coalescência e acreção | *Riming* | Reversão |
 | :--- | ---: | ---: | ---: | ---: | :--- |
@@ -496,13 +496,17 @@ O T testa isso sem impor a observação: com a retenção sobre o caminho do sis
 
 N5 contra T5 isola a supressão da coleta. R5 contra T5 isola a reversão; os dois têm de ser iguais bit a bit até 00:12.
 
-**Rodada:** d01 + d02 (3 km), das análises de 20:40 até 03:00, membros 19, 14, 07, 04 e 17 (os mais próximos dos satélites nas previsões de 22:00 e 00:00). São 30 rodadas. O d03 de 1 km fica para o braço que passar, porque as análises só existem no d01 e no d02.
+**Partida às 21:20 (decisão do pesquisador, 08/12).** O plano era 20:40, mas as análises dessa hora não foram guardadas por membro; a mais cedo que existe é a de 21:20. São 2 h 52 min de acúmulo até 00:12, em vez de 3 h 32 min. Os arquivos dos braços não mudam (`t_ini` = 20,6 h). Ordem enviada ao vlab em 08/12, 10:09 UTC.
+
+**Rodada:** d01 + d02 (3 km), das análises de 21:20 até 03:00, membros 19, 14, 07, 04 e 17 (os mais próximos dos satélites nas previsões de 22:00 e 00:00). São 30 rodadas. O d03 de 1 km fica para o braço que passar, porque as análises só existem no d01 e no d02.
 
 **Critérios, fixados antes de rodar:**
 1. **Chuva antes:** poucos mm na fonte até 00:00 (IMERG: ~3 mm de 17 a 00 UTC), e nada que contrarie ~1 mm em Kyanjin e ~7 mm em Thamachit.
 2. **Nuvem:** topo na fonte até 242 K às 00:12 (observado: ~237 K).
 3. **Reservatório:** 8 mm de água super-resfriada, em média até 5 km da fonte, às 00:12. Relata-se também quantas vezes o controle.
 4. **Liberação:** 0,8 a 8 mm de gelo no chão na célula de A0 e A entre 00:12 e 01:12, com Thamachit seco.
+
+**Cortes numéricos** (08/12, com só o controle C do membro 19 visto; `scripts/wrf/criterios_tk.py`): chuva de 21:20 a 00:00 até 3 mm na fonte e em Kyanjin e até 7 mm em Thamachit; Thamachit seco = menos de 0,5 mm de 00:10 a 01:10. A saída é a cada 10 min, por isso 00:10 e 01:10 no lugar de 00:12 e 01:12.
 
 Um braço é candidato se passar nos quatro em pelo menos 4 dos 5 membros. Senão, diz-se em qual parou, e o balanço diz qual processo consumiu a água.
 
